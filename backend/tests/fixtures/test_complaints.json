@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "raw_text": "Sir I received call from someone saying he is from TRAI and my number will be blocked for illegal activity. He transferred call to fake police, said digital arrest and kept me on video call whole day. Out of fear I transferred 2.5 lakh to account they gave. UPI was fraudcollect@okaxis. This happened yesterday around 3pm. I am from Andheri Mumbai.",
+    "expected": {
+      "amount": 250000,
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": ["fraudcollect@okaxis"],
+      "victim_location_text": "Andheri, Mumbai"
+    }
+  },
+  {
+    "id": 2,
+    "raw_text": "maine ek trading app me invest kiya tha, whatsapp group me ek madam ne bola guaranteed 40% return. app ka naam QuickWealth Pro. pehle 50 hazaar dala, profit dikhaya, phir aur 3 lakh dalwaya. ab app se paisa nikaal nahi pa raha, withdrawal block. total 3.5 lakh gaya. paise iske number pe bheje the 9820011223 aur ek upi bhi tha quickwealth.pay@ybl. main Pune Hinjewadi se hu.",
+    "expected": {
+      "amount": 350000,
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": ["9820011223", "quickwealth.pay@ybl"],
+      "victim_location_text": "Hinjewadi, Pune"
+    }
+  },
+  {
+    "id": 3,
+    "raw_text": "Got SMS my electricity will be disconnected tonight, call this number. I called, they said pay pending bill immediately. I paid Rs 12,500 through the link they sent. Later realised fraud. The account number was 50100234567890 IFSC HDFC0001234. Nagpur.",
+    "expected": {
+      "amount": 12500,
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": ["50100234567890"],
+      "victim_location_text": "Nagpur"
+    }
+  },
+  {
+    "id": 4,
+    "raw_text": "I was looking for part time job online. Someone on Telegram offered task based work, like/subscribe youtube videos for money. First they paid me 500 as trust. Then said deposit 10000 to unlock premium tasks with bigger payout. I deposited. Then they asked 25000 more. I paid again. Total loss forty thousand rupees. Their UPI: taskreward@paytm. Thane.",
+    "expected": {
+      "amount": 40000,
+      "fraud_type": "job_scam",
+      "mule_identifiers": ["taskreward@paytm"],
+      "victim_location_text": "Thane"
+    }
+  },
+  {
+    "id": 5,
+    "raw_text": "bank se call aaya bola KYC update karna hai warna account band ho jayega. usne anydesk download karwaya phone pe. maine OTP bataya do baar. account se 87000 nikal gaye do transaction me. koi upi id nahi pata bas number tha jisse call aaya +919765443321. Dadar mumbai.",
+    "expected": {
+      "amount": 87000,
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": ["+919765443321"],
+      "victim_location_text": "Dadar, Mumbai"
+    }
+  },
+  {
+    "id": 6,
+    "raw_text": "Received OTP call claiming refund from Amazon for cancelled order. Person said read OTP to process refund of 1299. I read the OTP. Instead of refund, 66,000 rupees debited. Two UPI handles were used refundhelp@oksbi and amzn.refund@okhdfcbank. From Nashik.",
+    "expected": {
+      "amount": 66000,
+      "fraud_type": "otp_scam",
+      "mule_identifiers": ["refundhelp@oksbi", "amzn.refund@okhdfcbank"],
+      "victim_location_text": "Nashik"
+    }
+  },
+  {
+    "id": 7,
+    "raw_text": "instant loan app se loan liya 5000 ka. app ne saara contacts aur photos access le liya. ab wo log morphed photo bhej ke blackmail kar rahe hai, extra paisa maang rahe. maine dar ke 30 hazaar de diya recovery agent ko uske upi loanrecovery.fast@ybl pe. Navi Mumbai Vashi.",
+    "expected": {
+      "amount": 30000,
+      "fraud_type": "loan_app",
+      "mule_identifiers": ["loanrecovery.fast@ybl"],
+      "victim_location_text": "Vashi, Navi Mumbai"
+    }
+  },
+  {
+    "id": 8,
+    "raw_text": "A lady called saying she is from CBI, my Aadhaar linked to money laundering case, parcel with drugs found in my name. Video call, showed fake ID card and arrest warrant. Digital arrest for 6 hours. Made me transfer everything in FD, 8 lakh 50 thousand, to 'RBI verification account'. UPI id cbi.verify@okicici. Kothrud Pune area.",
+    "expected": {
+      "amount": 850000,
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": ["cbi.verify@okicici"],
+      "victim_location_text": "Kothrud, Pune"
+    }
+  },
+  {
+    "id": 9,
+    "raw_text": "paid 15000 for a scratch card lottery i won on facebook, they said pay processing fee first. obviously never got anything. sent to gpay number 8830998877. bhai aurangabad se.",
+    "expected": {
+      "amount": 15000,
+      "fraud_type": "other",
+      "mule_identifiers": ["8830998877"],
+      "victim_location_text": "Aurangabad"
+    }
+  },
+  {
+    "id": 10,
+    "raw_text": "My elderly father got a call about his pension, someone guided him step by step to 'verify' on some website and enter card details. We noticed 1,10,000 gone across three swipes the same evening. We don't have any UPI or number, the website was pension-verify-gov.in which is fake. Borivali Mumbai.",
+    "expected": {
+      "amount": 110000,
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": [],
+      "victim_location_text": "Borivali, Mumbai"
+    }
+  }
+]

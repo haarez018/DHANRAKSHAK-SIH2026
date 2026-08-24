@@ -1,0 +1,3487 @@
+{
+  "_note": "SYNTHETIC DEMO DATA (SPEC §2.3). Not real victim data.",
+  "meta": {
+    "generated_at": "2026-08-23T21:03:46.210604",
+    "seed": 42,
+    "total": 200,
+    "is_synthetic": true,
+    "mule_pool": {
+      "A_large_stale": [
+        "kyc@paytm",
+        "+916433218196",
+        "38908386379"
+      ],
+      "B_small_hot": [
+        "quickwealth.pay@ybl",
+        "support1@paytm"
+      ],
+      "C_medium_diffuse": [
+        "help.fast@ybl",
+        "8351161559",
+        "rewardhelp@okaxis"
+      ]
+    },
+    "clusters": [
+      {
+        "name": "A_large_stale",
+        "character": "large but stale",
+        "fraud_type": "digital_arrest",
+        "location": "Andheri, Mumbai",
+        "n": 26,
+        "recency_hours": [
+          46.0,
+          71.0
+        ],
+        "shared_mules": [
+          "kyc@paytm",
+          "+916433218196",
+          "38908386379"
+        ]
+      },
+      {
+        "name": "B_small_hot",
+        "character": "small but red-hot / recent",
+        "fraud_type": "fake_trading_app",
+        "location": "Hinjewadi, Pune",
+        "n": 9,
+        "recency_hours": [
+          0.5,
+          6.0
+        ],
+        "shared_mules": [
+          "quickwealth.pay@ybl",
+          "support1@paytm"
+        ]
+      },
+      {
+        "name": "C_medium_diffuse",
+        "character": "medium, diffuse, spread in time",
+        "fraud_type": "otp_scam",
+        "location": "Thane, Thane",
+        "n": 18,
+        "recency_hours": [
+          2.0,
+          70.0
+        ],
+        "shared_mules": [
+          "help.fast@ybl",
+          "8351161559",
+          "rewardhelp@okaxis"
+        ]
+      }
+    ],
+    "decoy_pairs": [
+      {
+        "real": "quickwealth.pay@ybl",
+        "decoy": "quickwealth.pays@ybl",
+        "area": "Hinjewadi, Pune"
+      },
+      {
+        "real": "9820011223",
+        "decoy": "9820011232",
+        "area": "Dadar, Mumbai"
+      }
+    ],
+    "counts": {
+      "chain_complaints": 53,
+      "decoy_complaints": 9,
+      "same_area_noise": 10,
+      "singletons": 128
+    }
+  },
+  "complaints": [
+    {
+      "id": 1,
+      "raw_text": "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer 8,20,000 rupees to so called RBI verification account kyc@paytm. Andheri, Mumbai.",
+      "amount": 820000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "kyc@paytm"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.1285,
+      "victim_lng": 72.84392,
+      "incident_timestamp": "2026-08-21T02:19:39.790821",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 2,
+      "raw_text": "Sir I got call from someone saying he is from TRAI, my number linked to illegal activity and will be blocked. transferred call to fake police, said digital arrest, kept me on video call. out of fear i transferred rs.4,80,000/- to account they gave, upi 38908386379. i am from Andheri Mumbai.",
+      "amount": 480000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "38908386379"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.11681,
+      "victim_lng": 72.85855,
+      "incident_timestamp": "2026-08-21T18:59:47.341860",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 3,
+      "raw_text": "Sir I got call from someone saying he is from Mumbai Police, my number linked to illegal activity and will be blocked. transferred call to fake police, said digital arrest, kept me on video call. out of fear i transferred 1 lakh to account they gave, upi 38908386379. i am from Andheri Mumbai.",
+      "amount": 100000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "38908386379",
+        "kyc@paytm"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.11525,
+      "victim_lng": 72.85053,
+      "incident_timestamp": "2026-08-21T01:59:29.537787",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 4,
+      "raw_text": "mujhe call aaya bola main Customs se hoon, aapke naam pe case hai. video call pe rakha poora din, bola kisi ko mat batao warna arrest. dar ke maine ₹3,45,000 bhej diya 38908386379 pe. Andheri Mumbai se hoon.",
+      "amount": 345000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "38908386379"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.11954,
+      "victim_lng": 72.85294,
+      "incident_timestamp": "2026-08-21T16:26:26.995619",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 5,
+      "raw_text": "mujhe call aaya bola main Narcotics Department se hoon, aapke naam pe case hai. video call pe rakha poora din, bola kisi ko mat batao warna arrest. dar ke maine 5.7 lakh bhej diya kyc@paytm pe. Andheri Mumbai se hoon.",
+      "amount": 570000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "kyc@paytm"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.12403,
+      "victim_lng": 72.83755,
+      "incident_timestamp": "2026-08-21T03:15:39.067811",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 6,
+      "raw_text": "Sir I got call from someone saying he is from TRAI, my number linked to illegal activity and will be blocked. transferred call to fake police, said digital arrest, kept me on video call. out of fear i transferred ₹1,30,000 to account they gave, upi +916433218196. i am from Andheri Mumbai.",
+      "amount": 130000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "+916433218196",
+        "38908386379",
+        "help.pay@okaxis"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.11406,
+      "victim_lng": 72.85574,
+      "incident_timestamp": "2026-08-21T01:06:45.346676",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 7,
+      "raw_text": "mujhe call aaya bola main Narcotics Department se hoon, aapke naam pe case hai. video call pe rakha poora din, bola kisi ko mat batao warna arrest. dar ke maine ₹2,85,000 bhej diya kyc@paytm pe. Andheri Mumbai se hoon.",
+      "amount": 285000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "kyc@paytm"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.11309,
+      "victim_lng": 72.84291,
+      "incident_timestamp": "2026-08-21T04:10:52.342907",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 8,
+      "raw_text": "Sir I got call from someone saying he is from TRAI, my number linked to illegal activity and will be blocked. transferred call to fake police, said digital arrest, kept me on video call. out of fear i transferred rs.8,35,000/- to account they gave, upi 38908386379. i am from Andheri Mumbai.",
+      "amount": 835000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "38908386379",
+        "kyc@paytm"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.12376,
+      "victim_lng": 72.83994,
+      "incident_timestamp": "2026-08-21T22:52:59.035095",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 9,
+      "raw_text": "Sir I got call from someone saying he is from Narcotics Department, my number linked to illegal activity and will be blocked. transferred call to fake police, said digital arrest, kept me on video call. out of fear i transferred 6,35,000 rupees to account they gave, upi 38908386379. i am from Andheri Mumbai.",
+      "amount": 635000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "38908386379"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.11757,
+      "victim_lng": 72.85553,
+      "incident_timestamp": "2026-08-21T08:47:12.332205",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 10,
+      "raw_text": "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer ₹1,05,000 to so called RBI verification account 38908386379. Andheri, Mumbai.",
+      "amount": 105000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "38908386379"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.11783,
+      "victim_lng": 72.84149,
+      "incident_timestamp": "2026-08-21T06:54:30.032987",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 11,
+      "raw_text": "Sir I got call from someone saying he is from Customs, my number linked to illegal activity and will be blocked. transferred call to fake police, said digital arrest, kept me on video call. out of fear i transferred 7.3 lakh to account they gave, upi kyc@paytm. i am from Andheri Mumbai.",
+      "amount": 730000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "kyc@paytm"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.11925,
+      "victim_lng": 72.85555,
+      "incident_timestamp": "2026-08-21T01:31:44.791175",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 12,
+      "raw_text": "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer ₹3,65,000 to so called RBI verification account kyc@paytm. Andheri, Mumbai.",
+      "amount": 365000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "kyc@paytm"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.13095,
+      "victim_lng": 72.8487,
+      "incident_timestamp": "2026-08-20T22:25:48.414664",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 13,
+      "raw_text": "mujhe call aaya bola main Narcotics Department se hoon, aapke naam pe case hai. video call pe rakha poora din, bola kisi ko mat batao warna arrest. dar ke maine ₹8,85,000 bhej diya kyc@paytm pe. Andheri Mumbai se hoon.",
+      "amount": 885000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "kyc@paytm",
+        "+916433218196",
+        "primehelp@apl"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.13161,
+      "victim_lng": 72.83656,
+      "incident_timestamp": "2026-08-21T13:10:05.484393",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 14,
+      "raw_text": "Sir I got call from someone saying he is from Mumbai Police, my number linked to illegal activity and will be blocked. transferred call to fake police, said digital arrest, kept me on video call. out of fear i transferred ₹1,15,000 to account they gave, upi 38908386379. i am from Andheri Mumbai.",
+      "amount": 115000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "38908386379"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.12039,
+      "victim_lng": 72.85083,
+      "incident_timestamp": "2026-08-20T23:43:52.866585",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 15,
+      "raw_text": "Sir I got call from someone saying he is from Mumbai Police, my number linked to illegal activity and will be blocked. transferred call to fake police, said digital arrest, kept me on video call. out of fear i transferred rs.1,75,000/- to account they gave, upi +916433218196. i am from Andheri Mumbai.",
+      "amount": 175000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "+916433218196",
+        "kyc@paytm"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.11942,
+      "victim_lng": 72.85653,
+      "incident_timestamp": "2026-08-21T19:42:20.010309",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 16,
+      "raw_text": "Sir I got call from someone saying he is from CBI, my number linked to illegal activity and will be blocked. transferred call to fake police, said digital arrest, kept me on video call. out of fear i transferred ₹85,000 to account they gave, upi kyc@paytm. i am from Andheri Mumbai.",
+      "amount": 85000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "kyc@paytm"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.10793,
+      "victim_lng": 72.83661,
+      "incident_timestamp": "2026-08-21T02:19:44.882561",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 17,
+      "raw_text": "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer rs.2,15,000/- to so called RBI verification account kyc@paytm. Andheri, Mumbai.",
+      "amount": 215000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "kyc@paytm",
+        "38908386379"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.11369,
+      "victim_lng": 72.83727,
+      "incident_timestamp": "2026-08-21T08:30:00.349620",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 18,
+      "raw_text": "Sir I got call from someone saying he is from TRAI, my number linked to illegal activity and will be blocked. transferred call to fake police, said digital arrest, kept me on video call. out of fear i transferred 2,35,000 rupees to account they gave, upi +916433218196. i am from Andheri Mumbai.",
+      "amount": 235000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "+916433218196",
+        "kyc@paytm"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.1266,
+      "victim_lng": 72.83739,
+      "incident_timestamp": "2026-08-21T17:08:39.850703",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 19,
+      "raw_text": "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer ₹6,15,000 to so called RBI verification account +916433218196. Andheri, Mumbai.",
+      "amount": 615000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "+916433218196"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.12844,
+      "victim_lng": 72.85801,
+      "incident_timestamp": "2026-08-21T02:38:53.416100",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 20,
+      "raw_text": "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer Rs 7,15,000 to so called RBI verification account +916433218196. Andheri, Mumbai.",
+      "amount": 715000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "+916433218196"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.12202,
+      "victim_lng": 72.8431,
+      "incident_timestamp": "2026-08-21T13:04:15.156012",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 21,
+      "raw_text": "mujhe call aaya bola main Mumbai Police se hoon, aapke naam pe case hai. video call pe rakha poora din, bola kisi ko mat batao warna arrest. dar ke maine Rs 5,20,000 bhej diya +916433218196 pe. Andheri Mumbai se hoon.",
+      "amount": 520000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "+916433218196"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.12497,
+      "victim_lng": 72.85261,
+      "incident_timestamp": "2026-08-21T10:16:38.135234",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 22,
+      "raw_text": "mujhe call aaya bola main TRAI se hoon, aapke naam pe case hai. video call pe rakha poora din, bola kisi ko mat batao warna arrest. dar ke maine Rs 4,50,000 bhej diya kyc@paytm pe. Andheri Mumbai se hoon.",
+      "amount": 450000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "kyc@paytm",
+        "+916433218196"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.1148,
+      "victim_lng": 72.83785,
+      "incident_timestamp": "2026-08-20T23:20:27.506867",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 23,
+      "raw_text": "mujhe call aaya bola main Mumbai Police se hoon, aapke naam pe case hai. video call pe rakha poora din, bola kisi ko mat batao warna arrest. dar ke maine ₹2,50,000 bhej diya 38908386379 pe. Andheri Mumbai se hoon.",
+      "amount": 250000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "38908386379"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.12656,
+      "victim_lng": 72.84936,
+      "incident_timestamp": "2026-08-21T06:07:47.595529",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 24,
+      "raw_text": "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer Rs 6,80,000 to so called RBI verification account +916433218196. Andheri, Mumbai.",
+      "amount": 680000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "+916433218196"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.12706,
+      "victim_lng": 72.83834,
+      "incident_timestamp": "2026-08-21T06:10:19.759617",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 25,
+      "raw_text": "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer ₹1,20,000 to so called RBI verification account kyc@paytm. Andheri, Mumbai.",
+      "amount": 120000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "kyc@paytm"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.12345,
+      "victim_lng": 72.83493,
+      "incident_timestamp": "2026-08-21T07:46:51.553029",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 26,
+      "raw_text": "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer 6.9 lakh to so called RBI verification account +916433218196. Andheri, Mumbai.",
+      "amount": 690000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "+916433218196"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.12045,
+      "victim_lng": 72.84821,
+      "incident_timestamp": "2026-08-21T02:57:36.323548",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:A_large_stale"
+    },
+    {
+      "id": 27,
+      "raw_text": "invested in StockBoom trading platform after facebook ad promised high returns. app showed my profit growing daily. when i tried to withdraw 6,75,000 rupees, they asked more deposit as tax. sent to support1@paytm. account now frozen. Hinjewadi, Pune.",
+      "amount": 675000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "support1@paytm"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.59112,
+      "victim_lng": 73.73577,
+      "incident_timestamp": "2026-08-23T16:36:24.586171",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:B_small_hot"
+    },
+    {
+      "id": 28,
+      "raw_text": "invested in TradeMax trading platform after facebook ad promised high returns. app showed my profit growing daily. when i tried to withdraw Rs 4,55,000, they asked more deposit as tax. sent to quickwealth.pay@ybl. account now frozen. Hinjewadi, Pune.",
+      "amount": 455000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "quickwealth.pay@ybl"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.59028,
+      "victim_lng": 73.73687,
+      "incident_timestamp": "2026-08-23T19:16:23.237759",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:B_small_hot"
+    },
+    {
+      "id": 29,
+      "raw_text": "maine ek trading app me invest kiya, whatsapp group me ek madam ne bola guaranteed 25% return. app ka naam TradeMax. pehle thoda dala profit dikhaya phir aur dalwaya. ab withdrawal block, total Rs 8,75,000 gaya. paise support1@paytm aur 670656272980 pe bheje. main Hinjewadi Pune se.",
+      "amount": 875000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "support1@paytm",
+        "670656272980"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.58923,
+      "victim_lng": 73.73836,
+      "incident_timestamp": "2026-08-23T17:18:26.733647",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:B_small_hot"
+    },
+    {
+      "id": 30,
+      "raw_text": "invested in QuickWealth Pro trading platform after facebook ad promised high returns. app showed my profit growing daily. when i tried to withdraw Rs 5,65,000, they asked more deposit as tax. sent to support1@paytm. account now frozen. Hinjewadi, Pune.",
+      "amount": 565000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "support1@paytm"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.58578,
+      "victim_lng": 73.73327,
+      "incident_timestamp": "2026-08-23T15:19:52.369031",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:B_small_hot"
+    },
+    {
+      "id": 31,
+      "raw_text": "maine ek trading app me invest kiya, whatsapp group me ek madam ne bola guaranteed 40% return. app ka naam ProfitPlus. pehle thoda dala profit dikhaya phir aur dalwaya. ab withdrawal block, total 3,35,000 rupees gaya. paise quickwealth.pay@ybl aur quickwealth.pay@ybl pe bheje. main Hinjewadi Pune se.",
+      "amount": 335000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "quickwealth.pay@ybl"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.59257,
+      "victim_lng": 73.74446,
+      "incident_timestamp": "2026-08-23T17:08:43.764604",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:B_small_hot"
+    },
+    {
+      "id": 32,
+      "raw_text": "invested in TradeMax trading platform after facebook ad promised high returns. app showed my profit growing daily. when i tried to withdraw 60,000 rupees, they asked more deposit as tax. sent to quickwealth.pay@ybl. account now frozen. Hinjewadi, Pune.",
+      "amount": 60000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "quickwealth.pay@ybl",
+        "support1@paytm"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.59457,
+      "victim_lng": 73.7431,
+      "incident_timestamp": "2026-08-23T19:58:05.855361",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:B_small_hot"
+    },
+    {
+      "id": 33,
+      "raw_text": "maine ek trading app me invest kiya, whatsapp group me ek madam ne bola guaranteed 25% return. app ka naam QuickWealth Pro. pehle thoda dala profit dikhaya phir aur dalwaya. ab withdrawal block, total 5,00,000 rupees gaya. paise quickwealth.pay@ybl aur support1@paytm pe bheje. main Hinjewadi Pune se.",
+      "amount": 500000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "quickwealth.pay@ybl",
+        "support1@paytm"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.59293,
+      "victim_lng": 73.74284,
+      "incident_timestamp": "2026-08-23T18:12:24.325942",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:B_small_hot"
+    },
+    {
+      "id": 34,
+      "raw_text": "invested in StockBoom trading platform after facebook ad promised high returns. app showed my profit growing daily. when i tried to withdraw 8,60,000 rupees, they asked more deposit as tax. sent to quickwealth.pay@ybl. account now frozen. Hinjewadi, Pune.",
+      "amount": 860000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "quickwealth.pay@ybl",
+        "support1@paytm"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.59552,
+      "victim_lng": 73.74287,
+      "incident_timestamp": "2026-08-23T17:41:35.625015",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:B_small_hot"
+    },
+    {
+      "id": 35,
+      "raw_text": "ek online stock app GrowRich FX me paisa lagaya, telegram pe tips milte the. dikhaya profit ho raha hai lekin nikaalne pe block kar diya. 6,20,000 rupees fasa hua hai. upi support1@paytm. Pune.",
+      "amount": 620000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "support1@paytm"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.58785,
+      "victim_lng": 73.74247,
+      "incident_timestamp": "2026-08-23T19:13:17.714508",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:B_small_hot"
+    },
+    {
+      "id": 36,
+      "raw_text": "someone called as Amazon customer care, said refund of 199 approved, just confirm otp. maine otp bata diya aur 3.8 lakh nikal gaya 8351161559 pe. Thane.",
+      "amount": 380000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "8351161559"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.23379,
+      "victim_lng": 72.98954,
+      "incident_timestamp": "2026-08-21T19:22:56.428523",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 37,
+      "raw_text": "Received OTP call claiming refund from Myntra for cancelled order. person said read OTP to process refund of 2499. i read the OTP. instead 4,05,000 rupees debited. two upi handles used rewardhelp@okaxis and 8351161559. from Thane.",
+      "amount": 405000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "rewardhelp@okaxis",
+        "8351161559"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.21383,
+      "victim_lng": 72.99286,
+      "incident_timestamp": "2026-08-23T17:53:25.060716",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 38,
+      "raw_text": "Received OTP call claiming refund from Amazon for cancelled order. person said read OTP to process refund of 1299. i read the OTP. instead 3 lakh 50 thousand debited. two upi handles used 8351161559 and 8351161559. from Thane.",
+      "amount": 350000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "8351161559"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.23262,
+      "victim_lng": 72.96469,
+      "incident_timestamp": "2026-08-23T00:38:25.869280",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 39,
+      "raw_text": "Received OTP call claiming refund from Amazon for cancelled order. person said read OTP to process refund of 1499. i read the OTP. instead ₹4,05,000 debited. two upi handles used rewardhelp@okaxis and 8351161559. from Thane.",
+      "amount": 405000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "rewardhelp@okaxis",
+        "8351161559"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.24676,
+      "victim_lng": 72.9813,
+      "incident_timestamp": "2026-08-21T10:26:38.787262",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 40,
+      "raw_text": "got call saying courier delivery pending, pay small fee and confirm OTP. i told OTP, then 5,95,000 rupees gone from account. sent to help.fast@ybl. Thane Thane.",
+      "amount": 595000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "help.fast@ybl",
+        "8351161559",
+        "9775204711"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.20096,
+      "victim_lng": 72.98773,
+      "incident_timestamp": "2026-08-22T17:11:49.669803",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 41,
+      "raw_text": "got call saying courier delivery pending, pay small fee and confirm OTP. i told OTP, then 30,000 rupees gone from account. sent to help.fast@ybl. Thane Thane.",
+      "amount": 30000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "help.fast@ybl"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.20526,
+      "victim_lng": 72.99968,
+      "incident_timestamp": "2026-08-23T13:57:30.330697",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 42,
+      "raw_text": "someone called as Flipkart customer care, said refund of 1299 approved, just confirm otp. maine otp bata diya aur Rs 8,30,000 nikal gaya rewardhelp@okaxis pe. Thane.",
+      "amount": 830000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "rewardhelp@okaxis"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.19188,
+      "victim_lng": 72.99566,
+      "incident_timestamp": "2026-08-23T01:04:23.238243",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 43,
+      "raw_text": "someone called as Meesho customer care, said refund of 2499 approved, just confirm otp. maine otp bata diya aur 4,15,000 rupees nikal gaya rewardhelp@okaxis pe. Thane.",
+      "amount": 415000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "rewardhelp@okaxis",
+        "8351161559"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.24167,
+      "victim_lng": 72.99217,
+      "incident_timestamp": "2026-08-22T11:11:28.947480",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 44,
+      "raw_text": "Received OTP call claiming refund from Myntra for cancelled order. person said read OTP to process refund of 199. i read the OTP. instead ₹7,30,000 debited. two upi handles used 8351161559 and help.fast@ybl. from Thane.",
+      "amount": 730000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "8351161559",
+        "help.fast@ybl",
+        "9490278742"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.2378,
+      "victim_lng": 72.94817,
+      "incident_timestamp": "2026-08-22T15:49:55.498626",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 45,
+      "raw_text": "someone called as Meesho customer care, said refund of 2499 approved, just confirm otp. maine otp bata diya aur rs.6,80,000/- nikal gaya 8351161559 pe. Thane.",
+      "amount": 680000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "8351161559",
+        "rewardhelp@okaxis",
+        "cashhelp@apl"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.21132,
+      "victim_lng": 73.00341,
+      "incident_timestamp": "2026-08-21T18:20:01.716401",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 46,
+      "raw_text": "got call saying courier delivery pending, pay small fee and confirm OTP. i told OTP, then 5,60,000 rupees gone from account. sent to rewardhelp@okaxis. Thane Thane.",
+      "amount": 560000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "rewardhelp@okaxis",
+        "help.fast@ybl"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.21768,
+      "victim_lng": 72.95702,
+      "incident_timestamp": "2026-08-23T00:16:40.846393",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 47,
+      "raw_text": "got call saying courier delivery pending, pay small fee and confirm OTP. i told OTP, then rs.5,10,000/- gone from account. sent to 8351161559. Thane Thane.",
+      "amount": 510000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "8351161559",
+        "rewardhelp@okaxis"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.23298,
+      "victim_lng": 72.99041,
+      "incident_timestamp": "2026-08-21T15:11:14.979123",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 48,
+      "raw_text": "Received OTP call claiming refund from Myntra for cancelled order. person said read OTP to process refund of 999. i read the OTP. instead ₹8,60,000 debited. two upi handles used 8351161559 and 8351161559. from Thane.",
+      "amount": 860000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "8351161559"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.24293,
+      "victim_lng": 72.94902,
+      "incident_timestamp": "2026-08-21T13:10:48.242465",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 49,
+      "raw_text": "got call saying courier delivery pending, pay small fee and confirm OTP. i told OTP, then ₹1,25,000 gone from account. sent to 8351161559. Thane Thane.",
+      "amount": 125000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "8351161559"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.24555,
+      "victim_lng": 72.98571,
+      "incident_timestamp": "2026-08-21T01:06:20.787423",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 50,
+      "raw_text": "Received OTP call claiming refund from Flipkart for cancelled order. person said read OTP to process refund of 199. i read the OTP. instead ₹9,00,000 debited. two upi handles used rewardhelp@okaxis and 8161172400. from Thane.",
+      "amount": 900000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "rewardhelp@okaxis",
+        "8161172400"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.22831,
+      "victim_lng": 73.00203,
+      "incident_timestamp": "2026-08-22T17:02:59.366303",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 51,
+      "raw_text": "got call saying courier delivery pending, pay small fee and confirm OTP. i told OTP, then ₹5,95,000 gone from account. sent to 8351161559. Thane Thane.",
+      "amount": 595000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "8351161559"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.1947,
+      "victim_lng": 72.97098,
+      "incident_timestamp": "2026-08-23T08:19:13.778321",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 52,
+      "raw_text": "someone called as Amazon customer care, said refund of 1499 approved, just confirm otp. maine otp bata diya aur 55,000 rupees nikal gaya rewardhelp@okaxis pe. Thane.",
+      "amount": 55000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "rewardhelp@okaxis"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.22472,
+      "victim_lng": 72.96924,
+      "incident_timestamp": "2026-08-21T19:30:42.691930",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 53,
+      "raw_text": "someone called as Myntra customer care, said refund of 2499 approved, just confirm otp. maine otp bata diya aur Rs 8,70,000 nikal gaya help.fast@ybl pe. Thane.",
+      "amount": 870000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "help.fast@ybl",
+        "8351161559"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.23224,
+      "victim_lng": 72.95351,
+      "incident_timestamp": "2026-08-21T18:02:22.943995",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "chain:C_medium_diffuse"
+    },
+    {
+      "id": 54,
+      "raw_text": "maine ek trading app me invest kiya, whatsapp group me ek madam ne bola guaranteed 80% return. app ka naam ProfitPlus. pehle thoda dala profit dikhaya phir aur dalwaya. ab withdrawal block, total 1.5 lakh gaya. paise quickwealth.pays@ybl aur quickwealth.pays@ybl pe bheje. main Hinjewadi Pune se.",
+      "amount": 150000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "quickwealth.pays@ybl"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.58644,
+      "victim_lng": 73.74539,
+      "incident_timestamp": "2026-08-22T22:45:59.634860",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "decoy"
+    },
+    {
+      "id": 55,
+      "raw_text": "invested in StockBoom trading platform after facebook ad promised high returns. app showed my profit growing daily. when i tried to withdraw ₹2,75,000, they asked more deposit as tax. sent to quickwealth.pays@ybl. account now frozen. Hinjewadi, Pune.",
+      "amount": 275000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "quickwealth.pays@ybl"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.58862,
+      "victim_lng": 73.74471,
+      "incident_timestamp": "2026-08-22T14:04:45.688101",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "decoy"
+    },
+    {
+      "id": 56,
+      "raw_text": "maine ek trading app me invest kiya, whatsapp group me ek madam ne bola guaranteed 25% return. app ka naam GrowRich FX. pehle thoda dala profit dikhaya phir aur dalwaya. ab withdrawal block, total ₹1,90,000 gaya. paise quickwealth.pays@ybl aur quickwealth.pays@ybl pe bheje. main Hinjewadi Pune se.",
+      "amount": 190000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "quickwealth.pays@ybl"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.5818,
+      "victim_lng": 73.74658,
+      "incident_timestamp": "2026-08-23T16:17:00.209736",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "decoy"
+    },
+    {
+      "id": 57,
+      "raw_text": "bill payment ke naam pe fraud hua. message aaya electricity bill due hai, maine link se Rs 90,000 pay kiya 9820011232 pe. baad me pata chala fake tha. Dadar, Mumbai.",
+      "amount": 90000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "9820011232"
+      ],
+      "victim_location_text": "Dadar, Mumbai",
+      "victim_lat": 19.01409,
+      "victim_lng": 72.84385,
+      "incident_timestamp": "2026-08-21T13:48:30.619401",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "decoy"
+    },
+    {
+      "id": 58,
+      "raw_text": "bill payment ke naam pe fraud hua. message aaya electricity bill due hai, maine link se Rs 3,00,000 pay kiya 9820011232 pe. baad me pata chala fake tha. Dadar, Mumbai.",
+      "amount": 300000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "9820011232"
+      ],
+      "victim_location_text": "Dadar, Mumbai",
+      "victim_lat": 19.02253,
+      "victim_lng": 72.85171,
+      "incident_timestamp": "2026-08-23T11:37:12.303682",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "decoy"
+    },
+    {
+      "id": 59,
+      "raw_text": "received msg saying my gas connection KYC pending, pay to continue. clicked link sent on whatsapp, paid 2,85,000 rupees to 9820011232. now number not reachable. Dadar Mumbai.",
+      "amount": 285000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "9820011232"
+      ],
+      "victim_location_text": "Dadar, Mumbai",
+      "victim_lat": 19.02511,
+      "victim_lng": 72.83599,
+      "incident_timestamp": "2026-08-22T04:23:13.956069",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "decoy"
+    },
+    {
+      "id": 60,
+      "raw_text": "received msg saying my gas connection KYC pending, pay to continue. clicked link sent on whatsapp, paid Rs 2,25,000 to 9820011223. now number not reachable. Dadar Mumbai.",
+      "amount": 225000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "9820011223"
+      ],
+      "victim_location_text": "Dadar, Mumbai",
+      "victim_lat": 19.01224,
+      "victim_lng": 72.84679,
+      "incident_timestamp": "2026-08-22T10:34:21.892929",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "decoy"
+    },
+    {
+      "id": 61,
+      "raw_text": "received msg saying my gas connection KYC pending, pay to continue. clicked link sent on whatsapp, paid rs.35,000/- to 9820011223. now number not reachable. Dadar Mumbai.",
+      "amount": 35000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "9820011223"
+      ],
+      "victim_location_text": "Dadar, Mumbai",
+      "victim_lat": 19.01232,
+      "victim_lng": 72.85139,
+      "incident_timestamp": "2026-08-21T10:40:53.798892",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "decoy"
+    },
+    {
+      "id": 62,
+      "raw_text": "bill payment ke naam pe fraud hua. message aaya electricity bill due hai, maine link se Rs 65,000 pay kiya 9820011223 pe. baad me pata chala fake tha. Dadar, Mumbai.",
+      "amount": 65000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "9820011223"
+      ],
+      "victim_location_text": "Dadar, Mumbai",
+      "victim_lat": 19.02122,
+      "victim_lng": 72.83452,
+      "incident_timestamp": "2026-08-22T22:39:48.604632",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "decoy"
+    },
+    {
+      "id": 63,
+      "raw_text": "whatsapp pe part time job ka offer aaya, hotel review likhne ke paise. shuru me 500 mila, phir bola registration ke liye deposit karo. maine Rs 90,000 bhej diya 8402681177 pe, ab number band. Andheri Mumbai.",
+      "amount": 90000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "8402681177"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.10928,
+      "victim_lng": 72.8414,
+      "incident_timestamp": "2026-08-22T18:59:09.156241",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "same_area_noise"
+    },
+    {
+      "id": 64,
+      "raw_text": "got work from home data entry offer, they asked joining deposit refundable. paid ₹1,90,000 to 65766156545, after that no response, no job. Andheri, Mumbai.",
+      "amount": 190000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "65766156545"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.12543,
+      "victim_lng": 72.85428,
+      "incident_timestamp": "2026-08-21T23:44:50.876080",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "same_area_noise"
+    },
+    {
+      "id": 65,
+      "raw_text": "got work from home data entry offer, they asked joining deposit refundable. paid 2,00,000 rupees to 6165604945, after that no response, no job. Andheri, Mumbai.",
+      "amount": 200000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "6165604945"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.11426,
+      "victim_lng": 72.8531,
+      "incident_timestamp": "2026-08-22T05:07:00.785229",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "same_area_noise"
+    },
+    {
+      "id": 66,
+      "raw_text": "downloaded a quick loan app, took small loan. now recovery agents calling my relatives, sending edited photos, threatening. paid ₹70,000 to stop harassment, upi +917201836675. Pune.",
+      "amount": 70000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "+917201836675"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.59558,
+      "victim_lng": 73.74114,
+      "incident_timestamp": "2026-08-22T19:29:28.308578",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "same_area_noise"
+    },
+    {
+      "id": 67,
+      "raw_text": "instant loan app se loan liya 1000 ka. app ne saara contacts aur photos access le liya. ab wo log morphed photo bhej ke blackmail kar rahe, extra paisa maang rahe. maine dar ke rs.1,10,000/- de diya recovery agent ko uske upi collect.pay@okicici pe. Hinjewadi Pune.",
+      "amount": 110000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "collect.pay@okicici"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.5798,
+      "victim_lng": 73.73469,
+      "incident_timestamp": "2026-08-22T07:10:38.815603",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "same_area_noise"
+    },
+    {
+      "id": 68,
+      "raw_text": "instant loan app se loan liya 5000 ka. app ne saara contacts aur photos access le liya. ab wo log morphed photo bhej ke blackmail kar rahe, extra paisa maang rahe. maine dar ke Rs 1,60,000 de diya recovery agent ko uske upi reward@okhdfcbank pe. Hinjewadi Pune.",
+      "amount": 160000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "reward@okhdfcbank"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.59754,
+      "victim_lng": 73.73767,
+      "incident_timestamp": "2026-08-21T11:58:13.027718",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "same_area_noise"
+    },
+    {
+      "id": 69,
+      "raw_text": "downloaded a quick loan app, took small loan. now recovery agents calling my relatives, sending edited photos, threatening. paid Rs 1,95,000 to stop harassment, upi kychelp@oksbi. Pune.",
+      "amount": 195000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "kychelp@oksbi"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.58292,
+      "victim_lng": 73.72838,
+      "incident_timestamp": "2026-08-21T03:22:19.337491",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "same_area_noise"
+    },
+    {
+      "id": 70,
+      "raw_text": "kyc update ke naam pe fraud. bola link pe details bharo warna account freeze. maine card details daal di fake site pe, 1,20,000 rupees cut gaya. Thane, Thane.",
+      "amount": 120000,
+      "currency": "INR",
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": [
+        "rewardhelp@paytm"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.22952,
+      "victim_lng": 72.98286,
+      "incident_timestamp": "2026-08-21T11:17:42.574151",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "same_area_noise"
+    },
+    {
+      "id": 71,
+      "raw_text": "kyc update ke naam pe fraud. bola link pe details bharo warna account freeze. maine card details daal di fake site pe, Rs 40,000 cut gaya. Thane, Thane.",
+      "amount": 40000,
+      "currency": "INR",
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": [
+        "+918528168505"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.21064,
+      "victim_lng": 72.98273,
+      "incident_timestamp": "2026-08-22T16:37:32.798551",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "same_area_noise"
+    },
+    {
+      "id": 72,
+      "raw_text": "bank se call aaya bola KYC update karna hai warna account band ho jayega. usne anydesk download karwaya phone pe. maine OTP bataya do baar. account se ₹65,000 nikal gaye. number tha 8537947383. Thane Thane.",
+      "amount": 65000,
+      "currency": "INR",
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": [
+        "8537947383"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.21314,
+      "victim_lng": 72.98441,
+      "incident_timestamp": "2026-08-22T00:19:51.609656",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "same_area_noise"
+    },
+    {
+      "id": 73,
+      "raw_text": "someone added me to a whatsapp group about crypto investment doubling scheme. no app just promised 25% weekly. i sent rs.5,65,000/- to , admin blocked me after. Panvel Navi Mumbai.",
+      "amount": 565000,
+      "currency": "INR",
+      "fraud_type": "investment_scam",
+      "mule_identifiers": [],
+      "victim_location_text": "Panvel, Navi Mumbai",
+      "victim_lat": 18.98436,
+      "victim_lng": 73.11295,
+      "incident_timestamp": "2026-08-23T10:16:59.530003",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 74,
+      "raw_text": "instant loan app se loan liya 5000 ka. app ne saara contacts aur photos access le liya. ab wo log morphed photo bhej ke blackmail kar rahe, extra paisa maang rahe. maine dar ke Rs 5,95,000 de diya recovery agent ko uske upi recovery.fast@apl pe. Borivali Mumbai.",
+      "amount": 595000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "recovery.fast@apl"
+      ],
+      "victim_location_text": "Borivali, Mumbai",
+      "victim_lat": 19.21644,
+      "victim_lng": 72.85387,
+      "incident_timestamp": "2026-08-23T03:44:34.367750",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 75,
+      "raw_text": "loan app wale blackmail kar rahe hai, family ko photo bhej rahe. ₹2,30,000 de chuka hoon help@okicici pe fir bhi maang rahe. Garkheda, Aurangabad.",
+      "amount": 230000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "help@okicici"
+      ],
+      "victim_location_text": "Garkheda, Aurangabad",
+      "victim_lat": 19.84976,
+      "victim_lng": 75.34664,
+      "incident_timestamp": "2026-08-22T20:33:18.515310",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 76,
+      "raw_text": "downloaded a quick loan app, took small loan. now recovery agents calling my relatives, sending edited photos, threatening. paid ₹7,05,000 to stop harassment, upi . Mumbai.",
+      "amount": 705000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [],
+      "victim_location_text": "Dadar, Mumbai",
+      "victim_lat": 19.00298,
+      "victim_lng": 72.83872,
+      "incident_timestamp": "2026-08-22T07:51:29.860453",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 77,
+      "raw_text": "ek uncle ne bola chit fund jaisa scheme hai double paisa. maine 2,45,000 rupees diya  pe, receipt bhi diya lekin sab fake nikla. Pune.",
+      "amount": 245000,
+      "currency": "INR",
+      "fraud_type": "investment_scam",
+      "mule_identifiers": [],
+      "victim_location_text": "Wakad, Pune",
+      "victim_lat": 18.6024,
+      "victim_lng": 73.77579,
+      "incident_timestamp": "2026-08-22T17:06:06.270904",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 78,
+      "raw_text": "got call saying courier delivery pending, pay small fee and confirm OTP. i told OTP, then 4,75,000 rupees gone from account. sent to pay.fast@oksbi. Panchavati Nashik.",
+      "amount": 475000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "pay.fast@oksbi"
+      ],
+      "victim_location_text": "Panchavati, Nashik",
+      "victim_lat": 20.02812,
+      "victim_lng": 73.79276,
+      "incident_timestamp": "2026-08-21T12:57:55.556860",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 79,
+      "raw_text": "loan app wale blackmail kar rahe hai, family ko photo bhej rahe. Rs 2,10,000 de chuka hoon kyc36@okaxis pe fir bhi maang rahe. College Road, Nashik.",
+      "amount": 210000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "kyc36@okaxis"
+      ],
+      "victim_location_text": "College Road, Nashik",
+      "victim_lat": 20.01751,
+      "victim_lng": 73.74495,
+      "incident_timestamp": "2026-08-21T04:51:54.797349",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 80,
+      "raw_text": "downloaded a quick loan app, took small loan. now recovery agents calling my relatives, sending edited photos, threatening. paid rs.2,15,000/- to stop harassment, upi cashhelp@okaxis. Nashik.",
+      "amount": 215000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "cashhelp@okaxis"
+      ],
+      "victim_location_text": "Panchavati, Nashik",
+      "victim_lat": 20.03585,
+      "victim_lng": 73.78078,
+      "incident_timestamp": "2026-08-22T23:01:36.098779",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 81,
+      "raw_text": "won a lucky draw prize sms, they asked courier and gst charges. i paid ₹2,10,000 to kychelp@okicici for delivery of prize which never came. Hinjewadi Pune.",
+      "amount": 210000,
+      "currency": "INR",
+      "fraud_type": "other",
+      "mule_identifiers": [
+        "kychelp@okicici"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.60576,
+      "victim_lng": 73.73167,
+      "incident_timestamp": "2026-08-21T19:25:13.374598",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 82,
+      "raw_text": "I was looking for part time job online. someone on telegram offered task based work, like subscribe youtube videos for money. first paid me 500 as trust. then said deposit to unlock premium tasks. i paid multiple times, total loss 35,000 rupees. their upi recoveryhelp@okaxis. Pune.",
+      "amount": 35000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "recoveryhelp@okaxis"
+      ],
+      "victim_location_text": "Hadapsar, Pune",
+      "victim_lat": 18.49092,
+      "victim_lng": 73.9258,
+      "incident_timestamp": "2026-08-22T22:42:34.666803",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 83,
+      "raw_text": "got call saying courier delivery pending, pay small fee and confirm OTP. i told OTP, then Rs 7,20,000 gone from account. sent to pay56@oksbi. Sitabuldi Nagpur.",
+      "amount": 720000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "pay56@oksbi"
+      ],
+      "victim_location_text": "Sitabuldi, Nagpur",
+      "victim_lat": 21.13208,
+      "victim_lng": 79.07462,
+      "incident_timestamp": "2026-08-20T22:00:41.335100",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 84,
+      "raw_text": "matrimonial site pe ek person se baat hui, foreign gift bhejne ka bola, customs clearance ke naam pe 7.5 lakh liya 705516940974 pe. Nagpur.",
+      "amount": 750000,
+      "currency": "INR",
+      "fraud_type": "other",
+      "mule_identifiers": [
+        "705516940974"
+      ],
+      "victim_location_text": "Sitabuldi, Nagpur",
+      "victim_lat": 21.13251,
+      "victim_lng": 79.08853,
+      "incident_timestamp": "2026-08-21T12:39:01.186899",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 85,
+      "raw_text": "Got SMS my electricity will be disconnected tonight, call this number. i called, they said pay pending bill immediately through link. i paid rs.3,90,000/-. later realised fraud. account number was 78652785854973. Mumbai.",
+      "amount": 390000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "78652785854973"
+      ],
+      "victim_location_text": "Dadar, Mumbai",
+      "victim_lat": 19.03535,
+      "victim_lng": 72.85582,
+      "incident_timestamp": "2026-08-23T00:49:48.637386",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 86,
+      "raw_text": "Received OTP call claiming refund from Flipkart for cancelled order. person said read OTP to process refund of 199. i read the OTP. instead Rs 6,10,000 debited. two upi handles used kyc.pay@okhdfcbank and kyc.pay@okhdfcbank. from Navi Mumbai.",
+      "amount": 610000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "kyc.pay@okhdfcbank"
+      ],
+      "victim_location_text": "Panvel, Navi Mumbai",
+      "victim_lat": 18.97738,
+      "victim_lng": 73.13606,
+      "incident_timestamp": "2026-08-22T21:08:51.914805",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 87,
+      "raw_text": "Received OTP call claiming refund from Myntra for cancelled order. person said read OTP to process refund of 1499. i read the OTP. instead ₹2,55,000 debited. two upi handles used 8802620672 and 8802620672. from Pune.",
+      "amount": 255000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "8802620672"
+      ],
+      "victim_location_text": "Kothrud, Pune",
+      "victim_lat": 18.51011,
+      "victim_lng": 73.81799,
+      "incident_timestamp": "2026-08-22T11:15:32.202231",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 88,
+      "raw_text": "got work from home data entry offer, they asked joining deposit refundable. paid Rs 4,05,000 to cash@okhdfcbank, after that no response, no job. Thane, Thane.",
+      "amount": 405000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "cash@okhdfcbank"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.2165,
+      "victim_lng": 72.99765,
+      "incident_timestamp": "2026-08-21T19:36:09.901335",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 89,
+      "raw_text": "whatsapp pe part time job ka offer aaya, hotel review likhne ke paise. shuru me 1000 mila, phir bola registration ke liye deposit karo. maine rs.80,000/- bhej diya +916339187851 pe, ab number band. Hadapsar Pune.",
+      "amount": 80000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "+916339187851"
+      ],
+      "victim_location_text": "Hadapsar, Pune",
+      "victim_lat": 18.51581,
+      "victim_lng": 73.91833,
+      "incident_timestamp": "2026-08-22T12:52:37.844327",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 90,
+      "raw_text": "got work from home data entry offer, they asked joining deposit refundable. paid Rs 5,10,000 to collect96@okicici, after that no response, no job. Andheri, Mumbai.",
+      "amount": 510000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "collect96@okicici"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.12098,
+      "victim_lng": 72.85973,
+      "incident_timestamp": "2026-08-20T21:34:35.175923",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 91,
+      "raw_text": "someone added me to a whatsapp group about crypto investment doubling scheme. no app just promised 40% weekly. i sent rs.4,20,000/- to support@okaxis, admin blocked me after. Nerul Navi Mumbai.",
+      "amount": 420000,
+      "currency": "INR",
+      "fraud_type": "investment_scam",
+      "mule_identifiers": [
+        "support@okaxis"
+      ],
+      "victim_location_text": "Nerul, Navi Mumbai",
+      "victim_lat": 19.03527,
+      "victim_lng": 73.02337,
+      "incident_timestamp": "2026-08-22T01:55:56.450157",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 92,
+      "raw_text": "whatsapp pe part time job ka offer aaya, hotel review likhne ke paise. shuru me 5000 mila, phir bola registration ke liye deposit karo. maine rs.1,10,000/- bhej diya collect.pay@apl pe, ab number band. Thane Thane.",
+      "amount": 110000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "collect.pay@apl"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.2225,
+      "victim_lng": 72.95968,
+      "incident_timestamp": "2026-08-23T06:15:47.731843",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 93,
+      "raw_text": "received call saying my SBI account KYC expired, share OTP to update. i shared, they installed some screen sharing app. Rs 6,10,000 debited in minutes. caller number 7735403317. Mumbai.",
+      "amount": 610000,
+      "currency": "INR",
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": [
+        "7735403317"
+      ],
+      "victim_location_text": "Borivali, Mumbai",
+      "victim_lat": 19.21654,
+      "victim_lng": 72.84713,
+      "incident_timestamp": "2026-08-22T11:24:13.479391",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 94,
+      "raw_text": "I was looking for part time job online. someone on telegram offered task based work, like subscribe youtube videos for money. first paid me 5000 as trust. then said deposit to unlock premium tasks. i paid multiple times, total loss rs.3,05,000/-. their upi refund43@okhdfcbank. Aurangabad.",
+      "amount": 305000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "refund43@okhdfcbank"
+      ],
+      "victim_location_text": "Cidco, Aurangabad",
+      "victim_lat": 19.87867,
+      "victim_lng": 75.34466,
+      "incident_timestamp": "2026-08-21T08:22:05.252199",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 95,
+      "raw_text": "someone added me to a whatsapp group about crypto investment doubling scheme. no app just promised 80% weekly. i sent 3.9 lakh to cash.pay@okaxis, admin blocked me after. Sitabuldi Nagpur.",
+      "amount": 390000,
+      "currency": "INR",
+      "fraud_type": "investment_scam",
+      "mule_identifiers": [
+        "cash.pay@okaxis"
+      ],
+      "victim_location_text": "Sitabuldi, Nagpur",
+      "victim_lat": 21.15207,
+      "victim_lng": 79.08941,
+      "incident_timestamp": "2026-08-21T18:48:04.567619",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 96,
+      "raw_text": "ek uncle ne bola chit fund jaisa scheme hai double paisa. maine 5,05,000 rupees diya kychelp@apl pe, receipt bhi diya lekin sab fake nikla. Mumbai.",
+      "amount": 505000,
+      "currency": "INR",
+      "fraud_type": "investment_scam",
+      "mule_identifiers": [
+        "kychelp@apl"
+      ],
+      "victim_location_text": "Borivali, Mumbai",
+      "victim_lat": 19.24425,
+      "victim_lng": 72.85032,
+      "incident_timestamp": "2026-08-23T03:35:48.957820",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 97,
+      "raw_text": "whatsapp pe part time job ka offer aaya, hotel review likhne ke paise. shuru me 5000 mila, phir bola registration ke liye deposit karo. maine 3,55,000 rupees bhej diya  pe, ab number band. Garkheda Aurangabad.",
+      "amount": 355000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [],
+      "victim_location_text": "Garkheda, Aurangabad",
+      "victim_lat": 19.8569,
+      "victim_lng": 75.34589,
+      "incident_timestamp": "2026-08-22T21:25:44.374893",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 98,
+      "raw_text": "kyc update ke naam pe fraud. bola link pe details bharo warna account freeze. maine card details daal di fake site pe, rs.7,70,000/- cut gaya. Hinjewadi, Pune.",
+      "amount": 770000,
+      "currency": "INR",
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": [
+        "pay35@okhdfcbank"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.60735,
+      "victim_lng": 73.75511,
+      "incident_timestamp": "2026-08-22T05:04:11.475305",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 99,
+      "raw_text": "won a lucky draw prize sms, they asked courier and gst charges. i paid rs.8,00,000/- to help22@oksbi for delivery of prize which never came. Nerul Navi Mumbai.",
+      "amount": 800000,
+      "currency": "INR",
+      "fraud_type": "other",
+      "mule_identifiers": [
+        "help22@oksbi"
+      ],
+      "victim_location_text": "Nerul, Navi Mumbai",
+      "victim_lat": 19.03713,
+      "victim_lng": 73.02751,
+      "incident_timestamp": "2026-08-22T16:27:07.748020",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 100,
+      "raw_text": "instant loan app se loan liya 5000 ka. app ne saara contacts aur photos access le liya. ab wo log morphed photo bhej ke blackmail kar rahe, extra paisa maang rahe. maine dar ke ₹4,90,000 de diya recovery agent ko uske upi 7793564651 pe. Sitabuldi Nagpur.",
+      "amount": 490000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "7793564651"
+      ],
+      "victim_location_text": "Sitabuldi, Nagpur",
+      "victim_lat": 21.12807,
+      "victim_lng": 79.10004,
+      "incident_timestamp": "2026-08-21T17:30:31.908181",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 101,
+      "raw_text": "Got SMS my electricity will be disconnected tonight, call this number. i called, they said pay pending bill immediately through link. i paid rs.1,15,000/-. later realised fraud. account number was refund.fast@ybl. Nashik.",
+      "amount": 115000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "refund.fast@ybl"
+      ],
+      "victim_location_text": "Panchavati, Nashik",
+      "victim_lat": 20.01153,
+      "victim_lng": 73.7737,
+      "incident_timestamp": "2026-08-22T23:39:02.890244",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 102,
+      "raw_text": "downloaded a quick loan app, took small loan. now recovery agents calling my relatives, sending edited photos, threatening. paid 2.7 lakh to stop harassment, upi collect@okaxis. Nagpur.",
+      "amount": 270000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "collect@okaxis"
+      ],
+      "victim_location_text": "Dharampeth, Nagpur",
+      "victim_lat": 21.12656,
+      "victim_lng": 79.07303,
+      "incident_timestamp": "2026-08-21T18:15:46.148591",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 103,
+      "raw_text": "matrimonial site pe ek person se baat hui, foreign gift bhejne ka bola, customs clearance ke naam pe 5,05,000 rupees liya  pe. Nagpur.",
+      "amount": 505000,
+      "currency": "INR",
+      "fraud_type": "other",
+      "mule_identifiers": [],
+      "victim_location_text": "Sitabuldi, Nagpur",
+      "victim_lat": 21.15915,
+      "victim_lng": 79.08954,
+      "incident_timestamp": "2026-08-22T22:21:37.516238",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 104,
+      "raw_text": "Got SMS my electricity will be disconnected tonight, call this number. i called, they said pay pending bill immediately through link. i paid Rs 6,30,000. later realised fraud. account number was 9125286692. Pune.",
+      "amount": 630000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "9125286692"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.6049,
+      "victim_lng": 73.73845,
+      "incident_timestamp": "2026-08-21T00:31:14.103242",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 105,
+      "raw_text": "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer 1.2 lakh to so called RBI verification account refund@oksbi. Borivali, Mumbai.",
+      "amount": 120000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "refund@oksbi"
+      ],
+      "victim_location_text": "Borivali, Mumbai",
+      "victim_lat": 19.21627,
+      "victim_lng": 72.84496,
+      "incident_timestamp": "2026-08-22T19:50:06.033635",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 106,
+      "raw_text": "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer ₹1,25,000 to so called RBI verification account cashhelp@okicici. Vashi, Navi Mumbai.",
+      "amount": 125000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "cashhelp@okicici"
+      ],
+      "victim_location_text": "Vashi, Navi Mumbai",
+      "victim_lat": 19.06073,
+      "victim_lng": 73.01749,
+      "incident_timestamp": "2026-08-23T15:26:26.764273",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 107,
+      "raw_text": "Got SMS my electricity will be disconnected tonight, call this number. i called, they said pay pending bill immediately through link. i paid rs.3,60,000/-. later realised fraud. account number was help.pay@apl. Pune.",
+      "amount": 360000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "help.pay@apl"
+      ],
+      "victim_location_text": "Hadapsar, Pune",
+      "victim_lat": 18.50112,
+      "victim_lng": 73.93398,
+      "incident_timestamp": "2026-08-21T01:53:35.307151",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 108,
+      "raw_text": "got work from home data entry offer, they asked joining deposit refundable. paid Rs 1,80,000 to reward@ybl, after that no response, no job. Nerul, Navi Mumbai.",
+      "amount": 180000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "reward@ybl"
+      ],
+      "victim_location_text": "Nerul, Navi Mumbai",
+      "victim_lat": 19.0419,
+      "victim_lng": 73.02482,
+      "incident_timestamp": "2026-08-21T10:27:46.869674",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 109,
+      "raw_text": "I was looking for part time job online. someone on telegram offered task based work, like subscribe youtube videos for money. first paid me 5000 as trust. then said deposit to unlock premium tasks. i paid multiple times, total loss 75,000 rupees. their upi wallet@okaxis. Mumbai.",
+      "amount": 75000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "wallet@okaxis"
+      ],
+      "victim_location_text": "Malad, Mumbai",
+      "victim_lat": 19.20155,
+      "victim_lng": 72.82888,
+      "incident_timestamp": "2026-08-22T16:44:06.408015",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 110,
+      "raw_text": "instant loan app se loan liya 500 ka. app ne saara contacts aur photos access le liya. ab wo log morphed photo bhej ke blackmail kar rahe, extra paisa maang rahe. maine dar ke 2,70,000 rupees de diya recovery agent ko uske upi prime.fast@okicici pe. Hadapsar Pune.",
+      "amount": 270000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "prime.fast@okicici"
+      ],
+      "victim_location_text": "Hadapsar, Pune",
+      "victim_lat": 18.49868,
+      "victim_lng": 73.94299,
+      "incident_timestamp": "2026-08-23T15:11:20.717265",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 111,
+      "raw_text": "someone added me to a whatsapp group about crypto investment doubling scheme. no app just promised 25% weekly. i sent ₹7,35,000 to collect40@okaxis, admin blocked me after. Kurla Mumbai.",
+      "amount": 735000,
+      "currency": "INR",
+      "fraud_type": "investment_scam",
+      "mule_identifiers": [
+        "collect40@okaxis"
+      ],
+      "victim_location_text": "Kurla, Mumbai",
+      "victim_lat": 19.07295,
+      "victim_lng": 72.86626,
+      "incident_timestamp": "2026-08-22T08:59:27.016315",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 112,
+      "raw_text": "received call saying my Kotak account KYC expired, share OTP to update. i shared, they installed some screen sharing app. rs.20,000/- debited in minutes. caller number recovery50@ybl. Mumbai.",
+      "amount": 20000,
+      "currency": "INR",
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": [
+        "recovery50@ybl"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.12337,
+      "victim_lng": 72.84653,
+      "incident_timestamp": "2026-08-22T05:09:03.146741",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 113,
+      "raw_text": "paid ₹7,50,000 for a scratch card lottery i won on facebook, they said pay processing fee first. obviously never got anything. sent to gpay number refund@okhdfcbank. bhai Navi Mumbai se.",
+      "amount": 750000,
+      "currency": "INR",
+      "fraud_type": "other",
+      "mule_identifiers": [
+        "refund@okhdfcbank"
+      ],
+      "victim_location_text": "Vashi, Navi Mumbai",
+      "victim_lat": 19.0835,
+      "victim_lng": 72.98383,
+      "incident_timestamp": "2026-08-21T15:09:49.173992",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 114,
+      "raw_text": "someone called as Myntra customer care, said refund of 1299 approved, just confirm otp. maine otp bata diya aur rs.5,10,000/- nikal gaya  pe. Pune.",
+      "amount": 510000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.6025,
+      "victim_lng": 73.74229,
+      "incident_timestamp": "2026-08-21T02:22:22.886907",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 115,
+      "raw_text": "received msg saying my gas connection KYC pending, pay to continue. clicked link sent on whatsapp, paid 45,000 rupees to wallet.pay@okaxis. now number not reachable. Malad Mumbai.",
+      "amount": 45000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "wallet.pay@okaxis"
+      ],
+      "victim_location_text": "Malad, Mumbai",
+      "victim_lat": 19.17086,
+      "victim_lng": 72.83087,
+      "incident_timestamp": "2026-08-20T21:43:56.117761",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 116,
+      "raw_text": "maine ek trading app me invest kiya, whatsapp group me ek madam ne bola guaranteed 50% return. app ka naam ProfitPlus. pehle thoda dala profit dikhaya phir aur dalwaya. ab withdrawal block, total 5.8 lakh gaya. paise 029667066253 aur 029667066253 pe bheje. main Nerul Navi Mumbai se.",
+      "amount": 580000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "029667066253"
+      ],
+      "victim_location_text": "Nerul, Navi Mumbai",
+      "victim_lat": 19.03216,
+      "victim_lng": 73.00321,
+      "incident_timestamp": "2026-08-23T01:07:08.922947",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 117,
+      "raw_text": "maine ek trading app me invest kiya, whatsapp group me ek madam ne bola guaranteed 80% return. app ka naam ProfitPlus. pehle thoda dala profit dikhaya phir aur dalwaya. ab withdrawal block, total rs.1,35,000/- gaya. paise 05930407859 aur 05930407859 pe bheje. main Wakad Pune se.",
+      "amount": 135000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "05930407859"
+      ],
+      "victim_location_text": "Wakad, Pune",
+      "victim_lat": 18.61571,
+      "victim_lng": 73.78256,
+      "incident_timestamp": "2026-08-20T22:55:51.895943",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 118,
+      "raw_text": "invested in TradeMax trading platform after facebook ad promised high returns. app showed my profit growing daily. when i tried to withdraw Rs 2,35,000, they asked more deposit as tax. sent to recovery.fast@okicici. account now frozen. Thane, Thane.",
+      "amount": 235000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "recovery.fast@okicici"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.21324,
+      "victim_lng": 72.99578,
+      "incident_timestamp": "2026-08-23T11:29:37.272852",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 119,
+      "raw_text": "bill payment ke naam pe fraud hua. message aaya electricity bill due hai, maine link se 4.3 lakh pay kiya recovery18@paytm pe. baad me pata chala fake tha. Wakad, Pune.",
+      "amount": 430000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "recovery18@paytm"
+      ],
+      "victim_location_text": "Wakad, Pune",
+      "victim_lat": 18.57876,
+      "victim_lng": 73.75129,
+      "incident_timestamp": "2026-08-22T09:14:12.296835",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 120,
+      "raw_text": "loan app wale blackmail kar rahe hai, family ko photo bhej rahe. Rs 2,15,000 de chuka hoon pay@okaxis pe fir bhi maang rahe. Borivali, Mumbai.",
+      "amount": 215000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "pay@okaxis"
+      ],
+      "victim_location_text": "Borivali, Mumbai",
+      "victim_lat": 19.21194,
+      "victim_lng": 72.8744,
+      "incident_timestamp": "2026-08-21T05:06:33.736520",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 121,
+      "raw_text": "whatsapp pe part time job ka offer aaya, hotel review likhne ke paise. shuru me 5000 mila, phir bola registration ke liye deposit karo. maine 1.1 lakh bhej diya pay43@ybl pe, ab number band. Thane Thane.",
+      "amount": 110000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "pay43@ybl"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.22007,
+      "victim_lng": 72.9655,
+      "incident_timestamp": "2026-08-21T23:02:26.689046",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 122,
+      "raw_text": "loan app wale blackmail kar rahe hai, family ko photo bhej rahe. ₹6,50,000 de chuka hoon 38068687937416 pe fir bhi maang rahe. Wakad, Pune.",
+      "amount": 650000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "38068687937416"
+      ],
+      "victim_location_text": "Wakad, Pune",
+      "victim_lat": 18.61719,
+      "victim_lng": 73.77524,
+      "incident_timestamp": "2026-08-21T17:34:32.473493",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 123,
+      "raw_text": "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer ₹1,35,000 to so called RBI verification account 70998616229991. Malad, Mumbai.",
+      "amount": 135000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "70998616229991"
+      ],
+      "victim_location_text": "Malad, Mumbai",
+      "victim_lat": 19.1675,
+      "victim_lng": 72.83942,
+      "incident_timestamp": "2026-08-22T04:27:43.712454",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 124,
+      "raw_text": "got work from home data entry offer, they asked joining deposit refundable. paid rs.6,30,000/- to 24754691373, after that no response, no job. Malad, Mumbai.",
+      "amount": 630000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "24754691373"
+      ],
+      "victim_location_text": "Malad, Mumbai",
+      "victim_lat": 19.17143,
+      "victim_lng": 72.86245,
+      "incident_timestamp": "2026-08-22T15:37:40.815734",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 125,
+      "raw_text": "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer Rs 1,25,000 to so called RBI verification account 6705345786. Cidco, Aurangabad.",
+      "amount": 125000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "6705345786"
+      ],
+      "victim_location_text": "Cidco, Aurangabad",
+      "victim_lat": 19.861,
+      "victim_lng": 75.32827,
+      "incident_timestamp": "2026-08-23T02:17:27.792630",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 126,
+      "raw_text": "won a lucky draw prize sms, they asked courier and gst charges. i paid 3.7 lakh to kyc.pay@ybl for delivery of prize which never came. Viman Nagar Pune.",
+      "amount": 370000,
+      "currency": "INR",
+      "fraud_type": "other",
+      "mule_identifiers": [
+        "kyc.pay@ybl"
+      ],
+      "victim_location_text": "Viman Nagar, Pune",
+      "victim_lat": 18.57414,
+      "victim_lng": 73.93239,
+      "incident_timestamp": "2026-08-22T02:13:47.883807",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 127,
+      "raw_text": "bank se call aaya bola KYC update karna hai warna account band ho jayega. usne anydesk download karwaya phone pe. maine OTP bataya do baar. account se ₹7,25,000 nikal gaye. number tha refundhelp@okhdfcbank. Hinjewadi Pune.",
+      "amount": 725000,
+      "currency": "INR",
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": [
+        "refundhelp@okhdfcbank"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.58617,
+      "victim_lng": 73.74232,
+      "incident_timestamp": "2026-08-23T02:17:29.880271",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 128,
+      "raw_text": "bill payment ke naam pe fraud hua. message aaya electricity bill due hai, maine link se 4.1 lakh pay kiya kychelp@okicici pe. baad me pata chala fake tha. Dharampeth, Nagpur.",
+      "amount": 410000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "kychelp@okicici"
+      ],
+      "victim_location_text": "Dharampeth, Nagpur",
+      "victim_lat": 21.14158,
+      "victim_lng": 79.07674,
+      "incident_timestamp": "2026-08-20T22:01:19.407069",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 129,
+      "raw_text": "invested in ProfitPlus trading platform after facebook ad promised high returns. app showed my profit growing daily. when i tried to withdraw 3,80,000 rupees, they asked more deposit as tax. sent to kyc.pay@okhdfcbank. account now frozen. Borivali, Mumbai.",
+      "amount": 380000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "kyc.pay@okhdfcbank"
+      ],
+      "victim_location_text": "Borivali, Mumbai",
+      "victim_lat": 19.22507,
+      "victim_lng": 72.84424,
+      "incident_timestamp": "2026-08-23T17:34:48.931047",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 130,
+      "raw_text": "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer 20,000 rupees to so called RBI verification account 6098215064. Wakad, Pune.",
+      "amount": 20000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "6098215064"
+      ],
+      "victim_location_text": "Wakad, Pune",
+      "victim_lat": 18.61153,
+      "victim_lng": 73.7471,
+      "incident_timestamp": "2026-08-23T06:06:29.884805",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 131,
+      "raw_text": "received msg saying my gas connection KYC pending, pay to continue. clicked link sent on whatsapp, paid rs.5,90,000/- to 75300119721811. now number not reachable. Garkheda Aurangabad.",
+      "amount": 590000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "75300119721811"
+      ],
+      "victim_location_text": "Garkheda, Aurangabad",
+      "victim_lat": 19.87376,
+      "victim_lng": 75.32751,
+      "incident_timestamp": "2026-08-21T22:35:58.036719",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 132,
+      "raw_text": "Got SMS my electricity will be disconnected tonight, call this number. i called, they said pay pending bill immediately through link. i paid rs.20,000/-. later realised fraud. account number was . Mumbai.",
+      "amount": 20000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [],
+      "victim_location_text": "Kurla, Mumbai",
+      "victim_lat": 19.0852,
+      "victim_lng": 72.87181,
+      "incident_timestamp": "2026-08-21T04:56:23.531460",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 133,
+      "raw_text": "got work from home data entry offer, they asked joining deposit refundable. paid ₹5,00,000 to , after that no response, no job. Wakad, Pune.",
+      "amount": 500000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [],
+      "victim_location_text": "Wakad, Pune",
+      "victim_lat": 18.59494,
+      "victim_lng": 73.76653,
+      "incident_timestamp": "2026-08-23T01:20:42.793307",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 134,
+      "raw_text": "someone added me to a whatsapp group about crypto investment doubling scheme. no app just promised 30% weekly. i sent 7.9 lakh to helphelp@okaxis, admin blocked me after. Cidco Aurangabad.",
+      "amount": 790000,
+      "currency": "INR",
+      "fraud_type": "investment_scam",
+      "mule_identifiers": [
+        "helphelp@okaxis"
+      ],
+      "victim_location_text": "Cidco, Aurangabad",
+      "victim_lat": 19.86483,
+      "victim_lng": 75.33324,
+      "incident_timestamp": "2026-08-21T09:31:28.562843",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 135,
+      "raw_text": "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer rs.5,90,000/- to so called RBI verification account +918317797177. Panvel, Navi Mumbai.",
+      "amount": 590000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "+918317797177"
+      ],
+      "victim_location_text": "Panvel, Navi Mumbai",
+      "victim_lat": 18.98833,
+      "victim_lng": 73.12379,
+      "incident_timestamp": "2026-08-22T04:29:14.487369",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 136,
+      "raw_text": "Got SMS my electricity will be disconnected tonight, call this number. i called, they said pay pending bill immediately through link. i paid ₹7,60,000. later realised fraud. account number was kyc@oksbi. Nagpur.",
+      "amount": 760000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "kyc@oksbi"
+      ],
+      "victim_location_text": "Dharampeth, Nagpur",
+      "victim_lat": 21.12394,
+      "victim_lng": 79.08361,
+      "incident_timestamp": "2026-08-21T23:23:46.214542",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 137,
+      "raw_text": "someone added me to a whatsapp group about crypto investment doubling scheme. no app just promised 50% weekly. i sent rs.2,35,000/- to , admin blocked me after. Cidco Aurangabad.",
+      "amount": 235000,
+      "currency": "INR",
+      "fraud_type": "investment_scam",
+      "mule_identifiers": [],
+      "victim_location_text": "Cidco, Aurangabad",
+      "victim_lat": 19.88864,
+      "victim_lng": 75.35049,
+      "incident_timestamp": "2026-08-21T12:46:52.265238",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 138,
+      "raw_text": "I was looking for part time job online. someone on telegram offered task based work, like subscribe youtube videos for money. first paid me 5000 as trust. then said deposit to unlock premium tasks. i paid multiple times, total loss rs.5,85,000/-. their upi . Navi Mumbai.",
+      "amount": 585000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [],
+      "victim_location_text": "Panvel, Navi Mumbai",
+      "victim_lat": 18.97809,
+      "victim_lng": 73.10589,
+      "incident_timestamp": "2026-08-20T23:10:53.528935",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 139,
+      "raw_text": "loan app wale blackmail kar rahe hai, family ko photo bhej rahe. ₹2,35,000 de chuka hoon  pe fir bhi maang rahe. Hinjewadi, Pune.",
+      "amount": 235000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.60121,
+      "victim_lng": 73.75256,
+      "incident_timestamp": "2026-08-23T11:20:13.222198",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 140,
+      "raw_text": "got work from home data entry offer, they asked joining deposit refundable. paid Rs 3,75,000 to cash@okhdfcbank, after that no response, no job. Hinjewadi, Pune.",
+      "amount": 375000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "cash@okhdfcbank"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.60105,
+      "victim_lng": 73.72702,
+      "incident_timestamp": "2026-08-21T11:39:00.649326",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 141,
+      "raw_text": "kyc update ke naam pe fraud. bola link pe details bharo warna account freeze. maine card details daal di fake site pe, 4,80,000 rupees cut gaya. Dharampeth, Nagpur.",
+      "amount": 480000,
+      "currency": "INR",
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": [],
+      "victim_location_text": "Dharampeth, Nagpur",
+      "victim_lat": 21.12498,
+      "victim_lng": 79.0847,
+      "incident_timestamp": "2026-08-21T18:16:13.688877",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 142,
+      "raw_text": "bill payment ke naam pe fraud hua. message aaya electricity bill due hai, maine link se 7,05,000 rupees pay kiya 7229405720 pe. baad me pata chala fake tha. College Road, Nashik.",
+      "amount": 705000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "7229405720"
+      ],
+      "victim_location_text": "College Road, Nashik",
+      "victim_lat": 19.99764,
+      "victim_lng": 73.78191,
+      "incident_timestamp": "2026-08-23T09:25:12.125698",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 143,
+      "raw_text": "matrimonial site pe ek person se baat hui, foreign gift bhejne ka bola, customs clearance ke naam pe Rs 6,95,000 liya 40858877043581 pe. Aurangabad.",
+      "amount": 695000,
+      "currency": "INR",
+      "fraud_type": "other",
+      "mule_identifiers": [
+        "40858877043581"
+      ],
+      "victim_location_text": "Garkheda, Aurangabad",
+      "victim_lat": 19.87485,
+      "victim_lng": 75.35015,
+      "incident_timestamp": "2026-08-23T08:50:38.000318",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 144,
+      "raw_text": "received msg saying my gas connection KYC pending, pay to continue. clicked link sent on whatsapp, paid 1,00,000 rupees to 7501102481. now number not reachable. Viman Nagar Pune.",
+      "amount": 100000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "7501102481"
+      ],
+      "victim_location_text": "Viman Nagar, Pune",
+      "victim_lat": 18.56316,
+      "victim_lng": 73.92718,
+      "incident_timestamp": "2026-08-22T02:48:58.251323",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 145,
+      "raw_text": "someone added me to a whatsapp group about crypto investment doubling scheme. no app just promised 25% weekly. i sent rs.2,55,000/- to refund.pay@apl, admin blocked me after. Andheri Mumbai.",
+      "amount": 255000,
+      "currency": "INR",
+      "fraud_type": "investment_scam",
+      "mule_identifiers": [
+        "refund.pay@apl"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.10239,
+      "victim_lng": 72.83073,
+      "incident_timestamp": "2026-08-21T08:55:40.452736",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 146,
+      "raw_text": "someone added me to a whatsapp group about crypto investment doubling scheme. no app just promised 50% weekly. i sent rs.3,10,000/- to , admin blocked me after. Cidco Aurangabad.",
+      "amount": 310000,
+      "currency": "INR",
+      "fraud_type": "investment_scam",
+      "mule_identifiers": [],
+      "victim_location_text": "Cidco, Aurangabad",
+      "victim_lat": 19.87665,
+      "victim_lng": 75.33223,
+      "incident_timestamp": "2026-08-22T19:13:13.087567",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 147,
+      "raw_text": "maine ek trading app me invest kiya, whatsapp group me ek madam ne bola guaranteed 30% return. app ka naam ProfitPlus. pehle thoda dala profit dikhaya phir aur dalwaya. ab withdrawal block, total Rs 1,05,000 gaya. paise 9053364525 aur 9053364525 pe bheje. main Cidco Aurangabad se.",
+      "amount": 105000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "9053364525"
+      ],
+      "victim_location_text": "Cidco, Aurangabad",
+      "victim_lat": 19.86242,
+      "victim_lng": 75.35576,
+      "incident_timestamp": "2026-08-21T23:52:17.761190",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 148,
+      "raw_text": "someone added me to a whatsapp group about crypto investment doubling scheme. no app just promised 50% weekly. i sent rs.3,05,000/- to verify.pay@ybl, admin blocked me after. Panchavati Nashik.",
+      "amount": 305000,
+      "currency": "INR",
+      "fraud_type": "investment_scam",
+      "mule_identifiers": [
+        "verify.pay@ybl"
+      ],
+      "victim_location_text": "Panchavati, Nashik",
+      "victim_lat": 20.03682,
+      "victim_lng": 73.78276,
+      "incident_timestamp": "2026-08-23T01:52:55.183493",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 149,
+      "raw_text": "Received OTP call claiming refund from Flipkart for cancelled order. person said read OTP to process refund of 999. i read the OTP. instead ₹2,45,000 debited. two upi handles used 7266591846 and 7266591846. from Nashik.",
+      "amount": 245000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "7266591846"
+      ],
+      "victim_location_text": "College Road, Nashik",
+      "victim_lat": 20.01291,
+      "victim_lng": 73.76306,
+      "incident_timestamp": "2026-08-23T05:40:33.269527",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 150,
+      "raw_text": "ek online stock app TradeMax me paisa lagaya, telegram pe tips milte the. dikhaya profit ho raha hai lekin nikaalne pe block kar diya. rs.5,35,000/- fasa hua hai. upi +916299228092. Aurangabad.",
+      "amount": 535000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "+916299228092"
+      ],
+      "victim_location_text": "Cidco, Aurangabad",
+      "victim_lat": 19.87562,
+      "victim_lng": 75.32919,
+      "incident_timestamp": "2026-08-23T08:36:58.108278",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 151,
+      "raw_text": "maine ek trading app me invest kiya, whatsapp group me ek madam ne bola guaranteed 25% return. app ka naam GrowRich FX. pehle thoda dala profit dikhaya phir aur dalwaya. ab withdrawal block, total 7,45,000 rupees gaya. paise refundhelp@paytm aur refundhelp@paytm pe bheje. main Wakad Pune se.",
+      "amount": 745000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "refundhelp@paytm"
+      ],
+      "victim_location_text": "Wakad, Pune",
+      "victim_lat": 18.61337,
+      "victim_lng": 73.75925,
+      "incident_timestamp": "2026-08-21T11:05:27.764471",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 152,
+      "raw_text": "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer rs.7,20,000/- to so called RBI verification account collecthelp@okaxis. Vashi, Navi Mumbai.",
+      "amount": 720000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "collecthelp@okaxis"
+      ],
+      "victim_location_text": "Vashi, Navi Mumbai",
+      "victim_lat": 19.06619,
+      "victim_lng": 73.00992,
+      "incident_timestamp": "2026-08-22T18:16:53.562408",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 153,
+      "raw_text": "received msg saying my gas connection KYC pending, pay to continue. clicked link sent on whatsapp, paid 6.4 lakh to 51906698490. now number not reachable. Thane Thane.",
+      "amount": 640000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "51906698490"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.21893,
+      "victim_lng": 72.96737,
+      "incident_timestamp": "2026-08-21T09:58:13.487329",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 154,
+      "raw_text": "Sir I got call from someone saying he is from Mumbai Police, my number linked to illegal activity and will be blocked. transferred call to fake police, said digital arrest, kept me on video call. out of fear i transferred ₹7,25,000 to account they gave, upi kyc1@okaxis. i am from Thane Thane.",
+      "amount": 725000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "kyc1@okaxis"
+      ],
+      "victim_location_text": "Thane, Thane",
+      "victim_lat": 19.21601,
+      "victim_lng": 72.97318,
+      "incident_timestamp": "2026-08-22T08:30:53.787484",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 155,
+      "raw_text": "kyc update ke naam pe fraud. bola link pe details bharo warna account freeze. maine card details daal di fake site pe, Rs 2,40,000 cut gaya. Sitabuldi, Nagpur.",
+      "amount": 240000,
+      "currency": "INR",
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": [
+        "wallet.pay@okicici"
+      ],
+      "victim_location_text": "Sitabuldi, Nagpur",
+      "victim_lat": 21.13471,
+      "victim_lng": 79.07129,
+      "incident_timestamp": "2026-08-22T03:40:12.972803",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 156,
+      "raw_text": "downloaded a quick loan app, took small loan. now recovery agents calling my relatives, sending edited photos, threatening. paid 2.3 lakh to stop harassment, upi pay@paytm. Aurangabad.",
+      "amount": 230000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "pay@paytm"
+      ],
+      "victim_location_text": "Garkheda, Aurangabad",
+      "victim_lat": 19.86494,
+      "victim_lng": 75.32802,
+      "incident_timestamp": "2026-08-22T19:55:38.959794",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 157,
+      "raw_text": "got call saying courier delivery pending, pay small fee and confirm OTP. i told OTP, then 2 lakh gone from account. sent to support.fast@okhdfcbank. Garkheda Aurangabad.",
+      "amount": 200000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "support.fast@okhdfcbank"
+      ],
+      "victim_location_text": "Garkheda, Aurangabad",
+      "victim_lat": 19.85433,
+      "victim_lng": 75.33446,
+      "incident_timestamp": "2026-08-21T11:25:12.528400",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 158,
+      "raw_text": "matrimonial site pe ek person se baat hui, foreign gift bhejne ka bola, customs clearance ke naam pe rs.1,35,000/- liya  pe. Navi Mumbai.",
+      "amount": 135000,
+      "currency": "INR",
+      "fraud_type": "other",
+      "mule_identifiers": [],
+      "victim_location_text": "Panvel, Navi Mumbai",
+      "victim_lat": 18.98279,
+      "victim_lng": 73.11194,
+      "incident_timestamp": "2026-08-23T17:26:14.309685",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 159,
+      "raw_text": "won a lucky draw prize sms, they asked courier and gst charges. i paid Rs 35,000 to  for delivery of prize which never came. Panchavati Nashik.",
+      "amount": 35000,
+      "currency": "INR",
+      "fraud_type": "other",
+      "mule_identifiers": [],
+      "victim_location_text": "Panchavati, Nashik",
+      "victim_lat": 20.03677,
+      "victim_lng": 73.78118,
+      "incident_timestamp": "2026-08-23T02:21:32.082521",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 160,
+      "raw_text": "matrimonial site pe ek person se baat hui, foreign gift bhejne ka bola, customs clearance ke naam pe 4,70,000 rupees liya 9947225699 pe. Pune.",
+      "amount": 470000,
+      "currency": "INR",
+      "fraud_type": "other",
+      "mule_identifiers": [
+        "9947225699"
+      ],
+      "victim_location_text": "Kothrud, Pune",
+      "victim_lat": 18.51651,
+      "victim_lng": 73.81418,
+      "incident_timestamp": "2026-08-21T12:47:20.041540",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 161,
+      "raw_text": "received call saying my Kotak account KYC expired, share OTP to update. i shared, they installed some screen sharing app. ₹6,15,000 debited in minutes. caller number +917800681149. Mumbai.",
+      "amount": 615000,
+      "currency": "INR",
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": [
+        "+917800681149"
+      ],
+      "victim_location_text": "Borivali, Mumbai",
+      "victim_lat": 19.22896,
+      "victim_lng": 72.86666,
+      "incident_timestamp": "2026-08-22T21:30:48.174275",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 162,
+      "raw_text": "I was looking for part time job online. someone on telegram offered task based work, like subscribe youtube videos for money. first paid me 1000 as trust. then said deposit to unlock premium tasks. i paid multiple times, total loss 7.7 lakh. their upi +917783174564. Aurangabad.",
+      "amount": 770000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "+917783174564"
+      ],
+      "victim_location_text": "Cidco, Aurangabad",
+      "victim_lat": 19.862,
+      "victim_lng": 75.3486,
+      "incident_timestamp": "2026-08-21T11:34:08.275238",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 163,
+      "raw_text": "got work from home data entry offer, they asked joining deposit refundable. paid ₹1,70,000 to 79749735020802, after that no response, no job. Wakad, Pune.",
+      "amount": 170000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "79749735020802"
+      ],
+      "victim_location_text": "Wakad, Pune",
+      "victim_lat": 18.59198,
+      "victim_lng": 73.75536,
+      "incident_timestamp": "2026-08-23T00:36:25.244931",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 164,
+      "raw_text": "downloaded a quick loan app, took small loan. now recovery agents calling my relatives, sending edited photos, threatening. paid rs.4,05,000/- to stop harassment, upi collect@apl. Nagpur.",
+      "amount": 405000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "collect@apl"
+      ],
+      "victim_location_text": "Sitabuldi, Nagpur",
+      "victim_lat": 21.14102,
+      "victim_lng": 79.06338,
+      "incident_timestamp": "2026-08-21T19:56:06.999715",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 165,
+      "raw_text": "received msg saying my gas connection KYC pending, pay to continue. clicked link sent on whatsapp, paid ₹3,05,000 to +917491630097. now number not reachable. Vashi Navi Mumbai.",
+      "amount": 305000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "+917491630097"
+      ],
+      "victim_location_text": "Vashi, Navi Mumbai",
+      "victim_lat": 19.09295,
+      "victim_lng": 72.99801,
+      "incident_timestamp": "2026-08-23T11:49:42.329347",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 166,
+      "raw_text": "matrimonial site pe ek person se baat hui, foreign gift bhejne ka bola, customs clearance ke naam pe 90,000 rupees liya 6285574982 pe. Nagpur.",
+      "amount": 90000,
+      "currency": "INR",
+      "fraud_type": "other",
+      "mule_identifiers": [
+        "6285574982"
+      ],
+      "victim_location_text": "Dharampeth, Nagpur",
+      "victim_lat": 21.1349,
+      "victim_lng": 79.07184,
+      "incident_timestamp": "2026-08-23T03:43:04.661036",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 167,
+      "raw_text": "received msg saying my gas connection KYC pending, pay to continue. clicked link sent on whatsapp, paid 5.4 lakh to pay6@ybl. now number not reachable. Kurla Mumbai.",
+      "amount": 540000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "pay6@ybl"
+      ],
+      "victim_location_text": "Kurla, Mumbai",
+      "victim_lat": 19.09102,
+      "victim_lng": 72.86838,
+      "incident_timestamp": "2026-08-21T01:29:48.938266",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 168,
+      "raw_text": "won a lucky draw prize sms, they asked courier and gst charges. i paid 4,85,000 rupees to 86852897558 for delivery of prize which never came. Nerul Navi Mumbai.",
+      "amount": 485000,
+      "currency": "INR",
+      "fraud_type": "other",
+      "mule_identifiers": [
+        "86852897558"
+      ],
+      "victim_location_text": "Nerul, Navi Mumbai",
+      "victim_lat": 19.04363,
+      "victim_lng": 73.03675,
+      "incident_timestamp": "2026-08-22T21:33:09.616608",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 169,
+      "raw_text": "instant loan app se loan liya 500 ka. app ne saara contacts aur photos access le liya. ab wo log morphed photo bhej ke blackmail kar rahe, extra paisa maang rahe. maine dar ke Rs 5,15,000 de diya recovery agent ko uske upi  pe. Panvel Navi Mumbai.",
+      "amount": 515000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [],
+      "victim_location_text": "Panvel, Navi Mumbai",
+      "victim_lat": 18.98141,
+      "victim_lng": 73.10638,
+      "incident_timestamp": "2026-08-22T12:43:56.465144",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 170,
+      "raw_text": "Sir I got call from someone saying he is from TRAI, my number linked to illegal activity and will be blocked. transferred call to fake police, said digital arrest, kept me on video call. out of fear i transferred ₹7,45,000 to account they gave, upi +917899210752. i am from Kothrud Pune.",
+      "amount": 745000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "+917899210752"
+      ],
+      "victim_location_text": "Kothrud, Pune",
+      "victim_lat": 18.52259,
+      "victim_lng": 73.80507,
+      "incident_timestamp": "2026-08-21T19:20:59.668885",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 171,
+      "raw_text": "received call saying my HDFC account KYC expired, share OTP to update. i shared, they installed some screen sharing app. rs.7,10,000/- debited in minutes. caller number prime.pay@okaxis. Mumbai.",
+      "amount": 710000,
+      "currency": "INR",
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": [
+        "prime.pay@okaxis"
+      ],
+      "victim_location_text": "Kurla, Mumbai",
+      "victim_lat": 19.06052,
+      "victim_lng": 72.88031,
+      "incident_timestamp": "2026-08-21T15:20:57.179573",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 172,
+      "raw_text": "bank se call aaya bola KYC update karna hai warna account band ho jayega. usne anydesk download karwaya phone pe. maine OTP bataya do baar. account se Rs 4,85,000 nikal gaye. number tha 590425979270. Cidco Aurangabad.",
+      "amount": 485000,
+      "currency": "INR",
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": [
+        "590425979270"
+      ],
+      "victim_location_text": "Cidco, Aurangabad",
+      "victim_lat": 19.86573,
+      "victim_lng": 75.35217,
+      "incident_timestamp": "2026-08-23T04:05:53.819612",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 173,
+      "raw_text": "someone added me to a whatsapp group about crypto investment doubling scheme. no app just promised 80% weekly. i sent 4.7 lakh to 9388487920, admin blocked me after. Hinjewadi Pune.",
+      "amount": 470000,
+      "currency": "INR",
+      "fraud_type": "investment_scam",
+      "mule_identifiers": [
+        "9388487920"
+      ],
+      "victim_location_text": "Hinjewadi, Pune",
+      "victim_lat": 18.59069,
+      "victim_lng": 73.74278,
+      "incident_timestamp": "2026-08-21T21:15:38.717403",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 174,
+      "raw_text": "ek online stock app ProfitPlus me paisa lagaya, telegram pe tips milte the. dikhaya profit ho raha hai lekin nikaalne pe block kar diya. ₹1,20,000 fasa hua hai. upi +918384576205. Mumbai.",
+      "amount": 120000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "+918384576205"
+      ],
+      "victim_location_text": "Borivali, Mumbai",
+      "victim_lat": 19.22776,
+      "victim_lng": 72.8492,
+      "incident_timestamp": "2026-08-21T21:41:42.489551",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 175,
+      "raw_text": "loan app wale blackmail kar rahe hai, family ko photo bhej rahe. rs.7,90,000/- de chuka hoon verify27@okicici pe fir bhi maang rahe. Garkheda, Aurangabad.",
+      "amount": 790000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "verify27@okicici"
+      ],
+      "victim_location_text": "Garkheda, Aurangabad",
+      "victim_lat": 19.84274,
+      "victim_lng": 75.31818,
+      "incident_timestamp": "2026-08-23T07:35:52.936169",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 176,
+      "raw_text": "ek online stock app ProfitPlus me paisa lagaya, telegram pe tips milte the. dikhaya profit ho raha hai lekin nikaalne pe block kar diya. ₹4,95,000 fasa hua hai. upi prime.fast@ybl. Nagpur.",
+      "amount": 495000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "prime.fast@ybl"
+      ],
+      "victim_location_text": "Sitabuldi, Nagpur",
+      "victim_lat": 21.15968,
+      "victim_lng": 79.063,
+      "incident_timestamp": "2026-08-23T17:51:34.955029",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 177,
+      "raw_text": "matrimonial site pe ek person se baat hui, foreign gift bhejne ka bola, customs clearance ke naam pe Rs 5,90,000 liya rewardhelp@okhdfcbank pe. Navi Mumbai.",
+      "amount": 590000,
+      "currency": "INR",
+      "fraud_type": "other",
+      "mule_identifiers": [
+        "rewardhelp@okhdfcbank"
+      ],
+      "victim_location_text": "Nerul, Navi Mumbai",
+      "victim_lat": 19.01757,
+      "victim_lng": 73.01768,
+      "incident_timestamp": "2026-08-23T19:04:26.927689",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 178,
+      "raw_text": "received msg saying my gas connection KYC pending, pay to continue. clicked link sent on whatsapp, paid 5,95,000 rupees to 7268602592. now number not reachable. Hadapsar Pune.",
+      "amount": 595000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "7268602592"
+      ],
+      "victim_location_text": "Hadapsar, Pune",
+      "victim_lat": 18.50793,
+      "victim_lng": 73.92241,
+      "incident_timestamp": "2026-08-23T02:41:22.085755",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 179,
+      "raw_text": "Sir I got call from someone saying he is from Mumbai Police, my number linked to illegal activity and will be blocked. transferred call to fake police, said digital arrest, kept me on video call. out of fear i transferred 4.7 lakh to account they gave, upi 45101622499982. i am from Borivali Mumbai.",
+      "amount": 470000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "45101622499982"
+      ],
+      "victim_location_text": "Borivali, Mumbai",
+      "victim_lat": 19.2133,
+      "victim_lng": 72.85553,
+      "incident_timestamp": "2026-08-21T15:03:38.149167",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 180,
+      "raw_text": "someone called as Amazon customer care, said refund of 999 approved, just confirm otp. maine otp bata diya aur ₹3,05,000 nikal gaya 8390198179 pe. Mumbai.",
+      "amount": 305000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "8390198179"
+      ],
+      "victim_location_text": "Kurla, Mumbai",
+      "victim_lat": 19.08652,
+      "victim_lng": 72.89648,
+      "incident_timestamp": "2026-08-21T05:24:56.822282",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 181,
+      "raw_text": "got work from home data entry offer, they asked joining deposit refundable. paid ₹5,95,000 to +916344144885, after that no response, no job. Viman Nagar, Pune.",
+      "amount": 595000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "+916344144885"
+      ],
+      "victim_location_text": "Viman Nagar, Pune",
+      "victim_lat": 18.57503,
+      "victim_lng": 73.91651,
+      "incident_timestamp": "2026-08-22T10:17:29.247788",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 182,
+      "raw_text": "bank se call aaya bola KYC update karna hai warna account band ho jayega. usne anydesk download karwaya phone pe. maine OTP bataya do baar. account se Rs 55,000 nikal gaye. number tha recovery@ybl. Andheri Mumbai.",
+      "amount": 55000,
+      "currency": "INR",
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": [
+        "recovery@ybl"
+      ],
+      "victim_location_text": "Andheri, Mumbai",
+      "victim_lat": 19.1133,
+      "victim_lng": 72.84614,
+      "incident_timestamp": "2026-08-23T12:48:16.671348",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 183,
+      "raw_text": "got call saying courier delivery pending, pay small fee and confirm OTP. i told OTP, then Rs 4,15,000 gone from account. sent to verify@apl. College Road Nashik.",
+      "amount": 415000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "verify@apl"
+      ],
+      "victim_location_text": "College Road, Nashik",
+      "victim_lat": 20.00829,
+      "victim_lng": 73.748,
+      "incident_timestamp": "2026-08-23T00:59:57.837849",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 184,
+      "raw_text": "instant loan app se loan liya 1000 ka. app ne saara contacts aur photos access le liya. ab wo log morphed photo bhej ke blackmail kar rahe, extra paisa maang rahe. maine dar ke ₹6,90,000 de diya recovery agent ko uske upi support.fast@okicici pe. Panchavati Nashik.",
+      "amount": 690000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "support.fast@okicici"
+      ],
+      "victim_location_text": "Panchavati, Nashik",
+      "victim_lat": 20.02498,
+      "victim_lng": 73.79821,
+      "incident_timestamp": "2026-08-23T06:38:09.138295",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 185,
+      "raw_text": "ek uncle ne bola chit fund jaisa scheme hai double paisa. maine 3,95,000 rupees diya refundhelp@oksbi pe, receipt bhi diya lekin sab fake nikla. Nagpur.",
+      "amount": 395000,
+      "currency": "INR",
+      "fraud_type": "investment_scam",
+      "mule_identifiers": [
+        "refundhelp@oksbi"
+      ],
+      "victim_location_text": "Dharampeth, Nagpur",
+      "victim_lat": 21.16096,
+      "victim_lng": 79.06155,
+      "incident_timestamp": "2026-08-23T15:46:13.777680",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 186,
+      "raw_text": "bank se call aaya bola KYC update karna hai warna account band ho jayega. usne anydesk download karwaya phone pe. maine OTP bataya do baar. account se Rs 2,85,000 nikal gaye. number tha +919583219719. Kothrud Pune.",
+      "amount": 285000,
+      "currency": "INR",
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": [
+        "+919583219719"
+      ],
+      "victim_location_text": "Kothrud, Pune",
+      "victim_lat": 18.51052,
+      "victim_lng": 73.79553,
+      "incident_timestamp": "2026-08-23T16:26:54.285974",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 187,
+      "raw_text": "got call saying courier delivery pending, pay small fee and confirm OTP. i told OTP, then Rs 2,30,000 gone from account. sent to kyc.pay@paytm. Kothrud Pune.",
+      "amount": 230000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "kyc.pay@paytm"
+      ],
+      "victim_location_text": "Kothrud, Pune",
+      "victim_lat": 18.5273,
+      "victim_lng": 73.8145,
+      "incident_timestamp": "2026-08-22T05:43:23.906290",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 188,
+      "raw_text": "mujhe call aaya bola main TRAI se hoon, aapke naam pe case hai. video call pe rakha poora din, bola kisi ko mat batao warna arrest. dar ke maine ₹7,05,000 bhej diya 7621267969 pe. Malad Mumbai se hoon.",
+      "amount": 705000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "7621267969"
+      ],
+      "victim_location_text": "Malad, Mumbai",
+      "victim_lat": 19.20447,
+      "victim_lng": 72.8316,
+      "incident_timestamp": "2026-08-23T01:31:50.354772",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 189,
+      "raw_text": "Received OTP call claiming refund from Myntra for cancelled order. person said read OTP to process refund of 1299. i read the OTP. instead rs.7,40,000/- debited. two upi handles used 6371894905 and 6371894905. from Nashik.",
+      "amount": 740000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "6371894905"
+      ],
+      "victim_location_text": "College Road, Nashik",
+      "victim_lat": 19.98897,
+      "victim_lng": 73.77525,
+      "incident_timestamp": "2026-08-22T03:21:08.302420",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 190,
+      "raw_text": "maine ek trading app me invest kiya, whatsapp group me ek madam ne bola guaranteed 40% return. app ka naam StockBoom. pehle thoda dala profit dikhaya phir aur dalwaya. ab withdrawal block, total Rs 3,45,000 gaya. paise 7192927524 aur 7192927524 pe bheje. main Panvel Navi Mumbai se.",
+      "amount": 345000,
+      "currency": "INR",
+      "fraud_type": "fake_trading_app",
+      "mule_identifiers": [
+        "7192927524"
+      ],
+      "victim_location_text": "Panvel, Navi Mumbai",
+      "victim_lat": 19.00733,
+      "victim_lng": 73.1344,
+      "incident_timestamp": "2026-08-22T20:05:11.038637",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 191,
+      "raw_text": "whatsapp pe part time job ka offer aaya, hotel review likhne ke paise. shuru me 5000 mila, phir bola registration ke liye deposit karo. maine 2,40,000 rupees bhej diya 6860476580 pe, ab number band. Nerul Navi Mumbai.",
+      "amount": 240000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "6860476580"
+      ],
+      "victim_location_text": "Nerul, Navi Mumbai",
+      "victim_lat": 19.01716,
+      "victim_lng": 73.01754,
+      "incident_timestamp": "2026-08-22T07:31:48.934394",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 192,
+      "raw_text": "got call saying courier delivery pending, pay small fee and confirm OTP. i told OTP, then 85,000 rupees gone from account. sent to 9093911192. Nerul Navi Mumbai.",
+      "amount": 85000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "9093911192"
+      ],
+      "victim_location_text": "Nerul, Navi Mumbai",
+      "victim_lat": 19.03267,
+      "victim_lng": 73.03684,
+      "incident_timestamp": "2026-08-23T00:57:12.942372",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 193,
+      "raw_text": "whatsapp pe part time job ka offer aaya, hotel review likhne ke paise. shuru me 500 mila, phir bola registration ke liye deposit karo. maine 6,35,000 rupees bhej diya wallet14@okicici pe, ab number band. Garkheda Aurangabad.",
+      "amount": 635000,
+      "currency": "INR",
+      "fraud_type": "job_scam",
+      "mule_identifiers": [
+        "wallet14@okicici"
+      ],
+      "victim_location_text": "Garkheda, Aurangabad",
+      "victim_lat": 19.86439,
+      "victim_lng": 75.3524,
+      "incident_timestamp": "2026-08-21T18:03:24.301659",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 194,
+      "raw_text": "loan app wale blackmail kar rahe hai, family ko photo bhej rahe. rs.7,00,000/- de chuka hoon help@oksbi pe fir bhi maang rahe. Hadapsar, Pune.",
+      "amount": 700000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "help@oksbi"
+      ],
+      "victim_location_text": "Hadapsar, Pune",
+      "victim_lat": 18.50241,
+      "victim_lng": 73.93484,
+      "incident_timestamp": "2026-08-22T16:56:57.578552",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 195,
+      "raw_text": "Got SMS my electricity will be disconnected tonight, call this number. i called, they said pay pending bill immediately through link. i paid Rs 7,95,000. later realised fraud. account number was kychelp@okhdfcbank. Pune.",
+      "amount": 795000,
+      "currency": "INR",
+      "fraud_type": "upi_fraud",
+      "mule_identifiers": [
+        "kychelp@okhdfcbank"
+      ],
+      "victim_location_text": "Wakad, Pune",
+      "victim_lat": 18.60134,
+      "victim_lng": 73.74839,
+      "incident_timestamp": "2026-08-22T02:08:36.450404",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 196,
+      "raw_text": "mujhe call aaya bola main Narcotics Department se hoon, aapke naam pe case hai. video call pe rakha poora din, bola kisi ko mat batao warna arrest. dar ke maine 3,55,000 rupees bhej diya +916262582739 pe. Vashi Navi Mumbai se hoon.",
+      "amount": 355000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "+916262582739"
+      ],
+      "victim_location_text": "Vashi, Navi Mumbai",
+      "victim_lat": 19.08569,
+      "victim_lng": 73.00308,
+      "incident_timestamp": "2026-08-23T06:03:37.917303",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 197,
+      "raw_text": "Received OTP call claiming refund from Flipkart for cancelled order. person said read OTP to process refund of 199. i read the OTP. instead 5.9 lakh debited. two upi handles used collect72@ybl and collect72@ybl. from Mumbai.",
+      "amount": 590000,
+      "currency": "INR",
+      "fraud_type": "otp_scam",
+      "mule_identifiers": [
+        "collect72@ybl"
+      ],
+      "victim_location_text": "Borivali, Mumbai",
+      "victim_lat": 19.21534,
+      "victim_lng": 72.8725,
+      "incident_timestamp": "2026-08-22T20:51:37.734843",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 198,
+      "raw_text": "downloaded a quick loan app, took small loan. now recovery agents calling my relatives, sending edited photos, threatening. paid rs.2,65,000/- to stop harassment, upi 6153136363. Nagpur.",
+      "amount": 265000,
+      "currency": "INR",
+      "fraud_type": "loan_app",
+      "mule_identifiers": [
+        "6153136363"
+      ],
+      "victim_location_text": "Dharampeth, Nagpur",
+      "victim_lat": 21.14034,
+      "victim_lng": 79.05305,
+      "incident_timestamp": "2026-08-20T22:49:04.523816",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 199,
+      "raw_text": "bank se call aaya bola KYC update karna hai warna account band ho jayega. usne anydesk download karwaya phone pe. maine OTP bataya do baar. account se 7,90,000 rupees nikal gaye. number tha . Kothrud Pune.",
+      "amount": 790000,
+      "currency": "INR",
+      "fraud_type": "kyc_fraud",
+      "mule_identifiers": [],
+      "victim_location_text": "Kothrud, Pune",
+      "victim_lat": 18.51106,
+      "victim_lng": 73.82118,
+      "incident_timestamp": "2026-08-22T01:31:18.381758",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    },
+    {
+      "id": 200,
+      "raw_text": "Sir I got call from someone saying he is from TRAI, my number linked to illegal activity and will be blocked. transferred call to fake police, said digital arrest, kept me on video call. out of fear i transferred Rs 3,85,000 to account they gave, upi 80686717731806. i am from Panvel Navi Mumbai.",
+      "amount": 385000,
+      "currency": "INR",
+      "fraud_type": "digital_arrest",
+      "mule_identifiers": [
+        "80686717731806"
+      ],
+      "victim_location_text": "Panvel, Navi Mumbai",
+      "victim_lat": 18.99275,
+      "victim_lng": 73.13656,
+      "incident_timestamp": "2026-08-23T11:20:02.812382",
+      "narrative_summary": "",
+      "is_synthetic": true,
+      "_gen_tag": "singleton"
+    }
+  ]
+}

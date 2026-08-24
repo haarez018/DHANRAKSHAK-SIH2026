@@ -1,0 +1,65 @@
+{
+  "_note": "SYNTHETIC DEMO DATA. Complaint MO templates patterned on publicly reported Maharashtra fraud trends. Not real complaints. Slots: {amount_text} (already formatted, e.g. '2.5 lakh'), {mule}, {mule2}, {area}, {city}. Templates deliberately vary in register (Hinglish/English), grammar, and formatting to mimic real NCRP free-text.",
+  "amount_formats": [
+    "{n} lakh",
+    "Rs {grouped}",
+    "rs.{grouped}/-",
+    "₹{grouped}",
+    "{grouped} rupees",
+    "{grouped}",
+    "{words}",
+    "{n} lakh {t} thousand"
+  ],
+  "patterns": {
+    "digital_arrest": [
+      "Sir I got call from someone saying he is from {authority}, my number linked to illegal activity and will be blocked. transferred call to fake police, said digital arrest, kept me on video call. out of fear i transferred {amount_text} to account they gave, upi {mule}. i am from {area} {city}.",
+      "a lady called claiming from CBI, said my aadhaar is in money laundering case, parcel with drugs found in my name. showed fake ID and arrest warrant on video call. digital arrest for hours. made me transfer {amount_text} to so called RBI verification account {mule}. {area}, {city}.",
+      "mujhe call aaya bola main {authority} se hoon, aapke naam pe case hai. video call pe rakha poora din, bola kisi ko mat batao warna arrest. dar ke maine {amount_text} bhej diya {mule} pe. {area} {city} se hoon."
+    ],
+    "upi_fraud": [
+      "Got SMS my electricity will be disconnected tonight, call this number. i called, they said pay pending bill immediately through link. i paid {amount_text}. later realised fraud. account number was {mule}. {city}.",
+      "received msg saying my gas connection KYC pending, pay to continue. clicked link sent on whatsapp, paid {amount_text} to {mule}. now number not reachable. {area} {city}.",
+      "bill payment ke naam pe fraud hua. message aaya electricity bill due hai, maine link se {amount_text} pay kiya {mule} pe. baad me pata chala fake tha. {area}, {city}."
+    ],
+    "fake_trading_app": [
+      "maine ek trading app me invest kiya, whatsapp group me ek madam ne bola guaranteed {pct}% return. app ka naam {appname}. pehle thoda dala profit dikhaya phir aur dalwaya. ab withdrawal block, total {amount_text} gaya. paise {mule} aur {mule2} pe bheje. main {area} {city} se.",
+      "invested in {appname} trading platform after facebook ad promised high returns. app showed my profit growing daily. when i tried to withdraw {amount_text}, they asked more deposit as tax. sent to {mule}. account now frozen. {area}, {city}.",
+      "ek online stock app {appname} me paisa lagaya, telegram pe tips milte the. dikhaya profit ho raha hai lekin nikaalne pe block kar diya. {amount_text} fasa hua hai. upi {mule}. {city}."
+    ],
+    "kyc_fraud": [
+      "bank se call aaya bola KYC update karna hai warna account band ho jayega. usne anydesk download karwaya phone pe. maine OTP bataya do baar. account se {amount_text} nikal gaye. number tha {mule}. {area} {city}.",
+      "received call saying my {bank} account KYC expired, share OTP to update. i shared, they installed some screen sharing app. {amount_text} debited in minutes. caller number {mule}. {city}.",
+      "kyc update ke naam pe fraud. bola link pe details bharo warna account freeze. maine card details daal di fake site pe, {amount_text} cut gaya. {area}, {city}."
+    ],
+    "otp_scam": [
+      "Received OTP call claiming refund from {brand} for cancelled order. person said read OTP to process refund of {decoy}. i read the OTP. instead {amount_text} debited. two upi handles used {mule} and {mule2}. from {city}.",
+      "got call saying courier delivery pending, pay small fee and confirm OTP. i told OTP, then {amount_text} gone from account. sent to {mule}. {area} {city}.",
+      "someone called as {brand} customer care, said refund of {decoy} approved, just confirm otp. maine otp bata diya aur {amount_text} nikal gaya {mule} pe. {city}."
+    ],
+    "loan_app": [
+      "instant loan app se loan liya {small} ka. app ne saara contacts aur photos access le liya. ab wo log morphed photo bhej ke blackmail kar rahe, extra paisa maang rahe. maine dar ke {amount_text} de diya recovery agent ko uske upi {mule} pe. {area} {city}.",
+      "downloaded a quick loan app, took small loan. now recovery agents calling my relatives, sending edited photos, threatening. paid {amount_text} to stop harassment, upi {mule}. {city}.",
+      "loan app wale blackmail kar rahe hai, family ko photo bhej rahe. {amount_text} de chuka hoon {mule} pe fir bhi maang rahe. {area}, {city}."
+    ],
+    "job_scam": [
+      "I was looking for part time job online. someone on telegram offered task based work, like subscribe youtube videos for money. first paid me {small} as trust. then said deposit to unlock premium tasks. i paid multiple times, total loss {amount_text}. their upi {mule}. {city}.",
+      "whatsapp pe part time job ka offer aaya, hotel review likhne ke paise. shuru me {small} mila, phir bola registration ke liye deposit karo. maine {amount_text} bhej diya {mule} pe, ab number band. {area} {city}.",
+      "got work from home data entry offer, they asked joining deposit refundable. paid {amount_text} to {mule}, after that no response, no job. {area}, {city}."
+    ],
+    "investment_scam": [
+      "someone added me to a whatsapp group about crypto investment doubling scheme. no app just promised {pct}% weekly. i sent {amount_text} to {mule}, admin blocked me after. {area} {city}.",
+      "ek uncle ne bola chit fund jaisa scheme hai double paisa. maine {amount_text} diya {mule} pe, receipt bhi diya lekin sab fake nikla. {city}."
+    ],
+    "other": [
+      "paid {amount_text} for a scratch card lottery i won on facebook, they said pay processing fee first. obviously never got anything. sent to gpay number {mule}. bhai {city} se.",
+      "won a lucky draw prize sms, they asked courier and gst charges. i paid {amount_text} to {mule} for delivery of prize which never came. {area} {city}.",
+      "matrimonial site pe ek person se baat hui, foreign gift bhejne ka bola, customs clearance ke naam pe {amount_text} liya {mule} pe. {city}."
+    ]
+  },
+  "fillers": {
+    "authority": ["TRAI", "CBI", "Mumbai Police", "Narcotics Department", "Customs"],
+    "appname": ["QuickWealth Pro", "TradeMax", "GrowRich FX", "StockBoom", "ProfitPlus"],
+    "brand": ["Amazon", "Flipkart", "Myntra", "Meesho"],
+    "bank": ["SBI", "HDFC", "ICICI", "Axis", "Kotak"]
+  }
+}
