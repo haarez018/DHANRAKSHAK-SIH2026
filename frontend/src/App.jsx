@@ -4,6 +4,7 @@ import MapView from "./components/MapView.jsx";
 import ComplaintInput from "./components/ComplaintInput.jsx";
 import ChainPanel from "./components/ChainPanel.jsx";
 import BriefModal from "./components/BriefModal.jsx";
+import LedgerModal from "./components/LedgerModal.jsx";
 import { riskColor } from "./risk.js";
 
 export default function App() {
@@ -11,6 +12,7 @@ export default function App() {
   const [chains, setChains] = useState([]);
   const [selectedId, setSelectedId] = useState(null);
   const [briefId, setBriefId] = useState(null);
+  const [ledgerOpen, setLedgerOpen] = useState(false);
   const [status, setStatus] = useState(null); // {kind, msg}
   const [count, setCount] = useState(0);
 
@@ -71,13 +73,14 @@ export default function App() {
   useEffect(() => {
     const onKey = (e) => {
       if (e.key === "Escape") {
-        if (briefId != null) setBriefId(null);
+        if (ledgerOpen) setLedgerOpen(false);
+        else if (briefId != null) setBriefId(null);
         else if (selectedId != null) setSelectedId(null);
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [briefId, selectedId]);
+  }, [briefId, selectedId, ledgerOpen]);
 
   return (
     <div className="app">
@@ -86,6 +89,13 @@ export default function App() {
           <span className="glyph">◆</span> DHANRAKSHAK
         </span>
         <span className="brand-sub">Cyber-cell complaint intelligence · Maharashtra</span>
+        <button
+          className="btn btn-ghost topbar-btn"
+          onClick={() => setLedgerOpen(true)}
+          title="Tamper-evident audit ledger of issued briefs"
+        >
+          ⛓ Ledger
+        </button>
         <span className="synthetic-badge" title="All data shown is synthetic (SPEC §2)">
           SYNTHETIC DEMO DATA
         </span>
@@ -168,6 +178,8 @@ export default function App() {
       {briefId != null && (
         <BriefModal clusterId={briefId} onClose={() => setBriefId(null)} />
       )}
+
+      {ledgerOpen && <LedgerModal onClose={() => setLedgerOpen(false)} />}
     </div>
   );
 }

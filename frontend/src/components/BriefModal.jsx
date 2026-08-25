@@ -94,6 +94,8 @@ export default function BriefModal({ clusterId, onClose }) {
   const [md, setMd] = useState(null);
   const [err, setErr] = useState(null);
   const [copied, setCopied] = useState(false);
+  const [issued, setIssued] = useState(null); // block index once issued
+  const [issuing, setIssuing] = useState(false);
 
   useEffect(() => {
     let alive = true;
@@ -113,6 +115,19 @@ export default function BriefModal({ clusterId, onClose }) {
       setTimeout(() => setCopied(false), 1500);
     } catch {
       setCopied(false);
+    }
+  };
+
+  const issue = async () => {
+    setIssuing(true);
+    setErr(null);
+    try {
+      const res = await api.issueBrief(clusterId);
+      setIssued(res.block.index);
+    } catch (e) {
+      setErr(e.message);
+    } finally {
+      setIssuing(false);
     }
   };
 
@@ -137,13 +152,28 @@ export default function BriefModal({ clusterId, onClose }) {
             <div className="md">{renderMarkdown(md)}</div>
           )}
         </div>
-        <div className="modal-foot">
-          <button className="btn" onClick={copy} disabled={!md}>
-            {copied ? "Copied ✓" : "Copy"}
-          </button>
-          <button className="btn btn-primary" onClick={onClose}>
-            Close
-          </button>
+        <div className="modal-foot" style={{ justifyContent: "space-between" }}>
+          <span style={{ fontSize: 12, color: "var(--ink-faint)", alignSelf: "center" }}>
+            {issued != null
+              ? `Issued → recorded as ledger block #${issued}`
+              : "Preview — not yet recorded to the audit ledger"}
+          </span>
+          <div className="btn-row" style={{ flex: "unset" }}>
+            <button className="btn" onClick={copy} disabled={!md}>
+              {copied ? "Copied ✓" : "Copy"}
+            </button>
+            <button
+              className="btn btn-primary"
+              onClick={issue}
+              disabled={!md || issuing || issued != null}
+              title="Formally issue this brief and record it in the tamper-evident ledger"
+            >
+              {issued != null ? "Recorded ✓" : issuing ? "Issuing…" : "Issue + record"}
+            </button>
+            <button className="btn" onClick={onClose}>
+              Close
+            </button>
+          </div>
         </div>
       </div>
     </div>

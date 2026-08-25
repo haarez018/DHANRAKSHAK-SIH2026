@@ -28,4 +28,12 @@ export const api = {
   reset: () => req("/reset", { method: "POST" }),
   submitComplaint: (text) =>
     req("/complaints", { method: "POST", body: JSON.stringify({ text }) }),
+
+  // Audit ledger
+  issueBrief: (id) => req(`/clusters/${id}/issue-brief`, { method: "POST" }),
+  ledger: () => req("/ledger"),
+  ledgerVerify: () => req("/ledger/verify"),
+  simulateTamper: (index) =>
+    req(`/ledger/demo/simulate-tamper?index=${index}`, { method: "POST" }),
+  ledgerReset: () => req("/ledger/reset", { method: "POST" }),
 };

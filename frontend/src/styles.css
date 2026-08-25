@@ -87,8 +87,17 @@ button {
   letter-spacing: 0.04em;
 }
 
-.synthetic-badge {
+.topbar-btn {
   margin-left: auto;
+  padding: 6px 12px;
+  font-size: 13px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  color: var(--ink-dim);
+}
+.topbar-btn:hover { background: var(--panel-2); color: var(--ink); }
+
+.synthetic-badge {
   font-family: var(--mono);
   font-size: 11px;
   letter-spacing: 0.08em;
@@ -356,6 +365,35 @@ textarea {
   background: #241a0e; color: #ffd7a1; font-size: 12px; border-radius: 4px;
 }
 .md strong { color: var(--ink); }
+
+/* --- ledger --------------------------------------------------------------- */
+
+.ledger-status {
+  border: 1px solid;
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  font-family: var(--mono);
+}
+.ledger-chain { display: flex; flex-direction: column; gap: 8px; }
+.ledger-block {
+  border: 1px solid var(--line);
+  border-left: 3px solid #1f6f37;
+  border-radius: var(--radius-sm);
+  padding: 9px 12px;
+  background: var(--panel-2);
+}
+.lb-top { display: flex; align-items: baseline; gap: 10px; }
+.lb-index { font-family: var(--mono); font-weight: 700; color: var(--ink); font-size: 13px; }
+.lb-summary { font-size: 13px; color: var(--ink-dim); }
+.lb-flag { margin-left: auto; font-family: var(--mono); font-size: 11px; color: #ff9b91; font-weight: 700; }
+.lb-hashes {
+  display: flex; gap: 10px; flex-wrap: wrap;
+  font-family: var(--mono); font-size: 11px; color: var(--ink-faint); margin-top: 4px;
+}
+.lb-rings { color: #ffd7a1; }
 
 /* --- states --------------------------------------------------------------- */
 

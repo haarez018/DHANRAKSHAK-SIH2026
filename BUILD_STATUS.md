@@ -86,6 +86,12 @@ Last updated: 2026-08-24.
 - **Tests: 9 ledger tests** incl. the load-bearing `test_tamper_detected_at_correct_index` (mutate block 1 → invalid at index 1), later-block tamper, reorder/delete detection, genesis + empty-ledger handling. **Full backend: 77/77.**
 - Core engine (extraction/linking/scoring/brief) untouched — ledger is additive.
 
+### Ledger frontend panel (restrained) — DONE
+- Topbar "⛓ Ledger" button → `LedgerModal`: status banner (green "chain intact" / red "TAMPERING DETECTED at block #N"), compact block list (index, summary, prev→hash, rings), buttons: Verify integrity / Simulate tamper / Restore clean.
+- `BriefModal` gained an "Issue + record" button (`POST /issue-brief`) so previewing a brief is distinct from formally issuing it to the ledger — the honest issue-vs-preview semantics made visible ("Preview — not yet recorded" → "Issued → recorded as ledger block #N").
+- **Verified live in the running UI:** issued 2 briefs → open ledger → green "✓ Chain intact — 3 blocks" → click Simulate tamper → banner snaps **red** "✗ TAMPERING DETECTED — integrity broken at block #1", block #1 flagged "altered ✗" (red border), downstream #2 also red, genesis neutral → Restore clean → back to green. The intact→tamper→caught arc is on-screen. No console errors.
+- **NOTE: git — restore-point commit `6a112ce` made (author: Mohammed Haarez, single-h email, NO Claude trailer, per instruction). The ledger-panel changes above are UNCOMMITTED** (working tree) pending a go-ahead for a second commit.
+
 ## Decisions locked
 - **Ingest:** JSON-file is the default path; `/ingest/synthetic` (§8) will read `data/synthetic_complaints.json`. `--insert` stays the DB option. Keeps generation/ingestion decoupled + gives a stable inspectable artifact for demo reset.
 - **LLM:** develop/demo on Ollama `llama3.1:8b` (pulled, verified). Claude path built + swappable but unused so far.
