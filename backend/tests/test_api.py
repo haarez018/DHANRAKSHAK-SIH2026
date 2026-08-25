@@ -4,10 +4,21 @@ DB, and drives the full flow: ingest synthetic -> analyze -> clusters -> brief.
 from __future__ import annotations
 
 import importlib
+import json
 import os
+from pathlib import Path
 
 import pytest
 from fastapi.testclient import TestClient
+
+# Expected dataset size read from the generated file, so these tests track the
+# dataset instead of hardcoding a count that changes when the dataset grows.
+DATASET_SIZE = len(
+    json.loads(
+        (Path(__file__).resolve().parents[2] / "data" / "synthetic_complaints.json")
+        .read_text(encoding="utf-8")
+    )["complaints"]
+)
 
 
 @pytest.fixture(scope="module")
@@ -38,12 +49,12 @@ def test_full_flow_ingest_analyze_clusters_brief(client):
 
     ing = client.post("/ingest/synthetic")
     assert ing.status_code == 200
-    assert ing.json()["ingested"] == 200
+    assert ing.json()["ingested"] == DATASET_SIZE
 
     an = client.post("/analyze")
     assert an.status_code == 200
     body = an.json()
-    assert body["count"] == 200
+    assert body["count"] == DATASET_SIZE
     assert body["clusters"], "expected clusters"
     # params expose the transparent formula + weights
     assert "activity_score" in body["params"]["formula"]
@@ -137,18 +148,18 @@ def test_double_ingest_does_not_double_data(client):
     assert client.post("/reset").status_code == 200
 
     first = client.post("/ingest/synthetic").json()
-    assert first["ingested"] == 200
+    assert first["ingested"] == DATASET_SIZE
 
     a1 = client.post("/analyze").json()
     thane1 = next(c for c in a1["clusters"] if c["area_name"] == "Thane, Thane")
 
     # Second load on a populated DB — the idempotent path clears synthetics first.
     second = client.post("/ingest/synthetic").json()
-    assert second["ingested"] == 200
-    assert second["cleared_existing_synthetic"] == 200  # it removed the prior load
+    assert second["ingested"] == DATASET_SIZE
+    assert second["cleared_existing_synthetic"] == DATASET_SIZE  # it removed the prior load
 
     a2 = client.post("/analyze").json()
-    assert a2["count"] == 200, "double-ingest doubled the dataset"
+    assert a2["count"] == DATASET_SIZE, "double-ingest doubled the dataset"
     thane2 = next(c for c in a2["clusters"] if c["area_name"] == "Thane, Thane")
 
     # Same clean data -> identical cluster size and score, not inflated.

@@ -1,7 +1,7 @@
 """Component 3 — Scoring & clustering (SPEC §6).
 
 Pipeline:
-  1. Geocode each complaint (area/city -> lat/lng) via data/maharashtra_geo.json,
+  1. Geocode each complaint (area/city -> lat/lng) via data/india_geo.json,
      preferring coordinates already on the record. Unresolvable locations are
      EXCLUDED from clustering and reported separately — never defaulted to a
      city centre (that would invent a phantom cluster).
@@ -35,10 +35,10 @@ import numpy as np
 from sklearn.cluster import DBSCAN
 
 from backend.config import settings
-from backend.engine.linking import _get, _parse_ts, find_chains
+from backend.engine.linking import _get, _parse_ts, duration_fields, find_chains
 
 _EARTH_RADIUS_KM = 6371.0088
-_GEO_PATH = Path("data/maharashtra_geo.json")
+_GEO_PATH = Path("data/india_geo.json")
 
 
 @dataclass
@@ -54,6 +54,7 @@ class RiskClusterResult:
     score_breakdown: dict
     member_count: int = 0
     latest: Optional[datetime] = None
+    earliest: Optional[datetime] = None
 
     def to_dict(self) -> dict:
         return {
@@ -68,6 +69,8 @@ class RiskClusterResult:
             "activity_score": self.activity_score,
             "score_breakdown": self.score_breakdown,
             "latest": self.latest.isoformat() if self.latest else None,
+            "earliest": self.earliest.isoformat() if self.earliest else None,
+            "duration": duration_fields(self.earliest, self.latest),
         }
 
 
@@ -248,6 +251,7 @@ def score_clusters(
         ts = [_parse_ts(_get(m, "incident_timestamp")) for m in members]
         ts = [t for t in ts if t is not None]
         latest = max(ts) if ts else None
+        earliest = min(ts) if ts else None
 
         rec = recency_factor(latest, now, settings.recency_half_life_hours)
         siz = size_factor(len(ids), max_count)
@@ -281,6 +285,7 @@ def score_clusters(
             ),
             "linked_members": sum(1 for i in ids if i in chained_ids),
             "total_members": len(ids),
+            "duration": duration_fields(earliest, latest),
         }
 
         results.append(
@@ -296,6 +301,7 @@ def score_clusters(
                 score_breakdown=breakdown,
                 member_count=len(ids),
                 latest=latest,
+                earliest=earliest,
             )
         )
 

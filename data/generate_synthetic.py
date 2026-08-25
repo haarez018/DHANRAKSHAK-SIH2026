@@ -28,7 +28,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 DATA_DIR = Path(__file__).parent
-GEO_PATH = DATA_DIR / "maharashtra_geo.json"
+GEO_PATH = DATA_DIR / "india_geo.json"
 PATTERNS_PATH = DATA_DIR / "fraud_patterns.json"
 OUT_PATH = DATA_DIR / "synthetic_complaints.json"
 
@@ -109,6 +109,26 @@ def _rand_mule(rng: random.Random) -> str:
         [_rand_upi(rng), _rand_phone(rng), _rand_account(rng)],
         weights=[0.6, 0.3, 0.1],
     )[0]
+
+
+def _unique_mule(rng: random.Random, used: set[str]) -> str:
+    """A random mule GUARANTEED not to collide with any already-used identifier
+    (chain mules, decoy ids, or previously-drawn singleton/noise mules).
+
+    Without this, at scale two 'unrelated' complaints can randomly draw the same
+    UPI handle and get linked into an unintended chain — which would silently
+    break the anti-cheat guarantees (singletons must stay singletons, noise must
+    not chain). Reserving used ids keeps precision honest as the dataset grows.
+    """
+    for _ in range(100):
+        m = _rand_mule(rng)
+        if m not in used:
+            used.add(m)
+            return m
+    # Extremely unlikely fallback: force uniqueness with a suffix.
+    m = f"{_rand_upi(rng)}.{len(used)}"
+    used.add(m)
+    return m
 
 
 # --- structures --------------------------------------------------------------
@@ -199,7 +219,7 @@ def _make_complaint(
     }
 
 
-def generate(n_total: int = 200, seed: int = 42) -> GenResult:
+def generate(n_total: int = 450, seed: int = 42) -> GenResult:
     rng = random.Random(seed)
     geo = json.loads(GEO_PATH.read_text(encoding="utf-8"))
     patterns = json.loads(PATTERNS_PATH.read_text(encoding="utf-8"))
@@ -208,14 +228,29 @@ def generate(n_total: int = 200, seed: int = 42) -> GenResult:
     def _amt(rng: random.Random, lo: int, hi: int, step: int = 5000) -> int:
         return rng.randrange(lo, hi + 1, step)
 
-    # --- the 8-mule pool, split across 3 chains of different character -------
+    # --- reused-mule pool, split across chains of different character, now
+    #     distributed across MULTIPLE STATES so the national map shows several
+    #     differentiated hotspots. Mumbai metro deliberately keeps TWO chains
+    #     (A Andheri + G Borivali) plus the Dadar decoy rings so city-level
+    #     drill-down still shows depth. A/B/C are unchanged (26/9/18) so the
+    #     verified linking/scoring behaviour is preserved. ------------------
     chain_mules = {
         "A_large_stale": [_rand_upi(rng), _rand_phone(rng), _rand_account(rng)],
         "B_small_hot": ["quickwealth.pay@ybl", _rand_upi(rng)],
         "C_medium_diffuse": [_rand_upi(rng), _rand_phone(rng), _rand_upi(rng)],
+        "D_delhi_hot": [_rand_upi(rng), _rand_phone(rng)],
+        "E_blr_medium": [_rand_upi(rng), _rand_account(rng), _rand_upi(rng)],
+        "F_hyd_hot": [_rand_upi(rng), _rand_phone(rng)],
+        "G_mumbai_medium": [_rand_upi(rng), _rand_phone(rng)],
     }
 
+    # Reserve every "meaningful" identifier so random singleton/noise mules can
+    # never accidentally collide with a chain mule (or each other). Decoy ids are
+    # added to this set when the decoys are generated, below.
+    used_mules: set[str] = {m for mules in chain_mules.values() for m in mules}
+
     clusters = [
+        # --- Maharashtra ---
         ClusterSpec(
             name="A_large_stale", character="large but stale",
             fraud_type="digital_arrest", area="Andheri", city="Mumbai",
@@ -234,6 +269,33 @@ def generate(n_total: int = 200, seed: int = 42) -> GenResult:
             mules=chain_mules["C_medium_diffuse"], n=18,
             recency_hours=(2.0, 70.0), jitter=0.03,
         ),
+        ClusterSpec(
+            name="G_mumbai_medium", character="medium (2nd Mumbai chain for metro depth)",
+            fraud_type="upi_fraud", area="Borivali", city="Mumbai",
+            mules=chain_mules["G_mumbai_medium"], n=12,
+            recency_hours=(5.0, 60.0), jitter=0.012,
+        ),
+        # --- Delhi ---
+        ClusterSpec(
+            name="D_delhi_hot", character="small but red-hot / recent",
+            fraud_type="digital_arrest", area="Connaught Place", city="New Delhi",
+            mules=chain_mules["D_delhi_hot"], n=11,
+            recency_hours=(0.5, 8.0), jitter=0.01,
+        ),
+        # --- Karnataka ---
+        ClusterSpec(
+            name="E_blr_medium", character="medium, diffuse",
+            fraud_type="investment_scam", area="Koramangala", city="Bengaluru",
+            mules=chain_mules["E_blr_medium"], n=15,
+            recency_hours=(3.0, 55.0), jitter=0.02,
+        ),
+        # --- Telangana ---
+        ClusterSpec(
+            name="F_hyd_hot", character="small but red-hot / recent",
+            fraud_type="kyc_fraud", area="Hitech City", city="Hyderabad",
+            mules=chain_mules["F_hyd_hot"], n=8,
+            recency_hours=(0.5, 5.0), jitter=0.008,
+        ),
     ]
 
     result = GenResult()
@@ -248,7 +310,7 @@ def generate(n_total: int = 200, seed: int = 42) -> GenResult:
             k = rng.choice([1, 1, 2])
             mules = rng.sample(spec.mules, k=min(k, len(spec.mules)))
             if rng.random() < 0.15:
-                mules = mules + [_rand_mule(rng)]  # extra unique noise id
+                mules = mules + [_unique_mule(rng, used_mules)]  # extra unique noise id
             hours_ago = rng.uniform(*spec.recency_hours)
             ts = now - timedelta(hours=hours_ago)
             amt = _amt(rng, 30000, 900000)
@@ -269,6 +331,8 @@ def generate(n_total: int = 200, seed: int = 42) -> GenResult:
         ("quickwealth.pay@ybl", "quickwealth.pays@ybl", "Hinjewadi", "Pune",
          "fake_trading_app", True),
         ("9820011223", "9820011232", "Dadar", "Mumbai", "upi_fraud", False),
+        # national decoy — tests linking precision in a different state
+        ("8123456789", "8123456798", "Whitefield", "Bengaluru", "upi_fraud", False),
     ]
     decoy_records = []
     for real_id, decoy_id, area, city, ftype, real_already in decoy_pairs:
@@ -276,6 +340,7 @@ def generate(n_total: int = 200, seed: int = 42) -> GenResult:
         if not real_already:
             ids_to_seed.append(real_id)  # seed the real side too, as its own actor
         for mid in ids_to_seed:
+            used_mules.add(mid)  # reserve so no singleton randomly reuses it
             for _ in range(rng.choice([2, 3])):
                 ts = now - timedelta(hours=rng.uniform(4, 60))
                 amt = _amt(rng, 20000, 300000)
@@ -291,16 +356,20 @@ def generate(n_total: int = 200, seed: int = 42) -> GenResult:
     #     different MO) so proximity alone can't chain -------------------------
     same_area_noise = []
     noise_specs = [
-        ("Andheri", "Mumbai", "job_scam"),      # sits inside cluster A's area
-        ("Hinjewadi", "Pune", "loan_app"),       # sits inside cluster B's area
-        ("Thane", "Thane", "kyc_fraud"),         # sits inside cluster C's area
+        ("Andheri", "Mumbai", "job_scam"),           # inside cluster A's area
+        ("Hinjewadi", "Pune", "loan_app"),           # inside cluster B's area
+        ("Thane", "Thane", "kyc_fraud"),             # inside cluster C's area
+        ("Connaught Place", "New Delhi", "loan_app"),  # inside cluster D's area
+        ("Koramangala", "Bengaluru", "job_scam"),      # inside cluster E's area
+        ("Hitech City", "Hyderabad", "otp_scam"),      # inside cluster F's area
     ]
     for area, city, ftype in noise_specs:
         for _ in range(rng.choice([3, 4])):
             ts = now - timedelta(hours=rng.uniform(1, 71))
             amt = _amt(rng, 15000, 200000)
             rec = _make_complaint(
-                cid, patterns, geo, rng, ftype, area, city, [_rand_mule(rng)],
+                cid, patterns, geo, rng, ftype, area, city,
+                [_unique_mule(rng, used_mules)],
                 amt, ts, 0.012, tag="same_area_noise",
             )
             result.complaints.append(rec)
@@ -315,7 +384,7 @@ def generate(n_total: int = 200, seed: int = 42) -> GenResult:
         area, city = rng.choice(all_areas)
         ftype = rng.choice(all_ftypes)
         has_mule = rng.random() < 0.85  # some complaints name no identifier
-        mules = [_rand_mule(rng)] if has_mule else []
+        mules = [_unique_mule(rng, used_mules)] if has_mule else []
         ts = now - timedelta(hours=rng.uniform(0.2, 72.0))
         amt = _amt(rng, 10000, 800000)
         rec = _make_complaint(
@@ -405,7 +474,7 @@ def _print_summary(result: GenResult) -> None:
     m = result.meta
     print("\n=== SYNTHETIC DATASET SUMMARY ===")
     print(f"total complaints: {m['total']}  (seed={m['seed']})")
-    print("\nreused-mule pool (8 shared identifiers across 3 chains):")
+    print(f"\nreused-mule pool ({len(m['mule_pool'])} chains across multiple states):")
     for name, mules in m["mule_pool"].items():
         print(f"  {name}: {mules}")
     print("\nchains by character:")
@@ -426,7 +495,7 @@ def _print_summary(result: GenResult) -> None:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--n", type=int, default=200)
+    ap.add_argument("--n", type=int, default=450)
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--insert", action="store_true", help="also insert into the DB")
     ap.add_argument("--samples", type=int, default=0, help="print N sample raw texts")

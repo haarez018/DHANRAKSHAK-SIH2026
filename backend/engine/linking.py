@@ -32,6 +32,30 @@ import networkx as nx
 WEAK_LINK_WINDOW = timedelta(hours=24)
 
 
+def duration_fields(earliest: Optional[datetime], latest: Optional[datetime]) -> dict:
+    """Activity-duration surfaced from complaint timestamps (honest framing):
+    the span from the first to the most recent complaint. This is NOT a claim
+    that a group is physically present over that window — only that complaints
+    attributable to it span it.
+
+    Returns {duration_hours, duration_text, first, latest}.
+    """
+    if earliest is None or latest is None:
+        return {"duration_hours": None, "duration_text": "unknown",
+                "first": None, "latest": None}
+    hours = max(0.0, (latest - earliest).total_seconds() / 3600.0)
+    if hours < 48:
+        text = f"active over {hours:.0f}h"
+    else:
+        text = f"active over {hours / 24:.1f} days"
+    return {
+        "duration_hours": round(hours, 1),
+        "duration_text": text,
+        "first": earliest.isoformat(),
+        "latest": latest.isoformat(),
+    }
+
+
 @dataclass
 class ChainResult:
     """In-memory chain (superset of the persisted Chain schema, §7).
@@ -58,6 +82,7 @@ class ChainResult:
             "member_count": self.member_count,
             "earliest": self.earliest.isoformat() if self.earliest else None,
             "latest": self.latest.isoformat() if self.latest else None,
+            "duration": duration_fields(self.earliest, self.latest),
             "fraud_types": sorted(self.fraud_types),
             "areas": sorted(self.areas),
         }
