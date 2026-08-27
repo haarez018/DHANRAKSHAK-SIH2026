@@ -24,6 +24,11 @@ class Settings:
     # DBSCAN over complaint coordinates (haversine). eps in kilometres.
     dbscan_eps_km: float
     dbscan_min_samples: int
+    # --- Spatiotemporal cash-out forecast (likelihood %, visible + tunable) ---
+    # likelihood = w_spatial*spatial + w_temporal*temporal + w_recency*recency
+    pred_w_spatial: float
+    pred_w_temporal: float
+    pred_w_recency: float
 
 
 def _env_float(name: str, default: float) -> float:
@@ -66,6 +71,9 @@ def _load() -> Settings:
         recency_half_life_hours=_env_float("RECENCY_HALF_LIFE_HOURS", 24.0),
         dbscan_eps_km=_env_float("DBSCAN_EPS_KM", 3.0),
         dbscan_min_samples=int(_env_float("DBSCAN_MIN_SAMPLES", 3)),
+        pred_w_spatial=_env_float("PRED_W_SPATIAL", 0.40),
+        pred_w_temporal=_env_float("PRED_W_TEMPORAL", 0.35),
+        pred_w_recency=_env_float("PRED_W_RECENCY", 0.25),
     )
 
 

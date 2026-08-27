@@ -70,8 +70,9 @@ export default function MapView({ mode = "activity", clusters = [], cashout = nu
           fillOpacity: 0.28,
           dashArray: "4 4",
         });
+        const like = z.forecast ? `${z.forecast.likelihood_pct}% · ${z.forecast.predicted_window}` : "";
         circle.bindTooltip(
-          `Cash-out zone #${z.zone_id} · ${z.area_name} · watch ${z.watch_score.toFixed(2)}`,
+          `Cash-out zone #${z.zone_id} · ${z.area_name}<br/>${like} (inferred likelihood)`,
           { direction: "top" }
         );
         circle.addTo(layer);

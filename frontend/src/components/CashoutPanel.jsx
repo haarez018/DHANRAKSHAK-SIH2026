@@ -1,6 +1,49 @@
-import React from "react";
+import React, { useState } from "react";
 
 const inr = (n) => "₹" + Math.round(n || 0).toLocaleString("en-IN");
+
+function ForecastBlock({ f }) {
+  const [open, setOpen] = useState(false);
+  const b = f.breakdown;
+  const parts = [
+    { key: "spatial", color: "#38bdf8" },
+    { key: "temporal", color: "#f0a726" },
+    { key: "recency", color: "#ef3b2d" },
+  ];
+  return (
+    <div className="forecast">
+      <div className="forecast-head">
+        <span className="forecast-like">{f.likelihood_pct}%</span>
+        <span className="forecast-win">
+          likelihood · predicted window <strong>{f.predicted_window}</strong>
+        </span>
+      </div>
+      <button className="forecast-toggle" onClick={() => setOpen(!open)}>
+        {open ? "▾ hide" : "▸ how is this computed?"}
+      </button>
+      {open && (
+        <div className="forecast-detail">
+          {parts.map(({ key, color }) => (
+            <div className="why-row" key={key}>
+              <span className="why-label">{key}</span>
+              <span className="why-track">
+                <span
+                  className="why-fill"
+                  style={{ width: `${Math.round(b[key].raw * 100)}%`, background: color }}
+                />
+              </span>
+              <span className="why-num">
+                {b[key].raw.toFixed(2)} × {b[key].weight} = {b[key].weighted.toFixed(3)}
+              </span>
+            </div>
+          ))}
+          <div className="formula">{b.formula}</div>
+          <div className="forecast-note">{b.note}</div>
+        </div>
+      )}
+    </div>
+  );
+}
 
 export default function CashoutPanel({ cashout }) {
   const zones = cashout?.cashout_zones || [];
@@ -24,18 +67,16 @@ export default function CashoutPanel({ cashout }) {
         ) : (
           <div className="cluster-list">
             {zones.map((z) => (
-              <div key={z.zone_id} className="cluster-row" style={{ cursor: "default" }}>
-                <span className="cluster-rank">Z{z.zone_id}</span>
-                <span>
-                  <div className="cluster-name">{z.area_name}</div>
-                  <div className="cluster-meta">
-                    {z.complaint_count} mule cash-outs · rings {z.ring_ids.join(", ")} ·{" "}
-                    {inr(z.total_amount)}
-                  </div>
-                </span>
-                <span className="score-chip" style={{ background: "#f0a726", color: "#0b0f14" }}>
-                  {z.watch_score.toFixed(2)}
-                </span>
+              <div key={z.zone_id} className="zone-card">
+                <div className="zone-head">
+                  <span className="cluster-rank">Z{z.zone_id}</span>
+                  <span className="cluster-name">{z.area_name}</span>
+                </div>
+                <div className="cluster-meta">
+                  {z.complaint_count} mule cash-outs · rings {z.ring_ids.join(", ")} ·{" "}
+                  {inr(z.total_amount)}
+                </div>
+                {z.forecast && <ForecastBlock f={z.forecast} />}
               </div>
             ))}
           </div>

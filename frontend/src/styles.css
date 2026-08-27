@@ -186,6 +186,31 @@ button {
 .cashout-explainer strong { color: #ffd7a1; }
 .cashout-explainer em { color: var(--ink-faint); font-style: italic; }
 
+.zone-card {
+  border: 1px solid var(--line);
+  border-left: 3px solid #f0a726;
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  background: var(--panel-2);
+}
+.zone-head { display: flex; align-items: baseline; gap: 8px; }
+.zone-head .cluster-name { font-size: 13px; }
+
+.forecast { margin-top: 8px; border-top: 1px solid var(--line); padding-top: 8px; }
+.forecast-head { display: flex; align-items: baseline; gap: 8px; }
+.forecast-like {
+  font-family: var(--mono); font-size: 18px; font-weight: 700; color: #f0a726;
+}
+.forecast-win { font-size: 11px; color: var(--ink-dim); }
+.forecast-win strong { font-family: var(--mono); color: var(--ink); }
+.forecast-toggle {
+  background: none; border: none; color: var(--accent);
+  font-size: 11px; padding: 4px 0; cursor: pointer;
+}
+.forecast-detail { margin-top: 4px; display: flex; flex-direction: column; gap: 7px; }
+.forecast-note { font-size: 10px; color: var(--ink-faint); font-style: italic; }
+
 .atm-list { display: flex; flex-direction: column; }
 .atm-row {
   display: grid;

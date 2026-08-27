@@ -33,6 +33,7 @@ import numpy as np
 from sklearn.cluster import DBSCAN
 
 from backend.config import settings
+from backend.engine.forecast import forecast_zone
 from backend.engine.linking import _get, _parse_ts, find_chains
 
 _EARTH_RADIUS_KM = 6371.0088
@@ -155,6 +156,15 @@ def predict_cashout(
             loc_counts[loc] = loc_counts.get(loc, 0) + 1
         area_name = max(loc_counts, key=loc_counts.get)
 
+        # Spatiotemporal forecast: likelihood % + predicted time-window.
+        member_ts = [t for t in ts if t is not None]
+        forecast = forecast_zone(
+            cashout_points=list(zip(lats, lngs)),
+            centroid=centroid,
+            timestamps=member_ts,
+            now=now,
+        )
+
         zones.append(
             {
                 "zone_id": 0,  # assigned after sort
@@ -174,11 +184,15 @@ def predict_cashout(
                         round((now - latest).total_seconds() / 3600.0, 1) if latest else None
                     ),
                 },
+                # spatiotemporal predictive layer (likelihood % + time-window)
+                "forecast": forecast,
                 "_centroid": centroid,  # internal, stripped before return
             }
         )
 
-    zones.sort(key=lambda z: (-z["watch_score"], -z["complaint_count"]))
+    # Rank by the spatiotemporal likelihood (the predictive output), not the old
+    # pure-spatial watch_score — so the forecast drives prominence.
+    zones.sort(key=lambda z: (-z["forecast"]["likelihood_pct"], -z["complaint_count"]))
     for i, z in enumerate(zones, start=1):
         z["zone_id"] = i
 
