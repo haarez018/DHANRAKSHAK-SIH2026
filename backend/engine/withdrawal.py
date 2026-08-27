@@ -156,12 +156,18 @@ def predict_cashout(
             loc_counts[loc] = loc_counts.get(loc, 0) + 1
         area_name = max(loc_counts, key=loc_counts.get)
 
-        # Spatiotemporal forecast: likelihood % + predicted time-window.
-        member_ts = [t for t in ts if t is not None]
+        # Spatiotemporal forecast: temporal component uses the modeled CASH-OUT
+        # timestamps (characteristic hour-of-day band), falling back to incident
+        # time where a cash-out time isn't present.
+        cashout_ts = [
+            _parse_ts(_get(m, "cashout_timestamp")) or _parse_ts(_get(m, "incident_timestamp"))
+            for m in members
+        ]
+        cashout_ts = [t for t in cashout_ts if t is not None]
         forecast = forecast_zone(
             cashout_points=list(zip(lats, lngs)),
             centroid=centroid,
-            timestamps=member_ts,
+            timestamps=cashout_ts,
             now=now,
         )
 

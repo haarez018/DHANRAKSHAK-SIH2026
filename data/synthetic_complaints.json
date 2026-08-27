@@ -1,7 +1,7 @@
 {
   "_note": "SYNTHETIC DEMO DATA (SPEC §2.3). Not real victim data.",
   "meta": {
-    "generated_at": "2026-08-27T09:06:17.913857",
+    "generated_at": "2026-08-27T14:56:59.353843",
     "seed": 42,
     "total": 450,
     "is_synthetic": true,
@@ -188,7 +188,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65842,
       "cashout_lng": 77.18083,
-      "incident_timestamp": "2026-08-24T16:12:37.519679",
+      "cashout_timestamp": "2026-08-24T14:25:00",
+      "incident_timestamp": "2026-08-24T22:03:18.959665",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -209,7 +210,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65398,
       "cashout_lng": 77.19278,
-      "incident_timestamp": "2026-08-25T02:36:02.121284",
+      "cashout_timestamp": "2026-08-25T15:29:00",
+      "incident_timestamp": "2026-08-25T08:26:43.561270",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -229,7 +231,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.64278,
       "cashout_lng": 77.19524,
-      "incident_timestamp": "2026-08-24T21:37:13.801146",
+      "cashout_timestamp": "2026-08-25T14:49:00",
+      "incident_timestamp": "2026-08-25T03:27:55.241132",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -249,7 +252,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.6542,
       "cashout_lng": 77.18936,
-      "incident_timestamp": "2026-08-25T07:53:42.682052",
+      "cashout_timestamp": "2026-08-25T17:33:00",
+      "incident_timestamp": "2026-08-25T13:44:24.122038",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -270,7 +274,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.64262,
       "cashout_lng": 77.18536,
-      "incident_timestamp": "2026-08-25T09:30:15.583188",
+      "cashout_timestamp": "2026-08-25T15:04:00",
+      "incident_timestamp": "2026-08-25T15:20:57.023174",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -291,7 +296,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65054,
       "cashout_lng": 77.19518,
-      "incident_timestamp": "2026-08-24T17:01:16.182928",
+      "cashout_timestamp": "2026-08-24T16:59:00",
+      "incident_timestamp": "2026-08-24T22:51:57.622914",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -313,7 +319,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65232,
       "cashout_lng": 77.19497,
-      "incident_timestamp": "2026-08-24T13:29:19.378394",
+      "cashout_timestamp": "2026-08-24T15:11:00",
+      "incident_timestamp": "2026-08-24T19:20:00.818380",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -333,7 +340,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.64234,
       "cashout_lng": 77.19076,
-      "incident_timestamp": "2026-08-24T10:53:14.071010",
+      "cashout_timestamp": "2026-08-24T15:59:00",
+      "incident_timestamp": "2026-08-24T16:43:55.510996",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -353,7 +361,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65989,
       "cashout_lng": 77.18469,
-      "incident_timestamp": "2026-08-24T18:13:28.784033",
+      "cashout_timestamp": "2026-08-25T16:34:00",
+      "incident_timestamp": "2026-08-25T00:04:10.224019",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -374,7 +383,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.6465,
       "cashout_lng": 77.19927,
-      "incident_timestamp": "2026-08-25T07:49:58.868466",
+      "cashout_timestamp": "2026-08-25T14:14:00",
+      "incident_timestamp": "2026-08-25T13:40:40.308452",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -394,7 +404,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65605,
       "cashout_lng": 77.18371,
-      "incident_timestamp": "2026-08-25T07:09:40.698945",
+      "cashout_timestamp": "2026-08-25T14:07:00",
+      "incident_timestamp": "2026-08-25T13:00:22.138931",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -414,7 +425,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65394,
       "cashout_lng": 77.18584,
-      "incident_timestamp": "2026-08-25T02:31:58.687956",
+      "cashout_timestamp": "2026-08-25T14:46:00",
+      "incident_timestamp": "2026-08-25T08:22:40.127942",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -435,7 +447,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.66064,
       "cashout_lng": 77.1814,
-      "incident_timestamp": "2026-08-25T08:18:29.264604",
+      "cashout_timestamp": "2026-08-25T14:04:00",
+      "incident_timestamp": "2026-08-25T14:09:10.704590",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -455,7 +468,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65685,
       "cashout_lng": 77.18883,
-      "incident_timestamp": "2026-08-24T18:25:53.906900",
+      "cashout_timestamp": "2026-08-25T14:45:00",
+      "incident_timestamp": "2026-08-25T00:16:35.346886",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -476,7 +490,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.64917,
       "cashout_lng": 77.18617,
-      "incident_timestamp": "2026-08-24T15:25:14.208035",
+      "cashout_timestamp": "2026-08-24T16:15:00",
+      "incident_timestamp": "2026-08-24T21:15:55.648021",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -496,7 +511,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65577,
       "cashout_lng": 77.18687,
-      "incident_timestamp": "2026-08-24T22:22:11.403059",
+      "cashout_timestamp": "2026-08-25T15:53:00",
+      "incident_timestamp": "2026-08-25T04:12:52.843045",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -517,7 +533,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65447,
       "cashout_lng": 77.18309,
-      "incident_timestamp": "2026-08-24T20:41:24.989942",
+      "cashout_timestamp": "2026-08-25T14:01:00",
+      "incident_timestamp": "2026-08-25T02:32:06.429928",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -537,7 +554,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65787,
       "cashout_lng": 77.18668,
-      "incident_timestamp": "2026-08-25T00:53:42.552081",
+      "cashout_timestamp": "2026-08-25T16:47:00",
+      "incident_timestamp": "2026-08-25T06:44:23.992067",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -557,7 +575,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.64307,
       "cashout_lng": 77.19964,
-      "incident_timestamp": "2026-08-24T19:56:18.372514",
+      "cashout_timestamp": "2026-08-25T14:11:00",
+      "incident_timestamp": "2026-08-25T01:46:59.812500",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -577,7 +596,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.64919,
       "cashout_lng": 77.18355,
-      "incident_timestamp": "2026-08-24T14:56:27.253345",
+      "cashout_timestamp": "2026-08-24T14:31:00",
+      "incident_timestamp": "2026-08-24T20:47:08.693331",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -598,7 +618,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.64755,
       "cashout_lng": 77.19571,
-      "incident_timestamp": "2026-08-25T05:38:02.211544",
+      "cashout_timestamp": "2026-08-25T14:51:00",
+      "incident_timestamp": "2026-08-25T11:28:43.651530",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -618,7 +639,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65,
       "cashout_lng": 77.19487,
-      "incident_timestamp": "2026-08-24T12:48:16.087186",
+      "cashout_timestamp": "2026-08-24T16:41:00",
+      "incident_timestamp": "2026-08-24T18:38:57.527172",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -638,7 +660,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.64245,
       "cashout_lng": 77.19726,
-      "incident_timestamp": "2026-08-24T12:46:45.498906",
+      "cashout_timestamp": "2026-08-24T15:54:00",
+      "incident_timestamp": "2026-08-24T18:37:26.938892",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -658,7 +681,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65916,
       "cashout_lng": 77.19036,
-      "incident_timestamp": "2026-08-25T10:37:00.037751",
+      "cashout_timestamp": "2026-08-25T16:53:00",
+      "incident_timestamp": "2026-08-25T16:27:41.477737",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -678,7 +702,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.64288,
       "cashout_lng": 77.18917,
-      "incident_timestamp": "2026-08-25T01:23:00.765565",
+      "cashout_timestamp": "2026-08-25T15:48:00",
+      "incident_timestamp": "2026-08-25T07:13:42.205551",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -699,7 +724,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65475,
       "cashout_lng": 77.19976,
-      "incident_timestamp": "2026-08-24T21:00:20.651483",
+      "cashout_timestamp": "2026-08-25T16:50:00",
+      "incident_timestamp": "2026-08-25T02:51:02.091469",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:A_large_stale"
@@ -720,7 +746,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.58221,
       "cashout_lng": 88.41758,
-      "incident_timestamp": "2026-08-27T03:32:49.484250",
+      "cashout_timestamp": "2026-08-27T08:25:00",
+      "incident_timestamp": "2026-08-27T09:23:30.924236",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:B_small_hot"
@@ -740,7 +767,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57977,
       "cashout_lng": 88.42516,
-      "incident_timestamp": "2026-08-27T07:36:17.484685",
+      "cashout_timestamp": "2026-08-27T07:17:00",
+      "incident_timestamp": "2026-08-27T13:26:58.924671",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:B_small_hot"
@@ -761,7 +789,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57662,
       "cashout_lng": 88.42406,
-      "incident_timestamp": "2026-08-27T08:30:36.497322",
+      "cashout_timestamp": "2026-08-27T05:36:00",
+      "incident_timestamp": "2026-08-27T14:21:17.937308",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:B_small_hot"
@@ -781,7 +810,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.58194,
       "cashout_lng": 88.42961,
-      "incident_timestamp": "2026-08-27T07:56:28.927339",
+      "cashout_timestamp": "2026-08-27T06:38:00",
+      "incident_timestamp": "2026-08-27T13:47:10.367325",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:B_small_hot"
@@ -801,7 +831,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.58745,
       "cashout_lng": 88.42148,
-      "incident_timestamp": "2026-08-27T07:37:04.971292",
+      "cashout_timestamp": "2026-08-27T07:15:00",
+      "incident_timestamp": "2026-08-27T13:27:46.411278",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:B_small_hot"
@@ -821,7 +852,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.58622,
       "cashout_lng": 88.42898,
-      "incident_timestamp": "2026-08-27T07:35:27.513183",
+      "cashout_timestamp": "2026-08-27T06:29:00",
+      "incident_timestamp": "2026-08-27T13:26:08.953169",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:B_small_hot"
@@ -842,7 +874,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.58582,
       "cashout_lng": 88.4218,
-      "incident_timestamp": "2026-08-27T06:21:29.265918",
+      "cashout_timestamp": "2026-08-27T08:27:00",
+      "incident_timestamp": "2026-08-27T12:12:10.705904",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:B_small_hot"
@@ -863,7 +896,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.58994,
       "cashout_lng": 88.41872,
-      "incident_timestamp": "2026-08-27T08:06:09.641502",
+      "cashout_timestamp": "2026-08-27T07:00:00",
+      "incident_timestamp": "2026-08-27T13:56:51.081488",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:B_small_hot"
@@ -883,7 +917,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57505,
       "cashout_lng": 88.41232,
-      "incident_timestamp": "2026-08-27T06:21:32.621607",
+      "cashout_timestamp": "2026-08-27T07:37:00",
+      "incident_timestamp": "2026-08-27T12:12:14.061593",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:B_small_hot"
@@ -903,7 +938,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44855,
       "cashout_lng": 78.34766,
-      "incident_timestamp": "2026-08-27T07:01:36.132546",
+      "cashout_timestamp": "2026-08-27T22:24:00",
+      "incident_timestamp": "2026-08-27T12:52:17.572532",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -925,7 +961,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44731,
       "cashout_lng": 78.34783,
-      "incident_timestamp": "2026-08-25T20:32:40.543595",
+      "cashout_timestamp": "2026-08-26T22:45:00",
+      "incident_timestamp": "2026-08-26T02:23:21.983581",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -945,7 +982,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44623,
       "cashout_lng": 78.34662,
-      "incident_timestamp": "2026-08-25T03:13:46.682376",
+      "cashout_timestamp": "2026-08-25T22:38:00",
+      "incident_timestamp": "2026-08-25T09:04:28.122362",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -966,7 +1004,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.4494,
       "cashout_lng": 78.3404,
-      "incident_timestamp": "2026-08-27T04:35:15.513000",
+      "cashout_timestamp": "2026-08-27T23:27:00",
+      "incident_timestamp": "2026-08-27T10:25:56.952986",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -986,7 +1025,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.43575,
       "cashout_lng": 78.34345,
-      "incident_timestamp": "2026-08-26T04:04:33.996170",
+      "cashout_timestamp": "2026-08-26T22:49:00",
+      "incident_timestamp": "2026-08-26T09:55:15.436156",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -1006,7 +1046,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44062,
       "cashout_lng": 78.35022,
-      "incident_timestamp": "2026-08-25T03:23:59.413012",
+      "cashout_timestamp": "2026-08-25T22:42:00",
+      "incident_timestamp": "2026-08-25T09:14:40.852998",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -1026,7 +1067,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44609,
       "cashout_lng": 78.35692,
-      "incident_timestamp": "2026-08-25T13:39:34.324427",
+      "cashout_timestamp": "2026-08-25T23:45:00",
+      "incident_timestamp": "2026-08-25T19:30:15.764413",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -1048,7 +1090,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44819,
       "cashout_lng": 78.34543,
-      "incident_timestamp": "2026-08-26T18:10:33.602882",
+      "cashout_timestamp": "2026-08-27T22:49:00",
+      "incident_timestamp": "2026-08-27T00:01:15.042868",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -1068,7 +1111,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44933,
       "cashout_lng": 78.3561,
-      "incident_timestamp": "2026-08-25T01:37:19.577717",
+      "cashout_timestamp": "2026-08-25T22:31:00",
+      "incident_timestamp": "2026-08-25T07:28:01.017703",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -1089,7 +1133,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.43743,
       "cashout_lng": 78.3524,
-      "incident_timestamp": "2026-08-25T00:23:34.858601",
+      "cashout_timestamp": "2026-08-25T22:59:00",
+      "incident_timestamp": "2026-08-25T06:14:16.298587",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -1109,7 +1154,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.43985,
       "cashout_lng": 78.34084,
-      "incident_timestamp": "2026-08-24T14:58:10.109350",
+      "cashout_timestamp": "2026-08-24T22:06:00",
+      "incident_timestamp": "2026-08-24T20:48:51.549336",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -1130,7 +1176,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.43887,
       "cashout_lng": 78.35791,
-      "incident_timestamp": "2026-08-25T09:30:42.887482",
+      "cashout_timestamp": "2026-08-25T23:10:00",
+      "incident_timestamp": "2026-08-25T15:21:24.327468",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -1150,7 +1197,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44942,
       "cashout_lng": 78.33991,
-      "incident_timestamp": "2026-08-26T06:07:34.316017",
+      "cashout_timestamp": "2026-08-26T21:12:00",
+      "incident_timestamp": "2026-08-26T11:58:15.756003",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -1170,7 +1218,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.43289,
       "cashout_lng": 78.3415,
-      "incident_timestamp": "2026-08-25T01:35:25.674983",
+      "cashout_timestamp": "2026-08-25T22:13:00",
+      "incident_timestamp": "2026-08-25T07:26:07.114969",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -1191,7 +1240,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.4355,
       "cashout_lng": 78.35156,
-      "incident_timestamp": "2026-08-24T13:33:04.304229",
+      "cashout_timestamp": "2026-08-24T22:19:00",
+      "incident_timestamp": "2026-08-24T19:23:45.744215",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -1212,7 +1262,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.43832,
       "cashout_lng": 78.3408,
-      "incident_timestamp": "2026-08-25T14:28:56.387704",
+      "cashout_timestamp": "2026-08-25T22:57:00",
+      "incident_timestamp": "2026-08-25T20:19:37.827690",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -1232,7 +1283,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44113,
       "cashout_lng": 78.35063,
-      "incident_timestamp": "2026-08-26T05:39:09.023320",
+      "cashout_timestamp": "2026-08-26T22:37:00",
+      "incident_timestamp": "2026-08-26T11:29:50.463306",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -1253,7 +1305,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.43448,
       "cashout_lng": 78.34106,
-      "incident_timestamp": "2026-08-26T03:10:11.960518",
+      "cashout_timestamp": "2026-08-26T21:07:00",
+      "incident_timestamp": "2026-08-26T09:00:53.400504",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:C_medium_diffuse"
@@ -1274,7 +1327,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.43287,
       "cashout_lng": 78.35205,
-      "incident_timestamp": "2026-08-25T20:31:46.112999",
+      "cashout_timestamp": "2026-08-26T11:59:00",
+      "incident_timestamp": "2026-08-26T02:22:27.552985",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:G_mumbai_medium"
@@ -1294,7 +1348,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44135,
       "cashout_lng": 78.3406,
-      "incident_timestamp": "2026-08-24T22:39:19.470743",
+      "cashout_timestamp": "2026-08-25T10:10:00",
+      "incident_timestamp": "2026-08-25T04:30:00.910729",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:G_mumbai_medium"
@@ -1314,7 +1369,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.4369,
       "cashout_lng": 78.34112,
-      "incident_timestamp": "2026-08-25T18:07:25.953836",
+      "cashout_timestamp": "2026-08-25T12:16:00",
+      "incident_timestamp": "2026-08-25T23:58:07.393822",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:G_mumbai_medium"
@@ -1336,7 +1392,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44895,
       "cashout_lng": 78.3481,
-      "incident_timestamp": "2026-08-25T01:26:27.751826",
+      "cashout_timestamp": "2026-08-25T11:38:00",
+      "incident_timestamp": "2026-08-25T07:17:09.191812",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:G_mumbai_medium"
@@ -1357,7 +1414,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44266,
       "cashout_lng": 78.34951,
-      "incident_timestamp": "2026-08-26T22:16:57.013445",
+      "cashout_timestamp": "2026-08-27T11:53:00",
+      "incident_timestamp": "2026-08-27T04:07:38.453431",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:G_mumbai_medium"
@@ -1377,7 +1435,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.43354,
       "cashout_lng": 78.35436,
-      "incident_timestamp": "2026-08-24T23:24:09.690756",
+      "cashout_timestamp": "2026-08-25T12:24:00",
+      "incident_timestamp": "2026-08-25T05:14:51.130742",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:G_mumbai_medium"
@@ -1397,7 +1456,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.43549,
       "cashout_lng": 78.34002,
-      "incident_timestamp": "2026-08-25T10:18:42.238235",
+      "cashout_timestamp": "2026-08-25T11:32:00",
+      "incident_timestamp": "2026-08-25T16:09:23.678221",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:G_mumbai_medium"
@@ -1418,7 +1478,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.4462,
       "cashout_lng": 78.35194,
-      "incident_timestamp": "2026-08-27T02:02:11.679234",
+      "cashout_timestamp": "2026-08-27T10:44:00",
+      "incident_timestamp": "2026-08-27T07:52:53.119220",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:G_mumbai_medium"
@@ -1438,7 +1499,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.43728,
       "cashout_lng": 78.35726,
-      "incident_timestamp": "2026-08-24T23:25:48.886801",
+      "cashout_timestamp": "2026-08-25T12:06:00",
+      "incident_timestamp": "2026-08-25T05:16:30.326787",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:G_mumbai_medium"
@@ -1458,7 +1520,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44813,
       "cashout_lng": 78.35637,
-      "incident_timestamp": "2026-08-25T14:45:56.165186",
+      "cashout_timestamp": "2026-08-25T11:35:00",
+      "incident_timestamp": "2026-08-25T20:36:37.605172",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:G_mumbai_medium"
@@ -1478,7 +1541,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.4434,
       "cashout_lng": 78.35548,
-      "incident_timestamp": "2026-08-26T20:19:35.094501",
+      "cashout_timestamp": "2026-08-27T10:39:00",
+      "incident_timestamp": "2026-08-27T02:10:16.534487",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:G_mumbai_medium"
@@ -1499,7 +1563,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44015,
       "cashout_lng": 78.3497,
-      "incident_timestamp": "2026-08-27T03:06:08.267374",
+      "cashout_timestamp": "2026-08-27T11:21:00",
+      "incident_timestamp": "2026-08-27T08:56:49.707360",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:G_mumbai_medium"
@@ -1520,7 +1585,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57888,
       "cashout_lng": 88.4157,
-      "incident_timestamp": "2026-08-27T03:58:11.064289",
+      "cashout_timestamp": "2026-08-27T20:45:00",
+      "incident_timestamp": "2026-08-27T09:48:52.504275",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:D_delhi_hot"
@@ -1541,7 +1607,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57399,
       "cashout_lng": 88.42209,
-      "incident_timestamp": "2026-08-27T06:17:02.280650",
+      "cashout_timestamp": "2026-08-27T20:58:00",
+      "incident_timestamp": "2026-08-27T12:07:43.720636",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:D_delhi_hot"
@@ -1561,7 +1628,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.58821,
       "cashout_lng": 88.42633,
-      "incident_timestamp": "2026-08-27T02:02:56.756341",
+      "cashout_timestamp": "2026-08-27T20:00:00",
+      "incident_timestamp": "2026-08-27T07:53:38.196327",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:D_delhi_hot"
@@ -1581,7 +1649,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57275,
       "cashout_lng": 88.41574,
-      "incident_timestamp": "2026-08-27T05:37:53.656789",
+      "cashout_timestamp": "2026-08-27T20:19:00",
+      "incident_timestamp": "2026-08-27T11:28:35.096775",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:D_delhi_hot"
@@ -1601,7 +1670,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57475,
       "cashout_lng": 88.41244,
-      "incident_timestamp": "2026-08-27T05:05:11.940424",
+      "cashout_timestamp": "2026-08-27T20:44:00",
+      "incident_timestamp": "2026-08-27T10:55:53.380410",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:D_delhi_hot"
@@ -1621,7 +1691,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.5823,
       "cashout_lng": 88.41481,
-      "incident_timestamp": "2026-08-27T03:56:02.028512",
+      "cashout_timestamp": "2026-08-27T21:57:00",
+      "incident_timestamp": "2026-08-27T09:46:43.468498",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:D_delhi_hot"
@@ -1641,7 +1712,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.58495,
       "cashout_lng": 88.41714,
-      "incident_timestamp": "2026-08-27T07:57:46.337072",
+      "cashout_timestamp": "2026-08-27T21:18:00",
+      "incident_timestamp": "2026-08-27T13:48:27.777058",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:D_delhi_hot"
@@ -1661,7 +1733,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.58263,
       "cashout_lng": 88.42623,
-      "incident_timestamp": "2026-08-27T03:40:36.095057",
+      "cashout_timestamp": "2026-08-27T20:59:00",
+      "incident_timestamp": "2026-08-27T09:31:17.535043",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:D_delhi_hot"
@@ -1682,7 +1755,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.58322,
       "cashout_lng": 88.41613,
-      "incident_timestamp": "2026-08-27T05:50:59.546829",
+      "cashout_timestamp": "2026-08-27T20:42:00",
+      "incident_timestamp": "2026-08-27T11:41:40.986815",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:D_delhi_hot"
@@ -1703,7 +1777,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.5732,
       "cashout_lng": 88.41062,
-      "incident_timestamp": "2026-08-27T05:58:06.145295",
+      "cashout_timestamp": "2026-08-27T19:37:00",
+      "incident_timestamp": "2026-08-27T11:48:47.585281",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:D_delhi_hot"
@@ -1725,7 +1800,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57176,
       "cashout_lng": 88.42364,
-      "incident_timestamp": "2026-08-27T03:19:28.892954",
+      "cashout_timestamp": "2026-08-27T20:10:00",
+      "incident_timestamp": "2026-08-27T09:10:10.332940",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:D_delhi_hot"
@@ -1745,7 +1821,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65108,
       "cashout_lng": 77.18782,
-      "incident_timestamp": "2026-08-27T02:43:41.318396",
+      "cashout_timestamp": "2026-08-27T02:41:00",
+      "incident_timestamp": "2026-08-27T08:34:22.758382",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:E_blr_medium"
@@ -1766,7 +1843,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65405,
       "cashout_lng": 77.1896,
-      "incident_timestamp": "2026-08-26T01:25:09.607826",
+      "cashout_timestamp": "2026-08-26T01:55:00",
+      "incident_timestamp": "2026-08-26T07:15:51.047812",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:E_blr_medium"
@@ -1788,7 +1866,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65274,
       "cashout_lng": 77.19362,
-      "incident_timestamp": "2026-08-26T21:20:09.273050",
+      "cashout_timestamp": "2026-08-27T02:41:00",
+      "incident_timestamp": "2026-08-27T03:10:50.713036",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:E_blr_medium"
@@ -1809,7 +1888,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.64528,
       "cashout_lng": 77.19273,
-      "incident_timestamp": "2026-08-25T21:29:32.811129",
+      "cashout_timestamp": "2026-08-26T04:42:00",
+      "incident_timestamp": "2026-08-26T03:20:14.251115",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:E_blr_medium"
@@ -1829,7 +1909,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.64314,
       "cashout_lng": 77.1864,
-      "incident_timestamp": "2026-08-25T02:43:39.939093",
+      "cashout_timestamp": "2026-08-25T03:58:00",
+      "incident_timestamp": "2026-08-25T08:34:21.379079",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:E_blr_medium"
@@ -1849,7 +1930,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.643,
       "cashout_lng": 77.18846,
-      "incident_timestamp": "2026-08-25T04:02:43.122318",
+      "cashout_timestamp": "2026-08-25T02:57:00",
+      "incident_timestamp": "2026-08-25T09:53:24.562304",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:E_blr_medium"
@@ -1869,7 +1951,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.64852,
       "cashout_lng": 77.18867,
-      "incident_timestamp": "2026-08-26T11:45:15.953223",
+      "cashout_timestamp": "2026-08-26T01:07:00",
+      "incident_timestamp": "2026-08-26T17:35:57.393209",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:E_blr_medium"
@@ -1890,7 +1973,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65805,
       "cashout_lng": 77.19247,
-      "incident_timestamp": "2026-08-27T04:04:53.219376",
+      "cashout_timestamp": "2026-08-27T02:27:00",
+      "incident_timestamp": "2026-08-27T09:55:34.659362",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:E_blr_medium"
@@ -1911,7 +1995,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65672,
       "cashout_lng": 77.19215,
-      "incident_timestamp": "2026-08-26T14:30:57.120138",
+      "cashout_timestamp": "2026-08-26T02:52:00",
+      "incident_timestamp": "2026-08-26T20:21:38.560124",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:E_blr_medium"
@@ -1932,7 +2017,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.64528,
       "cashout_lng": 77.19064,
-      "incident_timestamp": "2026-08-25T21:23:44.388715",
+      "cashout_timestamp": "2026-08-26T02:50:00",
+      "incident_timestamp": "2026-08-26T03:14:25.828701",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:E_blr_medium"
@@ -1953,7 +2039,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65855,
       "cashout_lng": 77.19421,
-      "incident_timestamp": "2026-08-26T03:08:00.416653",
+      "cashout_timestamp": "2026-08-26T02:26:00",
+      "incident_timestamp": "2026-08-26T08:58:41.856639",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:E_blr_medium"
@@ -1974,7 +2061,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65563,
       "cashout_lng": 77.18636,
-      "incident_timestamp": "2026-08-26T17:17:09.531686",
+      "cashout_timestamp": "2026-08-26T03:53:00",
+      "incident_timestamp": "2026-08-26T23:07:50.971672",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:E_blr_medium"
@@ -1995,7 +2083,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65197,
       "cashout_lng": 77.19926,
-      "incident_timestamp": "2026-08-26T09:35:21.438161",
+      "cashout_timestamp": "2026-08-26T02:51:00",
+      "incident_timestamp": "2026-08-26T15:26:02.878147",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:E_blr_medium"
@@ -2017,7 +2106,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65865,
       "cashout_lng": 77.18639,
-      "incident_timestamp": "2026-08-27T01:27:10.866977",
+      "cashout_timestamp": "2026-08-27T01:54:00",
+      "incident_timestamp": "2026-08-27T07:17:52.306963",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:E_blr_medium"
@@ -2037,7 +2127,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.64445,
       "cashout_lng": 77.18978,
-      "incident_timestamp": "2026-08-25T22:45:36.942714",
+      "cashout_timestamp": "2026-08-26T02:24:00",
+      "incident_timestamp": "2026-08-26T04:36:18.382700",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:E_blr_medium"
@@ -2058,7 +2149,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.58776,
       "cashout_lng": 88.4254,
-      "incident_timestamp": "2026-08-27T06:01:37.300827",
+      "cashout_timestamp": "2026-08-27T17:23:00",
+      "incident_timestamp": "2026-08-27T11:52:18.740813",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:F_hyd_hot"
@@ -2079,7 +2171,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.58524,
       "cashout_lng": 88.42361,
-      "incident_timestamp": "2026-08-27T07:36:40.156170",
+      "cashout_timestamp": "2026-08-27T16:43:00",
+      "incident_timestamp": "2026-08-27T13:27:21.596156",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:F_hyd_hot"
@@ -2100,7 +2193,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57232,
       "cashout_lng": 88.41411,
-      "incident_timestamp": "2026-08-27T06:58:36.998987",
+      "cashout_timestamp": "2026-08-27T16:08:00",
+      "incident_timestamp": "2026-08-27T12:49:18.438973",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:F_hyd_hot"
@@ -2121,7 +2215,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57044,
       "cashout_lng": 88.41509,
-      "incident_timestamp": "2026-08-27T06:36:01.094244",
+      "cashout_timestamp": "2026-08-27T15:16:00",
+      "incident_timestamp": "2026-08-27T12:26:42.534230",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:F_hyd_hot"
@@ -2141,7 +2236,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.58283,
       "cashout_lng": 88.42459,
-      "incident_timestamp": "2026-08-27T08:24:04.219053",
+      "cashout_timestamp": "2026-08-27T17:06:00",
+      "incident_timestamp": "2026-08-27T14:14:45.659039",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:F_hyd_hot"
@@ -2161,7 +2257,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57445,
       "cashout_lng": 88.41007,
-      "incident_timestamp": "2026-08-27T06:53:01.744032",
+      "cashout_timestamp": "2026-08-27T16:09:00",
+      "incident_timestamp": "2026-08-27T12:43:43.184018",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:F_hyd_hot"
@@ -2181,7 +2278,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57226,
       "cashout_lng": 88.42619,
-      "incident_timestamp": "2026-08-27T05:22:08.591462",
+      "cashout_timestamp": "2026-08-27T15:13:00",
+      "incident_timestamp": "2026-08-27T11:12:50.031448",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:F_hyd_hot"
@@ -2201,7 +2299,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.58552,
       "cashout_lng": 88.4128,
-      "incident_timestamp": "2026-08-27T08:18:07.801230",
+      "cashout_timestamp": "2026-08-27T16:03:00",
+      "incident_timestamp": "2026-08-27T14:08:49.241216",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "chain:F_hyd_hot"
@@ -2221,7 +2320,8 @@
       "cashout_location_text": "Panchavati, Nashik",
       "cashout_lat": 20.00882,
       "cashout_lng": 73.79877,
-      "incident_timestamp": "2026-08-26T15:59:30.952001",
+      "cashout_timestamp": "2026-08-26T16:39:38.883589",
+      "incident_timestamp": "2026-08-26T21:50:12.391987",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "decoy"
@@ -2241,7 +2341,8 @@
       "cashout_location_text": "Garkheda, Aurangabad",
       "cashout_lat": 19.85923,
       "cashout_lng": 75.34009,
-      "incident_timestamp": "2026-08-25T03:50:27.593439",
+      "cashout_timestamp": "2026-08-25T12:36:17.024613",
+      "incident_timestamp": "2026-08-25T09:41:09.033425",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "decoy"
@@ -2261,7 +2362,8 @@
       "cashout_location_text": "College Road, Nashik",
       "cashout_lat": 19.99997,
       "cashout_lng": 73.76683,
-      "incident_timestamp": "2026-08-26T02:35:16.519662",
+      "cashout_timestamp": "2026-08-26T10:16:48.533997",
+      "incident_timestamp": "2026-08-26T08:25:57.959648",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "decoy"
@@ -2281,7 +2383,8 @@
       "cashout_location_text": "Navrangpura, Ahmedabad",
       "cashout_lat": 23.04243,
       "cashout_lng": 72.55534,
-      "incident_timestamp": "2026-08-25T05:39:55.823256",
+      "cashout_timestamp": "2026-08-25T12:29:29.793695",
+      "incident_timestamp": "2026-08-25T11:30:37.263242",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "decoy"
@@ -2301,7 +2404,8 @@
       "cashout_location_text": "Madhapur, Hyderabad",
       "cashout_lat": 17.44473,
       "cashout_lng": 78.38716,
-      "incident_timestamp": "2026-08-26T17:24:25.873605",
+      "cashout_timestamp": "2026-08-27T01:16:10.421462",
+      "incident_timestamp": "2026-08-26T23:15:07.313591",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "decoy"
@@ -2321,7 +2425,8 @@
       "cashout_location_text": "Koramangala, Bengaluru",
       "cashout_lat": 12.92611,
       "cashout_lng": 77.63178,
-      "incident_timestamp": "2026-08-26T02:59:41.820951",
+      "cashout_timestamp": "2026-08-26T12:29:13.126486",
+      "incident_timestamp": "2026-08-26T08:50:23.260937",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "decoy"
@@ -2341,7 +2446,8 @@
       "cashout_location_text": "T Nagar, Chennai",
       "cashout_lat": 13.05067,
       "cashout_lng": 80.23085,
-      "incident_timestamp": "2026-08-27T04:11:47.981815",
+      "cashout_timestamp": "2026-08-27T06:24:35.574982",
+      "incident_timestamp": "2026-08-27T10:02:29.421801",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "decoy"
@@ -2361,7 +2467,8 @@
       "cashout_location_text": "T Nagar, Chennai",
       "cashout_lat": 13.05094,
       "cashout_lng": 80.23458,
-      "incident_timestamp": "2026-08-25T10:21:24.411723",
+      "cashout_timestamp": "2026-08-25T17:03:20.052566",
+      "incident_timestamp": "2026-08-25T16:12:05.851709",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "decoy"
@@ -2381,7 +2488,8 @@
       "cashout_location_text": "New Town, Kolkata",
       "cashout_lat": 22.58275,
       "cashout_lng": 88.47868,
-      "incident_timestamp": "2026-08-25T00:10:27.990639",
+      "cashout_timestamp": "2026-08-25T09:55:32.161206",
+      "incident_timestamp": "2026-08-25T06:01:09.430625",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "decoy"
@@ -2401,7 +2509,8 @@
       "cashout_location_text": "Dadar, Mumbai",
       "cashout_lat": 19.01804,
       "cashout_lng": 72.84796,
-      "incident_timestamp": "2026-08-25T01:59:27.220582",
+      "cashout_timestamp": "2026-08-25T03:32:09.675073",
+      "incident_timestamp": "2026-08-25T07:50:08.660568",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "decoy"
@@ -2421,7 +2530,8 @@
       "cashout_location_text": "Nehru Place, New Delhi",
       "cashout_lat": 28.54098,
       "cashout_lng": 77.26019,
-      "incident_timestamp": "2026-08-25T07:57:34.505749",
+      "cashout_timestamp": "2026-08-25T11:20:07.455254",
+      "incident_timestamp": "2026-08-25T13:48:15.945735",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "decoy"
@@ -2441,7 +2551,8 @@
       "cashout_location_text": "Andheri, Mumbai",
       "cashout_lat": 19.12376,
       "cashout_lng": 72.83845,
-      "incident_timestamp": "2026-08-26T03:24:03.968354",
+      "cashout_timestamp": "2026-08-26T10:14:46.168628",
+      "incident_timestamp": "2026-08-26T09:14:45.408340",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "decoy"
@@ -2461,7 +2572,8 @@
       "cashout_location_text": "Panchavati, Nashik",
       "cashout_lat": 20.02559,
       "cashout_lng": 73.79107,
-      "incident_timestamp": "2026-08-25T05:45:59.427278",
+      "cashout_timestamp": "2026-08-25T15:08:47.665280",
+      "incident_timestamp": "2026-08-25T11:36:40.867264",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "decoy"
@@ -2481,7 +2593,8 @@
       "cashout_location_text": "Adyar, Chennai",
       "cashout_lat": 12.9988,
       "cashout_lng": 80.26194,
-      "incident_timestamp": "2026-08-26T19:33:00.579046",
+      "cashout_timestamp": "2026-08-27T04:18:35.358132",
+      "incident_timestamp": "2026-08-27T01:23:42.019032",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2501,7 +2614,8 @@
       "cashout_location_text": "Madhapur, Hyderabad",
       "cashout_lat": 17.4564,
       "cashout_lng": 78.40106,
-      "incident_timestamp": "2026-08-26T11:25:42.284719",
+      "cashout_timestamp": "2026-08-26T18:50:58.966700",
+      "incident_timestamp": "2026-08-26T17:16:23.724705",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2521,7 +2635,8 @@
       "cashout_location_text": "Connaught Place, New Delhi",
       "cashout_lat": 28.63356,
       "cashout_lng": 77.22061,
-      "incident_timestamp": "2026-08-25T16:04:03.885308",
+      "cashout_timestamp": "2026-08-25T19:37:06.938673",
+      "incident_timestamp": "2026-08-25T21:54:45.325294",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2541,7 +2656,8 @@
       "cashout_location_text": "Anna Nagar, Chennai",
       "cashout_lat": 13.09291,
       "cashout_lng": 80.21084,
-      "incident_timestamp": "2026-08-26T10:06:43.726996",
+      "cashout_timestamp": "2026-08-26T15:03:47.903493",
+      "incident_timestamp": "2026-08-26T15:57:25.166982",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2561,7 +2677,8 @@
       "cashout_location_text": "Rohini, New Delhi",
       "cashout_lat": 28.74614,
       "cashout_lng": 77.05561,
-      "incident_timestamp": "2026-08-25T11:25:56.461370",
+      "cashout_timestamp": "2026-08-25T14:16:15.928453",
+      "incident_timestamp": "2026-08-25T17:16:37.901356",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2581,7 +2698,8 @@
       "cashout_location_text": "Vastrapur, Ahmedabad",
       "cashout_lat": 23.03025,
       "cashout_lng": 72.52104,
-      "incident_timestamp": "2026-08-26T17:37:27.347653",
+      "cashout_timestamp": "2026-08-26T18:50:16.930936",
+      "incident_timestamp": "2026-08-26T23:28:08.787639",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2601,7 +2719,8 @@
       "cashout_location_text": "Secunderabad, Hyderabad",
       "cashout_lat": 17.44377,
       "cashout_lng": 78.50121,
-      "incident_timestamp": "2026-08-24T19:03:59.122695",
+      "cashout_timestamp": "2026-08-24T19:01:01.231472",
+      "incident_timestamp": "2026-08-25T00:54:40.562681",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2621,7 +2740,8 @@
       "cashout_location_text": "Maninagar, Ahmedabad",
       "cashout_lat": 22.98683,
       "cashout_lng": 72.60638,
-      "incident_timestamp": "2026-08-25T17:15:39.944747",
+      "cashout_timestamp": "2026-08-25T17:29:44.866264",
+      "incident_timestamp": "2026-08-25T23:06:21.384733",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2641,7 +2761,8 @@
       "cashout_location_text": "T Nagar, Chennai",
       "cashout_lat": 13.03434,
       "cashout_lng": 80.24142,
-      "incident_timestamp": "2026-08-25T17:51:36.888627",
+      "cashout_timestamp": "2026-08-26T05:41:18.673779",
+      "incident_timestamp": "2026-08-25T23:42:18.328613",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2661,7 +2782,8 @@
       "cashout_location_text": "Dwarka, New Delhi",
       "cashout_lat": 28.59998,
       "cashout_lng": 77.05125,
-      "incident_timestamp": "2026-08-26T14:37:39.248889",
+      "cashout_timestamp": "2026-08-27T00:48:43.049585",
+      "incident_timestamp": "2026-08-26T20:28:20.688875",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2681,7 +2803,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.64299,
       "cashout_lng": 77.19672,
-      "incident_timestamp": "2026-08-27T01:08:05.078894",
+      "cashout_timestamp": "2026-08-27T04:35:37.239456",
+      "incident_timestamp": "2026-08-27T06:58:46.518880",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2701,7 +2824,8 @@
       "cashout_location_text": "Nehru Place, New Delhi",
       "cashout_lat": 28.54531,
       "cashout_lng": 77.24209,
-      "incident_timestamp": "2026-08-27T00:52:51.127488",
+      "cashout_timestamp": "2026-08-27T08:13:02.507869",
+      "incident_timestamp": "2026-08-27T06:43:32.567474",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2721,7 +2845,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44842,
       "cashout_lng": 78.35839,
-      "incident_timestamp": "2026-08-24T17:15:03.948647",
+      "cashout_timestamp": "2026-08-25T00:05:47.513482",
+      "incident_timestamp": "2026-08-24T23:05:45.388633",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2741,7 +2866,8 @@
       "cashout_location_text": "Malad, Mumbai",
       "cashout_lat": 19.18592,
       "cashout_lng": 72.84862,
-      "incident_timestamp": "2026-08-25T18:33:27.590289",
+      "cashout_timestamp": "2026-08-26T02:50:50.817456",
+      "incident_timestamp": "2026-08-26T00:24:09.030275",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2761,7 +2887,8 @@
       "cashout_location_text": "Thane, Thane",
       "cashout_lat": 19.21936,
       "cashout_lng": 72.96826,
-      "incident_timestamp": "2026-08-27T04:13:27.257925",
+      "cashout_timestamp": "2026-08-27T14:55:31.668460",
+      "incident_timestamp": "2026-08-27T10:04:08.697911",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2781,7 +2908,8 @@
       "cashout_location_text": "Nehru Place, New Delhi",
       "cashout_lat": 28.5409,
       "cashout_lng": 77.25236,
-      "incident_timestamp": "2026-08-26T18:03:28.783187",
+      "cashout_timestamp": "2026-08-27T03:35:39.669149",
+      "incident_timestamp": "2026-08-26T23:54:10.223173",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2801,7 +2929,8 @@
       "cashout_location_text": "Nehru Place, New Delhi",
       "cashout_lat": 28.54967,
       "cashout_lng": 77.25454,
-      "incident_timestamp": "2026-08-25T09:44:02.043962",
+      "cashout_timestamp": "2026-08-25T09:36:16.036410",
+      "incident_timestamp": "2026-08-25T15:34:43.483948",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2821,7 +2950,8 @@
       "cashout_location_text": "Velachery, Chennai",
       "cashout_lat": 12.97353,
       "cashout_lng": 80.21808,
-      "incident_timestamp": "2026-08-26T13:53:35.882091",
+      "cashout_timestamp": "2026-08-27T00:29:21.232987",
+      "incident_timestamp": "2026-08-26T19:44:17.322077",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2841,7 +2971,8 @@
       "cashout_location_text": "Bopal, Ahmedabad",
       "cashout_lat": 23.02562,
       "cashout_lng": 72.47617,
-      "incident_timestamp": "2026-08-24T16:31:25.251457",
+      "cashout_timestamp": "2026-08-24T19:54:32.028463",
+      "incident_timestamp": "2026-08-24T22:22:06.691443",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2861,7 +2992,8 @@
       "cashout_location_text": "Panvel, Navi Mumbai",
       "cashout_lat": 18.98622,
       "cashout_lng": 73.11105,
-      "incident_timestamp": "2026-08-25T23:05:13.448759",
+      "cashout_timestamp": "2026-08-26T00:41:48.068432",
+      "incident_timestamp": "2026-08-26T04:55:54.888745",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "same_area_noise"
@@ -2881,7 +3013,8 @@
       "cashout_location_text": "Hitech City, Hyderabad",
       "cashout_lat": 17.43631,
       "cashout_lng": 78.38211,
-      "incident_timestamp": "2026-08-25T07:28:14.837189",
+      "cashout_timestamp": "2026-08-25T17:17:09.171366",
+      "incident_timestamp": "2026-08-25T13:18:56.277175",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -2899,7 +3032,8 @@
       "cashout_location_text": "Andheri, Mumbai",
       "cashout_lat": 19.11066,
       "cashout_lng": 72.84556,
-      "incident_timestamp": "2026-08-26T20:51:02.374375",
+      "cashout_timestamp": "2026-08-27T01:30:18.993237",
+      "incident_timestamp": "2026-08-27T02:41:43.814361",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -2917,7 +3051,8 @@
       "cashout_location_text": "Cidco, Aurangabad",
       "cashout_lat": 19.8624,
       "cashout_lng": 75.33522,
-      "incident_timestamp": "2026-08-25T21:30:06.080184",
+      "cashout_timestamp": "2026-08-26T05:03:43.197269",
+      "incident_timestamp": "2026-08-26T03:20:47.520170",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -2937,7 +3072,8 @@
       "cashout_location_text": "Kothrud, Pune",
       "cashout_lat": 18.51016,
       "cashout_lng": 73.81724,
-      "incident_timestamp": "2026-08-25T15:51:06.853922",
+      "cashout_timestamp": "2026-08-26T01:11:56.607445",
+      "incident_timestamp": "2026-08-25T21:41:48.293908",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -2957,7 +3093,8 @@
       "cashout_location_text": "Guindy, Chennai",
       "cashout_lat": 12.99739,
       "cashout_lng": 80.22202,
-      "incident_timestamp": "2026-08-25T14:33:45.423050",
+      "cashout_timestamp": "2026-08-26T00:42:30.766847",
+      "incident_timestamp": "2026-08-25T20:24:26.863036",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -2977,7 +3114,8 @@
       "cashout_location_text": "Koramangala, Bengaluru",
       "cashout_lat": 12.93048,
       "cashout_lng": 77.6276,
-      "incident_timestamp": "2026-08-27T00:49:34.043415",
+      "cashout_timestamp": "2026-08-27T05:49:57.230958",
+      "incident_timestamp": "2026-08-27T06:40:15.483401",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -2997,7 +3135,8 @@
       "cashout_location_text": "Bopal, Ahmedabad",
       "cashout_lat": 23.03703,
       "cashout_lng": 72.47759,
-      "incident_timestamp": "2026-08-26T19:24:40.296475",
+      "cashout_timestamp": "2026-08-27T06:56:51.897811",
+      "incident_timestamp": "2026-08-27T01:15:21.736461",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3017,7 +3156,8 @@
       "cashout_location_text": "T Nagar, Chennai",
       "cashout_lat": 13.03999,
       "cashout_lng": 80.2245,
-      "incident_timestamp": "2026-08-26T14:19:59.495883",
+      "cashout_timestamp": "2026-08-26T16:41:53.333323",
+      "incident_timestamp": "2026-08-26T20:10:40.935869",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3037,7 +3177,8 @@
       "cashout_location_text": "Kurla, Mumbai",
       "cashout_lat": 19.07871,
       "cashout_lng": 72.89055,
-      "incident_timestamp": "2026-08-25T07:45:50.806501",
+      "cashout_timestamp": "2026-08-25T15:29:09.371483",
+      "incident_timestamp": "2026-08-25T13:36:32.246487",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3057,7 +3198,8 @@
       "cashout_location_text": "Electronic City, Bengaluru",
       "cashout_lat": 12.85222,
       "cashout_lng": 77.65961,
-      "incident_timestamp": "2026-08-25T16:45:59.411386",
+      "cashout_timestamp": "2026-08-25T22:41:54.662431",
+      "incident_timestamp": "2026-08-25T22:36:40.851372",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3077,7 +3219,8 @@
       "cashout_location_text": "Wakad, Pune",
       "cashout_lat": 18.60291,
       "cashout_lng": 73.7719,
-      "incident_timestamp": "2026-08-25T01:21:52.707566",
+      "cashout_timestamp": "2026-08-25T05:37:03.614142",
+      "incident_timestamp": "2026-08-25T07:12:34.147552",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3097,7 +3240,8 @@
       "cashout_location_text": "Vastrapur, Ahmedabad",
       "cashout_lat": 23.02975,
       "cashout_lng": 72.53653,
-      "incident_timestamp": "2026-08-24T15:47:23.891686",
+      "cashout_timestamp": "2026-08-24T17:47:30.823649",
+      "incident_timestamp": "2026-08-24T21:38:05.331672",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3117,7 +3261,8 @@
       "cashout_location_text": "Borivali, Mumbai",
       "cashout_lat": 19.23166,
       "cashout_lng": 72.86491,
-      "incident_timestamp": "2026-08-25T12:33:15.346434",
+      "cashout_timestamp": "2026-08-25T17:27:47.661323",
+      "incident_timestamp": "2026-08-25T18:23:56.786420",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3137,7 +3282,8 @@
       "cashout_location_text": "Nehru Place, New Delhi",
       "cashout_lat": 28.54741,
       "cashout_lng": 77.25013,
-      "incident_timestamp": "2026-08-24T16:58:55.234713",
+      "cashout_timestamp": "2026-08-24T18:35:47.902073",
+      "incident_timestamp": "2026-08-24T22:49:36.674699",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3157,7 +3303,8 @@
       "cashout_location_text": "Kothrud, Pune",
       "cashout_lat": 18.50751,
       "cashout_lng": 73.80709,
-      "incident_timestamp": "2026-08-26T16:49:22.291910",
+      "cashout_timestamp": "2026-08-26T19:46:25.492907",
+      "incident_timestamp": "2026-08-26T22:40:03.731896",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3177,7 +3324,8 @@
       "cashout_location_text": "Dwarka, New Delhi",
       "cashout_lat": 28.5933,
       "cashout_lng": 77.0484,
-      "incident_timestamp": "2026-08-27T02:22:43.232891",
+      "cashout_timestamp": "2026-08-27T03:21:01.595276",
+      "incident_timestamp": "2026-08-27T08:13:24.672877",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3197,7 +3345,8 @@
       "cashout_location_text": "Park Street, Kolkata",
       "cashout_lat": 22.55316,
       "cashout_lng": 88.35217,
-      "incident_timestamp": "2026-08-25T11:26:17.917795",
+      "cashout_timestamp": "2026-08-25T19:34:12.519255",
+      "incident_timestamp": "2026-08-25T17:16:59.357781",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3217,7 +3366,8 @@
       "cashout_location_text": "Guindy, Chennai",
       "cashout_lat": 13.00505,
       "cashout_lng": 80.22556,
-      "incident_timestamp": "2026-08-25T05:36:43.799087",
+      "cashout_timestamp": "2026-08-25T09:09:36.851227",
+      "incident_timestamp": "2026-08-25T11:27:25.239073",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3235,7 +3385,8 @@
       "cashout_location_text": "Cidco, Aurangabad",
       "cashout_lat": 19.87567,
       "cashout_lng": 75.33293,
-      "incident_timestamp": "2026-08-26T02:34:39.485154",
+      "cashout_timestamp": "2026-08-26T08:50:38.559043",
+      "incident_timestamp": "2026-08-26T08:25:20.925140",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3255,7 +3406,8 @@
       "cashout_location_text": "Satellite, Ahmedabad",
       "cashout_lat": 23.03028,
       "cashout_lng": 72.50754,
-      "incident_timestamp": "2026-08-24T15:27:36.915111",
+      "cashout_timestamp": "2026-08-24T15:31:33.199574",
+      "incident_timestamp": "2026-08-24T21:18:18.355097",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3275,7 +3427,8 @@
       "cashout_location_text": "Jayanagar, Bengaluru",
       "cashout_lat": 12.93983,
       "cashout_lng": 77.59977,
-      "incident_timestamp": "2026-08-25T17:54:42.555371",
+      "cashout_timestamp": "2026-08-26T00:41:35.866554",
+      "incident_timestamp": "2026-08-25T23:45:23.995357",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3295,7 +3448,8 @@
       "cashout_location_text": "Guindy, Chennai",
       "cashout_lat": 13.00333,
       "cashout_lng": 80.21235,
-      "incident_timestamp": "2026-08-25T11:53:28.252379",
+      "cashout_timestamp": "2026-08-25T18:02:12.427458",
+      "incident_timestamp": "2026-08-25T17:44:09.692365",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3315,7 +3469,8 @@
       "cashout_location_text": "Velachery, Chennai",
       "cashout_lat": 12.98274,
       "cashout_lng": 80.23031,
-      "incident_timestamp": "2026-08-26T01:28:47.382742",
+      "cashout_timestamp": "2026-08-26T06:30:25.450826",
+      "incident_timestamp": "2026-08-26T07:19:28.822728",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3333,7 +3488,8 @@
       "cashout_location_text": "Navrangpura, Ahmedabad",
       "cashout_lat": 23.03588,
       "cashout_lng": 72.55925,
-      "incident_timestamp": "2026-08-27T08:06:15.808153",
+      "cashout_timestamp": "2026-08-27T08:58:25.834504",
+      "incident_timestamp": "2026-08-27T13:56:57.248139",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3353,7 +3509,8 @@
       "cashout_location_text": "Whitefield, Bengaluru",
       "cashout_lat": 12.96317,
       "cashout_lng": 77.74626,
-      "incident_timestamp": "2026-08-24T16:16:35.260496",
+      "cashout_timestamp": "2026-08-24T18:29:30.071181",
+      "incident_timestamp": "2026-08-24T22:07:16.700482",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3373,7 +3530,8 @@
       "cashout_location_text": "Cidco, Aurangabad",
       "cashout_lat": 19.86468,
       "cashout_lng": 75.34002,
-      "incident_timestamp": "2026-08-26T17:37:43.531694",
+      "cashout_timestamp": "2026-08-27T03:12:13.590185",
+      "incident_timestamp": "2026-08-26T23:28:24.971680",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3393,7 +3551,8 @@
       "cashout_location_text": "T Nagar, Chennai",
       "cashout_lat": 13.03937,
       "cashout_lng": 80.23585,
-      "incident_timestamp": "2026-08-26T06:58:01.661146",
+      "cashout_timestamp": "2026-08-26T07:33:35.894707",
+      "incident_timestamp": "2026-08-26T12:48:43.101132",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3413,7 +3572,8 @@
       "cashout_location_text": "Hadapsar, Pune",
       "cashout_lat": 18.50923,
       "cashout_lng": 73.92411,
-      "incident_timestamp": "2026-08-25T14:29:10.282333",
+      "cashout_timestamp": "2026-08-25T15:39:42.934797",
+      "incident_timestamp": "2026-08-25T20:19:51.722319",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3431,7 +3591,8 @@
       "cashout_location_text": "Bopal, Ahmedabad",
       "cashout_lat": 23.02364,
       "cashout_lng": 72.47319,
-      "incident_timestamp": "2026-08-25T04:38:11.112800",
+      "cashout_timestamp": "2026-08-25T08:08:42.368930",
+      "incident_timestamp": "2026-08-25T10:28:52.552786",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3451,7 +3612,8 @@
       "cashout_location_text": "Maninagar, Ahmedabad",
       "cashout_lat": 23.00274,
       "cashout_lng": 72.60352,
-      "incident_timestamp": "2026-08-24T16:30:09.378925",
+      "cashout_timestamp": "2026-08-24T21:43:44.450590",
+      "incident_timestamp": "2026-08-24T22:20:50.818911",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3471,7 +3633,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57689,
       "cashout_lng": 88.42411,
-      "incident_timestamp": "2026-08-25T12:58:18.996463",
+      "cashout_timestamp": "2026-08-25T20:34:12.893380",
+      "incident_timestamp": "2026-08-25T18:49:00.436449",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3489,7 +3652,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.66049,
       "cashout_lng": 77.18071,
-      "incident_timestamp": "2026-08-25T09:34:06.483015",
+      "cashout_timestamp": "2026-08-25T11:03:17.055279",
+      "incident_timestamp": "2026-08-25T15:24:47.923001",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3509,7 +3673,8 @@
       "cashout_location_text": "Satellite, Ahmedabad",
       "cashout_lat": 23.03407,
       "cashout_lng": 72.51838,
-      "incident_timestamp": "2026-08-25T08:30:36.091853",
+      "cashout_timestamp": "2026-08-25T17:14:34.207749",
+      "incident_timestamp": "2026-08-25T14:21:17.531839",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3529,7 +3694,8 @@
       "cashout_location_text": "Vastrapur, Ahmedabad",
       "cashout_lat": 23.04888,
       "cashout_lng": 72.53254,
-      "incident_timestamp": "2026-08-24T11:32:31.899685",
+      "cashout_timestamp": "2026-08-24T17:44:11.996923",
+      "incident_timestamp": "2026-08-24T17:23:13.339671",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3549,7 +3715,8 @@
       "cashout_location_text": "Saket, New Delhi",
       "cashout_lat": 28.52691,
       "cashout_lng": 77.20645,
-      "incident_timestamp": "2026-08-26T14:58:36.638090",
+      "cashout_timestamp": "2026-08-26T19:05:17.824122",
+      "incident_timestamp": "2026-08-26T20:49:18.078076",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3569,7 +3736,8 @@
       "cashout_location_text": "Saket, New Delhi",
       "cashout_lat": 28.5218,
       "cashout_lng": 77.20461,
-      "incident_timestamp": "2026-08-26T14:15:30.459063",
+      "cashout_timestamp": "2026-08-26T19:44:51.453547",
+      "incident_timestamp": "2026-08-26T20:06:11.899049",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3589,7 +3757,8 @@
       "cashout_location_text": "College Road, Nashik",
       "cashout_lat": 20.00278,
       "cashout_lng": 73.76214,
-      "incident_timestamp": "2026-08-27T01:47:54.907735",
+      "cashout_timestamp": "2026-08-27T11:21:47.111579",
+      "incident_timestamp": "2026-08-27T07:38:36.347721",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3609,7 +3778,8 @@
       "cashout_location_text": "Dadar, Mumbai",
       "cashout_lat": 19.0105,
       "cashout_lng": 72.83869,
-      "incident_timestamp": "2026-08-25T10:01:07.088433",
+      "cashout_timestamp": "2026-08-25T09:52:50.007588",
+      "incident_timestamp": "2026-08-25T15:51:48.528419",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3629,7 +3799,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.5787,
       "cashout_lng": 88.4228,
-      "incident_timestamp": "2026-08-26T09:33:19.877528",
+      "cashout_timestamp": "2026-08-26T20:43:09.328724",
+      "incident_timestamp": "2026-08-26T15:24:01.317514",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3647,7 +3818,8 @@
       "cashout_location_text": "Panvel, Navi Mumbai",
       "cashout_lat": 18.98628,
       "cashout_lng": 73.11688,
-      "incident_timestamp": "2026-08-25T22:19:20.586912",
+      "cashout_timestamp": "2026-08-26T04:37:30.623902",
+      "incident_timestamp": "2026-08-26T04:10:02.026898",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3665,7 +3837,8 @@
       "cashout_location_text": "Sitabuldi, Nagpur",
       "cashout_lat": 21.13987,
       "cashout_lng": 79.08604,
-      "incident_timestamp": "2026-08-25T22:39:05.617487",
+      "cashout_timestamp": "2026-08-26T08:31:11.221058",
+      "incident_timestamp": "2026-08-26T04:29:47.057473",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3685,7 +3858,8 @@
       "cashout_location_text": "Hitech City, Hyderabad",
       "cashout_lat": 17.45346,
       "cashout_lng": 78.37647,
-      "incident_timestamp": "2026-08-26T12:38:56.948184",
+      "cashout_timestamp": "2026-08-26T13:37:05.556167",
+      "incident_timestamp": "2026-08-26T18:29:38.388170",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3705,7 +3879,8 @@
       "cashout_location_text": "Ballygunge, Kolkata",
       "cashout_lat": 22.52368,
       "cashout_lng": 88.3553,
-      "incident_timestamp": "2026-08-25T04:37:03.193959",
+      "cashout_timestamp": "2026-08-25T10:14:16.012232",
+      "incident_timestamp": "2026-08-25T10:27:44.633945",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3725,7 +3900,8 @@
       "cashout_location_text": "Wakad, Pune",
       "cashout_lat": 18.59963,
       "cashout_lng": 73.76377,
-      "incident_timestamp": "2026-08-26T01:24:17.853077",
+      "cashout_timestamp": "2026-08-26T02:15:54.535497",
+      "incident_timestamp": "2026-08-26T07:14:59.293063",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3745,7 +3921,8 @@
       "cashout_location_text": "Vashi, Navi Mumbai",
       "cashout_lat": 19.07671,
       "cashout_lng": 72.99058,
-      "incident_timestamp": "2026-08-26T21:50:18.000136",
+      "cashout_timestamp": "2026-08-27T05:53:06.369457",
+      "incident_timestamp": "2026-08-27T03:40:59.440122",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3765,7 +3942,8 @@
       "cashout_location_text": "Hadapsar, Pune",
       "cashout_lat": 18.51007,
       "cashout_lng": 73.92716,
-      "incident_timestamp": "2026-08-26T17:24:12.065516",
+      "cashout_timestamp": "2026-08-26T21:20:03.936231",
+      "incident_timestamp": "2026-08-26T23:14:53.505502",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3785,7 +3963,8 @@
       "cashout_location_text": "Garkheda, Aurangabad",
       "cashout_lat": 19.85183,
       "cashout_lng": 75.34469,
-      "incident_timestamp": "2026-08-24T14:24:27.457305",
+      "cashout_timestamp": "2026-08-24T22:32:10.724528",
+      "incident_timestamp": "2026-08-24T20:15:08.897291",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3805,7 +3984,8 @@
       "cashout_location_text": "Nerul, Navi Mumbai",
       "cashout_lat": 19.0404,
       "cashout_lng": 73.01423,
-      "incident_timestamp": "2026-08-25T07:23:31.372138",
+      "cashout_timestamp": "2026-08-25T09:45:41.085666",
+      "incident_timestamp": "2026-08-25T13:14:12.812124",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3825,7 +4005,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57392,
       "cashout_lng": 88.42232,
-      "incident_timestamp": "2026-08-25T03:23:28.882826",
+      "cashout_timestamp": "2026-08-25T13:44:04.107175",
+      "incident_timestamp": "2026-08-25T09:14:10.322812",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3845,7 +4026,8 @@
       "cashout_location_text": "Jayanagar, Bengaluru",
       "cashout_lat": 12.92035,
       "cashout_lng": 77.58748,
-      "incident_timestamp": "2026-08-26T21:42:17.304041",
+      "cashout_timestamp": "2026-08-27T07:10:11.275470",
+      "incident_timestamp": "2026-08-27T03:32:58.744027",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3865,7 +4047,8 @@
       "cashout_location_text": "Panvel, Navi Mumbai",
       "cashout_lat": 18.98116,
       "cashout_lng": 73.11514,
-      "incident_timestamp": "2026-08-24T10:40:01.335660",
+      "cashout_timestamp": "2026-08-24T11:29:50.524335",
+      "incident_timestamp": "2026-08-24T16:30:42.775646",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3885,7 +4068,8 @@
       "cashout_location_text": "New Town, Kolkata",
       "cashout_lat": 22.58234,
       "cashout_lng": 88.47211,
-      "incident_timestamp": "2026-08-24T17:44:49.052182",
+      "cashout_timestamp": "2026-08-24T19:16:18.370018",
+      "incident_timestamp": "2026-08-24T23:35:30.492168",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3905,7 +4089,8 @@
       "cashout_location_text": "Connaught Place, New Delhi",
       "cashout_lat": 28.62938,
       "cashout_lng": 77.22548,
-      "incident_timestamp": "2026-08-24T12:21:27.298462",
+      "cashout_timestamp": "2026-08-24T13:27:28.432617",
+      "incident_timestamp": "2026-08-24T18:12:08.738448",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3925,7 +4110,8 @@
       "cashout_location_text": "Guindy, Chennai",
       "cashout_lat": 13.01462,
       "cashout_lng": 80.22825,
-      "incident_timestamp": "2026-08-25T23:37:12.026067",
+      "cashout_timestamp": "2026-08-26T02:20:36.873132",
+      "incident_timestamp": "2026-08-26T05:27:53.466053",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3945,7 +4131,8 @@
       "cashout_location_text": "Secunderabad, Hyderabad",
       "cashout_lat": 17.44605,
       "cashout_lng": 78.50046,
-      "incident_timestamp": "2026-08-24T11:54:27.392825",
+      "cashout_timestamp": "2026-08-24T12:06:43.318351",
+      "incident_timestamp": "2026-08-24T17:45:08.832811",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3965,7 +4152,8 @@
       "cashout_location_text": "Saket, New Delhi",
       "cashout_lat": 28.53245,
       "cashout_lng": 77.21301,
-      "incident_timestamp": "2026-08-24T09:33:17.244367",
+      "cashout_timestamp": "2026-08-24T17:41:52.080015",
+      "incident_timestamp": "2026-08-24T15:23:58.684353",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -3985,7 +4173,8 @@
       "cashout_location_text": "Satellite, Ahmedabad",
       "cashout_lat": 23.03696,
       "cashout_lng": 72.51599,
-      "incident_timestamp": "2026-08-25T21:15:49.236567",
+      "cashout_timestamp": "2026-08-25T22:57:59.323844",
+      "incident_timestamp": "2026-08-26T03:06:30.676553",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4005,7 +4194,8 @@
       "cashout_location_text": "Dadar, Mumbai",
       "cashout_lat": 19.01217,
       "cashout_lng": 72.84771,
-      "incident_timestamp": "2026-08-25T22:20:00.951041",
+      "cashout_timestamp": "2026-08-26T10:02:12.480720",
+      "incident_timestamp": "2026-08-26T04:10:42.391027",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4025,7 +4215,8 @@
       "cashout_location_text": "Banjara Hills, Hyderabad",
       "cashout_lat": 17.41181,
       "cashout_lng": 78.43125,
-      "incident_timestamp": "2026-08-26T06:02:10.642130",
+      "cashout_timestamp": "2026-08-26T16:19:34.843845",
+      "incident_timestamp": "2026-08-26T11:52:52.082116",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4045,7 +4236,8 @@
       "cashout_location_text": "Secunderabad, Hyderabad",
       "cashout_lat": 17.43691,
       "cashout_lng": 78.49467,
-      "incident_timestamp": "2026-08-26T09:59:24.076008",
+      "cashout_timestamp": "2026-08-26T11:56:53.772019",
+      "incident_timestamp": "2026-08-26T15:50:05.515994",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4065,7 +4257,8 @@
       "cashout_location_text": "New Town, Kolkata",
       "cashout_lat": 22.57516,
       "cashout_lng": 88.46727,
-      "incident_timestamp": "2026-08-25T02:38:33.479871",
+      "cashout_timestamp": "2026-08-25T06:13:42.500047",
+      "incident_timestamp": "2026-08-25T08:29:14.919857",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4085,7 +4278,8 @@
       "cashout_location_text": "Adyar, Chennai",
       "cashout_lat": 12.99276,
       "cashout_lng": 80.26512,
-      "incident_timestamp": "2026-08-26T21:29:14.349405",
+      "cashout_timestamp": "2026-08-26T21:21:25.643901",
+      "incident_timestamp": "2026-08-27T03:19:55.789391",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4105,7 +4299,8 @@
       "cashout_location_text": "Cidco, Aurangabad",
       "cashout_lat": 19.86325,
       "cashout_lng": 75.34802,
-      "incident_timestamp": "2026-08-26T18:08:18.482319",
+      "cashout_timestamp": "2026-08-27T04:07:20.842581",
+      "incident_timestamp": "2026-08-26T23:58:59.922305",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4125,7 +4320,8 @@
       "cashout_location_text": "Whitefield, Bengaluru",
       "cashout_lat": 12.97084,
       "cashout_lng": 77.749,
-      "incident_timestamp": "2026-08-26T22:33:57.857126",
+      "cashout_timestamp": "2026-08-27T03:54:47.132419",
+      "incident_timestamp": "2026-08-27T04:24:39.297112",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4145,7 +4341,8 @@
       "cashout_location_text": "Navrangpura, Ahmedabad",
       "cashout_lat": 23.03563,
       "cashout_lng": 72.55806,
-      "incident_timestamp": "2026-08-25T22:58:58.631436",
+      "cashout_timestamp": "2026-08-25T22:51:30.929183",
+      "incident_timestamp": "2026-08-26T04:49:40.071422",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4165,7 +4362,8 @@
       "cashout_location_text": "Dwarka, New Delhi",
       "cashout_lat": 28.60178,
       "cashout_lng": 77.05535,
-      "incident_timestamp": "2026-08-25T13:33:02.122278",
+      "cashout_timestamp": "2026-08-25T13:59:10.265355",
+      "incident_timestamp": "2026-08-25T19:23:43.562264",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4185,7 +4383,8 @@
       "cashout_location_text": "Dwarka, New Delhi",
       "cashout_lat": 28.58751,
       "cashout_lng": 77.05205,
-      "incident_timestamp": "2026-08-24T23:39:29.472069",
+      "cashout_timestamp": "2026-08-25T10:22:47.998460",
+      "incident_timestamp": "2026-08-25T05:30:10.912055",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4205,7 +4404,8 @@
       "cashout_location_text": "Electronic City, Bengaluru",
       "cashout_lat": 12.84841,
       "cashout_lng": 77.65171,
-      "incident_timestamp": "2026-08-24T13:31:13.020558",
+      "cashout_timestamp": "2026-08-24T20:11:51.508822",
+      "incident_timestamp": "2026-08-24T19:21:54.460544",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4225,7 +4425,8 @@
       "cashout_location_text": "T Nagar, Chennai",
       "cashout_lat": 13.04461,
       "cashout_lng": 80.24276,
-      "incident_timestamp": "2026-08-27T01:16:34.488362",
+      "cashout_timestamp": "2026-08-27T03:16:43.709190",
+      "incident_timestamp": "2026-08-27T07:07:15.928348",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4245,7 +4446,8 @@
       "cashout_location_text": "Anna Nagar, Chennai",
       "cashout_lat": 13.08219,
       "cashout_lng": 80.2018,
-      "incident_timestamp": "2026-08-25T02:18:16.001511",
+      "cashout_timestamp": "2026-08-25T11:22:16.863215",
+      "incident_timestamp": "2026-08-25T08:08:57.441497",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4265,7 +4467,8 @@
       "cashout_location_text": "Ballygunge, Kolkata",
       "cashout_lat": 22.516,
       "cashout_lng": 88.36115,
-      "incident_timestamp": "2026-08-25T15:18:28.634139",
+      "cashout_timestamp": "2026-08-25T20:55:58.186664",
+      "incident_timestamp": "2026-08-25T21:09:10.074125",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4285,7 +4488,8 @@
       "cashout_location_text": "New Town, Kolkata",
       "cashout_lat": 22.57752,
       "cashout_lng": 88.46316,
-      "incident_timestamp": "2026-08-25T02:30:46.367578",
+      "cashout_timestamp": "2026-08-25T10:28:50.961528",
+      "incident_timestamp": "2026-08-25T08:21:27.807564",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4305,7 +4509,8 @@
       "cashout_location_text": "Jayanagar, Bengaluru",
       "cashout_lat": 12.92985,
       "cashout_lng": 77.5865,
-      "incident_timestamp": "2026-08-24T10:46:16.852260",
+      "cashout_timestamp": "2026-08-24T17:54:00.631403",
+      "incident_timestamp": "2026-08-24T16:36:58.292246",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4325,7 +4530,8 @@
       "cashout_location_text": "Electronic City, Bengaluru",
       "cashout_lat": 12.83876,
       "cashout_lng": 77.65767,
-      "incident_timestamp": "2026-08-27T01:51:50.296552",
+      "cashout_timestamp": "2026-08-27T05:24:13.999424",
+      "incident_timestamp": "2026-08-27T07:42:31.736538",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4345,7 +4551,8 @@
       "cashout_location_text": "Park Street, Kolkata",
       "cashout_lat": 22.56243,
       "cashout_lng": 88.36028,
-      "incident_timestamp": "2026-08-24T09:24:58.595926",
+      "cashout_timestamp": "2026-08-24T09:22:32.446107",
+      "incident_timestamp": "2026-08-24T15:15:40.035912",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4363,7 +4570,8 @@
       "cashout_location_text": "Andheri, Mumbai",
       "cashout_lat": 19.12356,
       "cashout_lng": 72.84493,
-      "incident_timestamp": "2026-08-27T06:01:43.546299",
+      "cashout_timestamp": "2026-08-27T10:31:55.236448",
+      "incident_timestamp": "2026-08-27T11:52:24.986285",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4383,7 +4591,8 @@
       "cashout_location_text": "Borivali, Mumbai",
       "cashout_lat": 19.22801,
       "cashout_lng": 72.85021,
-      "incident_timestamp": "2026-08-25T12:55:38.593896",
+      "cashout_timestamp": "2026-08-25T14:55:53.013732",
+      "incident_timestamp": "2026-08-25T18:46:20.033882",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4403,7 +4612,8 @@
       "cashout_location_text": "Hinjewadi, Pune",
       "cashout_lat": 18.59123,
       "cashout_lng": 73.7464,
-      "incident_timestamp": "2026-08-26T06:28:19.574086",
+      "cashout_timestamp": "2026-08-26T10:37:10.489937",
+      "incident_timestamp": "2026-08-26T12:19:01.014072",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4423,7 +4633,8 @@
       "cashout_location_text": "Hadapsar, Pune",
       "cashout_lat": 18.51569,
       "cashout_lng": 73.92986,
-      "incident_timestamp": "2026-08-26T16:37:19.318495",
+      "cashout_timestamp": "2026-08-26T19:46:38.069932",
+      "incident_timestamp": "2026-08-26T22:28:00.758481",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4443,7 +4654,8 @@
       "cashout_location_text": "Borivali, Mumbai",
       "cashout_lat": 19.22349,
       "cashout_lng": 72.85772,
-      "incident_timestamp": "2026-08-25T03:52:51.731058",
+      "cashout_timestamp": "2026-08-25T06:17:04.925370",
+      "incident_timestamp": "2026-08-25T09:43:33.171044",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4463,7 +4675,8 @@
       "cashout_location_text": "Indiranagar, Bengaluru",
       "cashout_lat": 12.98323,
       "cashout_lng": 77.63911,
-      "incident_timestamp": "2026-08-24T19:36:06.637853",
+      "cashout_timestamp": "2026-08-24T20:05:22.531931",
+      "incident_timestamp": "2026-08-25T01:26:48.077839",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4483,7 +4696,8 @@
       "cashout_location_text": "Ballygunge, Kolkata",
       "cashout_lat": 22.52445,
       "cashout_lng": 88.36808,
-      "incident_timestamp": "2026-08-25T21:40:51.343307",
+      "cashout_timestamp": "2026-08-25T21:53:23.959573",
+      "incident_timestamp": "2026-08-26T03:31:32.783293",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4503,7 +4717,8 @@
       "cashout_location_text": "Vashi, Navi Mumbai",
       "cashout_lat": 19.07898,
       "cashout_lng": 72.99194,
-      "incident_timestamp": "2026-08-27T05:06:27.338738",
+      "cashout_timestamp": "2026-08-27T11:19:31.721072",
+      "incident_timestamp": "2026-08-27T10:57:08.778724",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4523,7 +4738,8 @@
       "cashout_location_text": "Indiranagar, Bengaluru",
       "cashout_lat": 12.98619,
       "cashout_lng": 77.64275,
-      "incident_timestamp": "2026-08-25T05:44:38.732331",
+      "cashout_timestamp": "2026-08-25T13:37:43.166404",
+      "incident_timestamp": "2026-08-25T11:35:20.172317",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4543,7 +4759,8 @@
       "cashout_location_text": "Panchavati, Nashik",
       "cashout_lat": 20.02658,
       "cashout_lng": 73.78676,
-      "incident_timestamp": "2026-08-25T08:58:20.175102",
+      "cashout_timestamp": "2026-08-25T14:49:30.774383",
+      "incident_timestamp": "2026-08-25T14:49:01.615088",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4563,7 +4780,8 @@
       "cashout_location_text": "Borivali, Mumbai",
       "cashout_lat": 19.22234,
       "cashout_lng": 72.85657,
-      "incident_timestamp": "2026-08-25T19:58:54.314634",
+      "cashout_timestamp": "2026-08-26T06:00:23.937574",
+      "incident_timestamp": "2026-08-26T01:49:35.754620",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4583,7 +4801,8 @@
       "cashout_location_text": "Maninagar, Ahmedabad",
       "cashout_lat": 22.9964,
       "cashout_lng": 72.60184,
-      "incident_timestamp": "2026-08-25T03:55:51.794820",
+      "cashout_timestamp": "2026-08-25T09:34:23.992991",
+      "incident_timestamp": "2026-08-25T09:46:33.234806",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4603,7 +4822,8 @@
       "cashout_location_text": "Park Street, Kolkata",
       "cashout_lat": 22.56292,
       "cashout_lng": 88.35434,
-      "incident_timestamp": "2026-08-25T21:54:20.564404",
+      "cashout_timestamp": "2026-08-26T07:56:36.195883",
+      "incident_timestamp": "2026-08-26T03:45:02.004390",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4623,7 +4843,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57781,
       "cashout_lng": 88.42145,
-      "incident_timestamp": "2026-08-26T09:29:23.233612",
+      "cashout_timestamp": "2026-08-26T16:06:34.741688",
+      "incident_timestamp": "2026-08-26T15:20:04.673598",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4643,7 +4864,8 @@
       "cashout_location_text": "Nehru Place, New Delhi",
       "cashout_lat": 28.54443,
       "cashout_lng": 77.25131,
-      "incident_timestamp": "2026-08-24T23:22:47.441495",
+      "cashout_timestamp": "2026-08-25T08:41:09.139927",
+      "incident_timestamp": "2026-08-25T05:13:28.881481",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4663,7 +4885,8 @@
       "cashout_location_text": "Hitech City, Hyderabad",
       "cashout_lat": 17.4447,
       "cashout_lng": 78.37592,
-      "incident_timestamp": "2026-08-25T10:31:08.808748",
+      "cashout_timestamp": "2026-08-25T22:12:29.270509",
+      "incident_timestamp": "2026-08-25T16:21:50.248734",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4683,7 +4906,8 @@
       "cashout_location_text": "Panchavati, Nashik",
       "cashout_lat": 20.01639,
       "cashout_lng": 73.78489,
-      "incident_timestamp": "2026-08-24T17:23:35.588243",
+      "cashout_timestamp": "2026-08-24T22:45:42.875914",
+      "incident_timestamp": "2026-08-24T23:14:17.028229",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4703,7 +4927,8 @@
       "cashout_location_text": "Thane, Thane",
       "cashout_lat": 19.22476,
       "cashout_lng": 72.98691,
-      "incident_timestamp": "2026-08-26T04:41:21.588981",
+      "cashout_timestamp": "2026-08-26T12:33:11.639569",
+      "incident_timestamp": "2026-08-26T10:32:03.028967",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4721,7 +4946,8 @@
       "cashout_location_text": "Electronic City, Bengaluru",
       "cashout_lat": 12.8491,
       "cashout_lng": 77.66544,
-      "incident_timestamp": "2026-08-26T09:00:55.875791",
+      "cashout_timestamp": "2026-08-26T15:36:38.971464",
+      "incident_timestamp": "2026-08-26T14:51:37.315777",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4741,7 +4967,8 @@
       "cashout_location_text": "Nehru Place, New Delhi",
       "cashout_lat": 28.55176,
       "cashout_lng": 77.25301,
-      "incident_timestamp": "2026-08-24T17:58:48.623315",
+      "cashout_timestamp": "2026-08-24T17:49:55.303539",
+      "incident_timestamp": "2026-08-24T23:49:30.063301",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4759,7 +4986,8 @@
       "cashout_location_text": "Vastrapur, Ahmedabad",
       "cashout_lat": 23.03432,
       "cashout_lng": 72.53393,
-      "incident_timestamp": "2026-08-26T20:41:24.550847",
+      "cashout_timestamp": "2026-08-26T23:01:45.936511",
+      "incident_timestamp": "2026-08-27T02:32:05.990833",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4779,7 +5007,8 @@
       "cashout_location_text": "Howrah, Kolkata",
       "cashout_lat": 22.59999,
       "cashout_lng": 88.2698,
-      "incident_timestamp": "2026-08-25T04:03:09.724695",
+      "cashout_timestamp": "2026-08-25T15:44:19.141902",
+      "incident_timestamp": "2026-08-25T09:53:51.164681",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4799,7 +5028,8 @@
       "cashout_location_text": "Maninagar, Ahmedabad",
       "cashout_lat": 23.005,
       "cashout_lng": 72.60311,
-      "incident_timestamp": "2026-08-24T20:57:57.766162",
+      "cashout_timestamp": "2026-08-25T05:23:15.703524",
+      "incident_timestamp": "2026-08-25T02:48:39.206148",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4819,7 +5049,8 @@
       "cashout_location_text": "Dadar, Mumbai",
       "cashout_lat": 19.01369,
       "cashout_lng": 72.85363,
-      "incident_timestamp": "2026-08-25T16:27:49.728676",
+      "cashout_timestamp": "2026-08-25T22:35:58.112110",
+      "incident_timestamp": "2026-08-25T22:18:31.168662",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4839,7 +5070,8 @@
       "cashout_location_text": "Satellite, Ahmedabad",
       "cashout_lat": 23.03613,
       "cashout_lng": 72.5062,
-      "incident_timestamp": "2026-08-24T11:36:51.968257",
+      "cashout_timestamp": "2026-08-24T22:25:31.398397",
+      "incident_timestamp": "2026-08-24T17:27:33.408243",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4859,7 +5091,8 @@
       "cashout_location_text": "Borivali, Mumbai",
       "cashout_lat": 19.23097,
       "cashout_lng": 72.85691,
-      "incident_timestamp": "2026-08-26T01:30:10.259324",
+      "cashout_timestamp": "2026-08-26T09:31:40.785116",
+      "incident_timestamp": "2026-08-26T07:20:51.699310",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4879,7 +5112,8 @@
       "cashout_location_text": "Satellite, Ahmedabad",
       "cashout_lat": 23.03204,
       "cashout_lng": 72.50973,
-      "incident_timestamp": "2026-08-25T13:32:02.327141",
+      "cashout_timestamp": "2026-08-25T21:07:57.992848",
+      "incident_timestamp": "2026-08-25T19:22:43.767127",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4899,7 +5133,8 @@
       "cashout_location_text": "Ballygunge, Kolkata",
       "cashout_lat": 22.53195,
       "cashout_lng": 88.36364,
-      "incident_timestamp": "2026-08-25T03:51:37.754000",
+      "cashout_timestamp": "2026-08-25T11:15:40.025403",
+      "incident_timestamp": "2026-08-25T09:42:19.193986",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4919,7 +5154,8 @@
       "cashout_location_text": "Guindy, Chennai",
       "cashout_lat": 13.00984,
       "cashout_lng": 80.21322,
-      "incident_timestamp": "2026-08-27T07:24:39.739958",
+      "cashout_timestamp": "2026-08-27T18:16:40.528479",
+      "incident_timestamp": "2026-08-27T13:15:21.179944",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4937,7 +5173,8 @@
       "cashout_location_text": "Vashi, Navi Mumbai",
       "cashout_lat": 19.08287,
       "cashout_lng": 73.00746,
-      "incident_timestamp": "2026-08-24T21:05:23.202684",
+      "cashout_timestamp": "2026-08-25T02:09:14.144919",
+      "incident_timestamp": "2026-08-25T02:56:04.642670",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4957,7 +5194,8 @@
       "cashout_location_text": "Viman Nagar, Pune",
       "cashout_lat": 18.57612,
       "cashout_lng": 73.90744,
-      "incident_timestamp": "2026-08-27T01:25:39.283771",
+      "cashout_timestamp": "2026-08-27T03:55:56.702123",
+      "incident_timestamp": "2026-08-27T07:16:20.723757",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4977,7 +5215,8 @@
       "cashout_location_text": "Kothrud, Pune",
       "cashout_lat": 18.50608,
       "cashout_lng": 73.80557,
-      "incident_timestamp": "2026-08-24T16:25:26.006096",
+      "cashout_timestamp": "2026-08-24T21:04:13.525956",
+      "incident_timestamp": "2026-08-24T22:16:07.446082",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -4995,7 +5234,8 @@
       "cashout_location_text": "Hinjewadi, Pune",
       "cashout_lat": 18.59531,
       "cashout_lng": 73.73782,
-      "incident_timestamp": "2026-08-27T04:45:15.229116",
+      "cashout_timestamp": "2026-08-27T14:56:54.933536",
+      "incident_timestamp": "2026-08-27T10:35:56.669102",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5015,7 +5255,8 @@
       "cashout_location_text": "Indiranagar, Bengaluru",
       "cashout_lat": 12.97436,
       "cashout_lng": 77.64554,
-      "incident_timestamp": "2026-08-25T01:19:13.609036",
+      "cashout_timestamp": "2026-08-25T07:44:26.584238",
+      "incident_timestamp": "2026-08-25T07:09:55.049022",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5033,7 +5274,8 @@
       "cashout_location_text": "Velachery, Chennai",
       "cashout_lat": 12.9678,
       "cashout_lng": 80.21855,
-      "incident_timestamp": "2026-08-24T23:04:41.336803",
+      "cashout_timestamp": "2026-08-25T04:12:13.258630",
+      "incident_timestamp": "2026-08-25T04:55:22.776789",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5053,7 +5295,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44727,
       "cashout_lng": 78.34126,
-      "incident_timestamp": "2026-08-26T02:30:11.744896",
+      "cashout_timestamp": "2026-08-26T11:42:41.910617",
+      "incident_timestamp": "2026-08-26T08:20:53.184882",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5073,7 +5316,8 @@
       "cashout_location_text": "Dwarka, New Delhi",
       "cashout_lat": 28.59773,
       "cashout_lng": 77.0455,
-      "incident_timestamp": "2026-08-24T22:05:30.465963",
+      "cashout_timestamp": "2026-08-25T03:14:44.695090",
+      "incident_timestamp": "2026-08-25T03:56:11.905949",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5093,7 +5337,8 @@
       "cashout_location_text": "Dadar, Mumbai",
       "cashout_lat": 19.0135,
       "cashout_lng": 72.83812,
-      "incident_timestamp": "2026-08-24T12:19:26.004865",
+      "cashout_timestamp": "2026-08-24T21:24:25.379387",
+      "incident_timestamp": "2026-08-24T18:10:07.444851",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5113,7 +5358,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.66003,
       "cashout_lng": 77.19859,
-      "incident_timestamp": "2026-08-25T08:10:51.171256",
+      "cashout_timestamp": "2026-08-25T12:02:49.405150",
+      "incident_timestamp": "2026-08-25T14:01:32.611242",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5133,7 +5379,8 @@
       "cashout_location_text": "Electronic City, Bengaluru",
       "cashout_lat": 12.85442,
       "cashout_lng": 77.66261,
-      "incident_timestamp": "2026-08-26T00:53:00.420412",
+      "cashout_timestamp": "2026-08-26T09:24:19.334359",
+      "incident_timestamp": "2026-08-26T06:43:41.860398",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5153,7 +5400,8 @@
       "cashout_location_text": "Velachery, Chennai",
       "cashout_lat": 12.96847,
       "cashout_lng": 80.22212,
-      "incident_timestamp": "2026-08-25T09:21:12.547701",
+      "cashout_timestamp": "2026-08-25T14:35:22.639538",
+      "incident_timestamp": "2026-08-25T15:11:53.987687",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5173,7 +5421,8 @@
       "cashout_location_text": "Hitech City, Hyderabad",
       "cashout_lat": 17.43691,
       "cashout_lng": 78.37108,
-      "incident_timestamp": "2026-08-25T21:26:58.248425",
+      "cashout_timestamp": "2026-08-25T21:44:14.645308",
+      "incident_timestamp": "2026-08-26T03:17:39.688411",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5193,7 +5442,8 @@
       "cashout_location_text": "Dadar, Mumbai",
       "cashout_lat": 19.02781,
       "cashout_lng": 72.83851,
-      "incident_timestamp": "2026-08-27T05:47:03.164746",
+      "cashout_timestamp": "2026-08-27T12:35:03.027207",
+      "incident_timestamp": "2026-08-27T11:37:44.604732",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5211,7 +5461,8 @@
       "cashout_location_text": "Dwarka, New Delhi",
       "cashout_lat": 28.59891,
       "cashout_lng": 77.04094,
-      "incident_timestamp": "2026-08-24T15:03:52.988939",
+      "cashout_timestamp": "2026-08-25T00:17:05.889849",
+      "incident_timestamp": "2026-08-24T20:54:34.428925",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5229,7 +5480,8 @@
       "cashout_location_text": "Borivali, Mumbai",
       "cashout_lat": 19.22825,
       "cashout_lng": 72.8645,
-      "incident_timestamp": "2026-08-24T21:07:48.787214",
+      "cashout_timestamp": "2026-08-25T02:24:10.828771",
+      "incident_timestamp": "2026-08-25T02:58:30.227200",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5249,7 +5501,8 @@
       "cashout_location_text": "Wakad, Pune",
       "cashout_lat": 18.60639,
       "cashout_lng": 73.75542,
-      "incident_timestamp": "2026-08-25T08:23:03.307521",
+      "cashout_timestamp": "2026-08-25T17:56:27.752230",
+      "incident_timestamp": "2026-08-25T14:13:44.747507",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5269,7 +5522,8 @@
       "cashout_location_text": "Electronic City, Bengaluru",
       "cashout_lat": 12.8472,
       "cashout_lng": 77.65682,
-      "incident_timestamp": "2026-08-24T20:56:21.898004",
+      "cashout_timestamp": "2026-08-25T00:22:31.331944",
+      "incident_timestamp": "2026-08-25T02:47:03.337990",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5289,7 +5543,8 @@
       "cashout_location_text": "Madhapur, Hyderabad",
       "cashout_lat": 17.44322,
       "cashout_lng": 78.38542,
-      "incident_timestamp": "2026-08-26T18:56:48.511532",
+      "cashout_timestamp": "2026-08-27T03:38:41.577529",
+      "incident_timestamp": "2026-08-27T00:47:29.951518",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5307,7 +5562,8 @@
       "cashout_location_text": "New Town, Kolkata",
       "cashout_lat": 22.58763,
       "cashout_lng": 88.47757,
-      "incident_timestamp": "2026-08-27T07:23:51.446653",
+      "cashout_timestamp": "2026-08-27T15:25:32.309176",
+      "incident_timestamp": "2026-08-27T13:14:32.886639",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5327,7 +5583,8 @@
       "cashout_location_text": "Jayanagar, Bengaluru",
       "cashout_lat": 12.93421,
       "cashout_lng": 77.5932,
-      "incident_timestamp": "2026-08-25T12:45:22.064708",
+      "cashout_timestamp": "2026-08-25T21:21:11.893602",
+      "incident_timestamp": "2026-08-25T18:36:03.504694",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5347,7 +5604,8 @@
       "cashout_location_text": "College Road, Nashik",
       "cashout_lat": 20.00881,
       "cashout_lng": 73.76108,
-      "incident_timestamp": "2026-08-25T12:18:29.311954",
+      "cashout_timestamp": "2026-08-25T13:11:26.280274",
+      "incident_timestamp": "2026-08-25T18:09:10.751940",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5367,7 +5625,8 @@
       "cashout_location_text": "Banjara Hills, Hyderabad",
       "cashout_lat": 17.41734,
       "cashout_lng": 78.43575,
-      "incident_timestamp": "2026-08-26T03:54:40.810016",
+      "cashout_timestamp": "2026-08-26T15:00:03.111317",
+      "incident_timestamp": "2026-08-26T09:45:22.250002",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5387,7 +5646,8 @@
       "cashout_location_text": "Indiranagar, Bengaluru",
       "cashout_lat": 12.98118,
       "cashout_lng": 77.63689,
-      "incident_timestamp": "2026-08-24T14:41:42.083493",
+      "cashout_timestamp": "2026-08-24T21:05:22.316731",
+      "incident_timestamp": "2026-08-24T20:32:23.523479",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5407,7 +5667,8 @@
       "cashout_location_text": "Velachery, Chennai",
       "cashout_lat": 12.97418,
       "cashout_lng": 80.21503,
-      "incident_timestamp": "2026-08-26T04:58:31.029625",
+      "cashout_timestamp": "2026-08-26T09:10:28.359118",
+      "incident_timestamp": "2026-08-26T10:49:12.469611",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5427,7 +5688,8 @@
       "cashout_location_text": "Maninagar, Ahmedabad",
       "cashout_lat": 22.9881,
       "cashout_lng": 72.60733,
-      "incident_timestamp": "2026-08-24T13:00:16.644686",
+      "cashout_timestamp": "2026-08-24T22:20:40.005509",
+      "incident_timestamp": "2026-08-24T18:50:58.084672",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5447,7 +5709,8 @@
       "cashout_location_text": "Maninagar, Ahmedabad",
       "cashout_lat": 22.98622,
       "cashout_lng": 72.59747,
-      "incident_timestamp": "2026-08-26T12:51:45.318946",
+      "cashout_timestamp": "2026-08-26T19:46:19.808453",
+      "incident_timestamp": "2026-08-26T18:42:26.758932",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5467,7 +5730,8 @@
       "cashout_location_text": "Viman Nagar, Pune",
       "cashout_lat": 18.57659,
       "cashout_lng": 73.9122,
-      "incident_timestamp": "2026-08-27T04:22:09.348357",
+      "cashout_timestamp": "2026-08-27T06:11:54.831765",
+      "incident_timestamp": "2026-08-27T10:12:50.788343",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5487,7 +5751,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65142,
       "cashout_lng": 77.19544,
-      "incident_timestamp": "2026-08-25T13:50:04.254178",
+      "cashout_timestamp": "2026-08-25T14:05:02.792253",
+      "incident_timestamp": "2026-08-25T19:40:45.694164",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5507,7 +5772,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65163,
       "cashout_lng": 77.18427,
-      "incident_timestamp": "2026-08-26T12:11:38.038456",
+      "cashout_timestamp": "2026-08-26T20:08:41.766242",
+      "incident_timestamp": "2026-08-26T18:02:19.478442",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5527,7 +5793,8 @@
       "cashout_location_text": "Hinjewadi, Pune",
       "cashout_lat": 18.59769,
       "cashout_lng": 73.74477,
-      "incident_timestamp": "2026-08-26T18:26:39.782154",
+      "cashout_timestamp": "2026-08-26T22:42:19.333024",
+      "incident_timestamp": "2026-08-27T00:17:21.222140",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5547,7 +5814,8 @@
       "cashout_location_text": "Maninagar, Ahmedabad",
       "cashout_lat": 22.99473,
       "cashout_lng": 72.59711,
-      "incident_timestamp": "2026-08-24T13:23:33.050866",
+      "cashout_timestamp": "2026-08-24T13:20:48.527250",
+      "incident_timestamp": "2026-08-24T19:14:14.490852",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5567,7 +5835,8 @@
       "cashout_location_text": "Navrangpura, Ahmedabad",
       "cashout_lat": 23.04639,
       "cashout_lng": 72.55319,
-      "incident_timestamp": "2026-08-27T03:08:09.480952",
+      "cashout_timestamp": "2026-08-27T10:42:09.611373",
+      "incident_timestamp": "2026-08-27T08:58:50.920938",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5587,7 +5856,8 @@
       "cashout_location_text": "Dwarka, New Delhi",
       "cashout_lat": 28.58269,
       "cashout_lng": 77.0407,
-      "incident_timestamp": "2026-08-27T04:40:12.229710",
+      "cashout_timestamp": "2026-08-27T14:45:09.392497",
+      "incident_timestamp": "2026-08-27T10:30:53.669696",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5607,7 +5877,8 @@
       "cashout_location_text": "Sitabuldi, Nagpur",
       "cashout_lat": 21.14397,
       "cashout_lng": 79.08367,
-      "incident_timestamp": "2026-08-26T07:20:31.477483",
+      "cashout_timestamp": "2026-08-26T18:23:30.156090",
+      "incident_timestamp": "2026-08-26T13:11:12.917469",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5627,7 +5898,8 @@
       "cashout_location_text": "Viman Nagar, Pune",
       "cashout_lat": 18.56131,
       "cashout_lng": 73.92318,
-      "incident_timestamp": "2026-08-25T05:26:54.181987",
+      "cashout_timestamp": "2026-08-25T13:13:50.883019",
+      "incident_timestamp": "2026-08-25T11:17:35.621973",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5647,7 +5919,8 @@
       "cashout_location_text": "Park Street, Kolkata",
       "cashout_lat": 22.55421,
       "cashout_lng": 88.35894,
-      "incident_timestamp": "2026-08-27T02:36:34.299408",
+      "cashout_timestamp": "2026-08-27T05:10:21.489292",
+      "incident_timestamp": "2026-08-27T08:27:15.739394",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5667,7 +5940,8 @@
       "cashout_location_text": "Dharampeth, Nagpur",
       "cashout_lat": 21.14601,
       "cashout_lng": 79.05725,
-      "incident_timestamp": "2026-08-27T00:02:24.935856",
+      "cashout_timestamp": "2026-08-27T08:38:06.426140",
+      "incident_timestamp": "2026-08-27T05:53:06.375842",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5685,7 +5959,8 @@
       "cashout_location_text": "Banjara Hills, Hyderabad",
       "cashout_lat": 17.42014,
       "cashout_lng": 78.43035,
-      "incident_timestamp": "2026-08-25T04:40:40.734599",
+      "cashout_timestamp": "2026-08-25T15:32:18.329721",
+      "incident_timestamp": "2026-08-25T10:31:22.174585",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5705,7 +5980,8 @@
       "cashout_location_text": "Anna Nagar, Chennai",
       "cashout_lat": 13.08692,
       "cashout_lng": 80.20355,
-      "incident_timestamp": "2026-08-27T00:28:46.101253",
+      "cashout_timestamp": "2026-08-27T05:34:39.961218",
+      "incident_timestamp": "2026-08-27T06:19:27.541239",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5725,7 +6001,8 @@
       "cashout_location_text": "Secunderabad, Hyderabad",
       "cashout_lat": 17.44417,
       "cashout_lng": 78.5041,
-      "incident_timestamp": "2026-08-26T23:54:46.799501",
+      "cashout_timestamp": "2026-08-27T11:17:55.480349",
+      "incident_timestamp": "2026-08-27T05:45:28.239487",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5743,7 +6020,8 @@
       "cashout_location_text": "Thane, Thane",
       "cashout_lat": 19.21955,
       "cashout_lng": 72.98513,
-      "incident_timestamp": "2026-08-24T16:27:25.671808",
+      "cashout_timestamp": "2026-08-24T17:55:17.478787",
+      "incident_timestamp": "2026-08-24T22:18:07.111794",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5761,7 +6039,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57981,
       "cashout_lng": 88.41626,
-      "incident_timestamp": "2026-08-25T20:33:48.698497",
+      "cashout_timestamp": "2026-08-26T04:59:33.051449",
+      "incident_timestamp": "2026-08-26T02:24:30.138483",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5781,7 +6060,8 @@
       "cashout_location_text": "Hitech City, Hyderabad",
       "cashout_lat": 17.43541,
       "cashout_lng": 78.37418,
-      "incident_timestamp": "2026-08-24T23:36:05.706619",
+      "cashout_timestamp": "2026-08-24T23:36:47.906303",
+      "incident_timestamp": "2026-08-25T05:26:47.146605",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5801,7 +6081,8 @@
       "cashout_location_text": "Guindy, Chennai",
       "cashout_lat": 13.0052,
       "cashout_lng": 80.22129,
-      "incident_timestamp": "2026-08-24T13:57:20.455913",
+      "cashout_timestamp": "2026-08-24T22:55:16.481088",
+      "incident_timestamp": "2026-08-24T19:48:01.895899",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5819,7 +6100,8 @@
       "cashout_location_text": "Rohini, New Delhi",
       "cashout_lat": 28.75895,
       "cashout_lng": 77.05495,
-      "incident_timestamp": "2026-08-25T09:25:57.629723",
+      "cashout_timestamp": "2026-08-25T13:27:15.661385",
+      "incident_timestamp": "2026-08-25T15:16:39.069709",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5839,7 +6121,8 @@
       "cashout_location_text": "Nerul, Navi Mumbai",
       "cashout_lat": 19.04126,
       "cashout_lng": 73.00984,
-      "incident_timestamp": "2026-08-27T08:32:05.601671",
+      "cashout_timestamp": "2026-08-27T09:49:51.641620",
+      "incident_timestamp": "2026-08-27T14:22:47.041657",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5859,7 +6142,8 @@
       "cashout_location_text": "Nehru Place, New Delhi",
       "cashout_lat": 28.54944,
       "cashout_lng": 77.25947,
-      "incident_timestamp": "2026-08-26T18:37:02.481305",
+      "cashout_timestamp": "2026-08-26T19:59:53.980069",
+      "incident_timestamp": "2026-08-27T00:27:43.921291",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5879,7 +6163,8 @@
       "cashout_location_text": "Panchavati, Nashik",
       "cashout_lat": 20.02741,
       "cashout_lng": 73.79838,
-      "incident_timestamp": "2026-08-26T15:08:41.756080",
+      "cashout_timestamp": "2026-08-27T01:27:29.626041",
+      "incident_timestamp": "2026-08-26T20:59:23.196066",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5899,7 +6184,8 @@
       "cashout_location_text": "Vashi, Navi Mumbai",
       "cashout_lat": 19.08038,
       "cashout_lng": 73.00226,
-      "incident_timestamp": "2026-08-25T03:25:53.717903",
+      "cashout_timestamp": "2026-08-25T14:22:41.533789",
+      "incident_timestamp": "2026-08-25T09:16:35.157889",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5919,7 +6205,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44582,
       "cashout_lng": 78.34224,
-      "incident_timestamp": "2026-08-26T21:52:16.684116",
+      "cashout_timestamp": "2026-08-27T01:58:18.900966",
+      "incident_timestamp": "2026-08-27T03:42:58.124102",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5939,7 +6226,8 @@
       "cashout_location_text": "Panchavati, Nashik",
       "cashout_lat": 20.02614,
       "cashout_lng": 73.78521,
-      "incident_timestamp": "2026-08-24T19:41:50.155552",
+      "cashout_timestamp": "2026-08-25T04:43:35.185925",
+      "incident_timestamp": "2026-08-25T01:32:31.595538",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5959,7 +6247,8 @@
       "cashout_location_text": "Hinjewadi, Pune",
       "cashout_lat": 18.59022,
       "cashout_lng": 73.7435,
-      "incident_timestamp": "2026-08-25T07:29:53.847591",
+      "cashout_timestamp": "2026-08-25T18:34:08.130333",
+      "incident_timestamp": "2026-08-25T13:20:35.287577",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5979,7 +6268,8 @@
       "cashout_location_text": "Hinjewadi, Pune",
       "cashout_lat": 18.60007,
       "cashout_lng": 73.74089,
-      "incident_timestamp": "2026-08-26T23:02:50.859853",
+      "cashout_timestamp": "2026-08-27T03:26:51.969599",
+      "incident_timestamp": "2026-08-27T04:53:32.299839",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -5997,7 +6287,8 @@
       "cashout_location_text": "Kurla, Mumbai",
       "cashout_lat": 19.07347,
       "cashout_lng": 72.87985,
-      "incident_timestamp": "2026-08-27T01:16:11.423456",
+      "cashout_timestamp": "2026-08-27T06:40:16.004855",
+      "incident_timestamp": "2026-08-27T07:06:52.863442",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6017,7 +6308,8 @@
       "cashout_location_text": "New Town, Kolkata",
       "cashout_lat": 22.58635,
       "cashout_lng": 88.46697,
-      "incident_timestamp": "2026-08-24T14:36:38.261733",
+      "cashout_timestamp": "2026-08-25T01:47:00.052351",
+      "incident_timestamp": "2026-08-24T20:27:19.701719",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6035,7 +6327,8 @@
       "cashout_location_text": "Jayanagar, Bengaluru",
       "cashout_lat": 12.93619,
       "cashout_lng": 77.58556,
-      "incident_timestamp": "2026-08-25T09:23:33.500094",
+      "cashout_timestamp": "2026-08-25T17:25:18.565917",
+      "incident_timestamp": "2026-08-25T15:14:14.940080",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6055,7 +6348,8 @@
       "cashout_location_text": "Nerul, Navi Mumbai",
       "cashout_lat": 19.02419,
       "cashout_lng": 73.01669,
-      "incident_timestamp": "2026-08-25T19:04:12.925876",
+      "cashout_timestamp": "2026-08-26T03:41:47.305001",
+      "incident_timestamp": "2026-08-26T00:54:54.365862",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6075,7 +6369,8 @@
       "cashout_location_text": "Cidco, Aurangabad",
       "cashout_lat": 19.86423,
       "cashout_lng": 75.3312,
-      "incident_timestamp": "2026-08-25T16:02:15.452047",
+      "cashout_timestamp": "2026-08-25T19:32:38.933904",
+      "incident_timestamp": "2026-08-25T21:52:56.892033",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6095,7 +6390,8 @@
       "cashout_location_text": "Saket, New Delhi",
       "cashout_lat": 28.52656,
       "cashout_lng": 77.21353,
-      "incident_timestamp": "2026-08-27T03:21:40.869419",
+      "cashout_timestamp": "2026-08-27T03:33:58.759100",
+      "incident_timestamp": "2026-08-27T09:12:22.309405",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6115,7 +6411,8 @@
       "cashout_location_text": "Borivali, Mumbai",
       "cashout_lat": 19.2265,
       "cashout_lng": 72.84973,
-      "incident_timestamp": "2026-08-26T04:51:24.948752",
+      "cashout_timestamp": "2026-08-26T12:03:04.838028",
+      "incident_timestamp": "2026-08-26T10:42:06.388738",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6133,7 +6430,8 @@
       "cashout_location_text": "Whitefield, Bengaluru",
       "cashout_lat": 12.9606,
       "cashout_lng": 77.75426,
-      "incident_timestamp": "2026-08-27T02:12:24.091054",
+      "cashout_timestamp": "2026-08-27T05:00:51.381086",
+      "incident_timestamp": "2026-08-27T08:03:05.531040",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6153,7 +6451,8 @@
       "cashout_location_text": "Electronic City, Bengaluru",
       "cashout_lat": 12.83738,
       "cashout_lng": 77.65381,
-      "incident_timestamp": "2026-08-27T01:20:40.484953",
+      "cashout_timestamp": "2026-08-27T07:38:26.217354",
+      "incident_timestamp": "2026-08-27T07:11:21.924939",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6173,7 +6472,8 @@
       "cashout_location_text": "Navrangpura, Ahmedabad",
       "cashout_lat": 23.04386,
       "cashout_lng": 72.56573,
-      "incident_timestamp": "2026-08-25T00:37:26.455307",
+      "cashout_timestamp": "2026-08-25T11:31:20.981457",
+      "incident_timestamp": "2026-08-25T06:28:07.895293",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6193,7 +6493,8 @@
       "cashout_location_text": "Dwarka, New Delhi",
       "cashout_lat": 28.58437,
       "cashout_lng": 77.03952,
-      "incident_timestamp": "2026-08-24T16:31:30.551783",
+      "cashout_timestamp": "2026-08-24T20:18:59.583320",
+      "incident_timestamp": "2026-08-24T22:22:11.991769",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6213,7 +6514,8 @@
       "cashout_location_text": "Panvel, Navi Mumbai",
       "cashout_lat": 18.99819,
       "cashout_lng": 73.11531,
-      "incident_timestamp": "2026-08-25T13:49:43.955984",
+      "cashout_timestamp": "2026-08-25T19:31:54.334562",
+      "incident_timestamp": "2026-08-25T19:40:25.395970",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6233,7 +6535,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65661,
       "cashout_lng": 77.19379,
-      "incident_timestamp": "2026-08-27T07:05:20.986623",
+      "cashout_timestamp": "2026-08-27T15:22:11.172415",
+      "incident_timestamp": "2026-08-27T12:56:02.426609",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6251,7 +6554,8 @@
       "cashout_location_text": "Hitech City, Hyderabad",
       "cashout_lat": 17.45039,
       "cashout_lng": 78.38545,
-      "incident_timestamp": "2026-08-25T11:51:17.737302",
+      "cashout_timestamp": "2026-08-25T21:01:44.849508",
+      "incident_timestamp": "2026-08-25T17:41:59.177288",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6271,7 +6575,8 @@
       "cashout_location_text": "Thane, Thane",
       "cashout_lat": 19.22285,
       "cashout_lng": 72.9869,
-      "incident_timestamp": "2026-08-26T19:03:31.271142",
+      "cashout_timestamp": "2026-08-26T23:28:31.590465",
+      "incident_timestamp": "2026-08-27T00:54:12.711128",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6291,7 +6596,8 @@
       "cashout_location_text": "College Road, Nashik",
       "cashout_lat": 20.00764,
       "cashout_lng": 73.75977,
-      "incident_timestamp": "2026-08-25T12:10:47.888319",
+      "cashout_timestamp": "2026-08-25T22:34:58.562461",
+      "incident_timestamp": "2026-08-25T18:01:29.328305",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6311,7 +6617,8 @@
       "cashout_location_text": "Kurla, Mumbai",
       "cashout_lat": 19.07865,
       "cashout_lng": 72.88447,
-      "incident_timestamp": "2026-08-25T13:41:44.155879",
+      "cashout_timestamp": "2026-08-25T15:18:50.639949",
+      "incident_timestamp": "2026-08-25T19:32:25.595865",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6331,7 +6638,8 @@
       "cashout_location_text": "Vastrapur, Ahmedabad",
       "cashout_lat": 23.04525,
       "cashout_lng": 72.5244,
-      "incident_timestamp": "2026-08-24T16:07:17.488076",
+      "cashout_timestamp": "2026-08-24T20:56:50.997197",
+      "incident_timestamp": "2026-08-24T21:57:58.928062",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6351,7 +6659,8 @@
       "cashout_location_text": "Gachibowli, Hyderabad",
       "cashout_lat": 17.44717,
       "cashout_lng": 78.35411,
-      "incident_timestamp": "2026-08-25T21:23:32.219521",
+      "cashout_timestamp": "2026-08-25T22:01:14.543835",
+      "incident_timestamp": "2026-08-26T03:14:13.659507",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6371,7 +6680,8 @@
       "cashout_location_text": "Panchavati, Nashik",
       "cashout_lat": 20.015,
       "cashout_lng": 73.78078,
-      "incident_timestamp": "2026-08-26T00:24:19.289877",
+      "cashout_timestamp": "2026-08-26T05:30:17.229295",
+      "incident_timestamp": "2026-08-26T06:15:00.729863",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6391,7 +6701,8 @@
       "cashout_location_text": "Anna Nagar, Chennai",
       "cashout_lat": 13.08744,
       "cashout_lng": 80.21488,
-      "incident_timestamp": "2026-08-27T01:37:52.785639",
+      "cashout_timestamp": "2026-08-27T08:39:43.491693",
+      "incident_timestamp": "2026-08-27T07:28:34.225625",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6411,7 +6722,8 @@
       "cashout_location_text": "Rohini, New Delhi",
       "cashout_lat": 28.7597,
       "cashout_lng": 77.05165,
-      "incident_timestamp": "2026-08-25T16:10:30.809468",
+      "cashout_timestamp": "2026-08-25T16:47:21.584524",
+      "incident_timestamp": "2026-08-25T22:01:12.249454",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6431,7 +6743,8 @@
       "cashout_location_text": "Banjara Hills, Hyderabad",
       "cashout_lat": 17.41964,
       "cashout_lng": 78.44138,
-      "incident_timestamp": "2026-08-25T08:10:01.295489",
+      "cashout_timestamp": "2026-08-25T17:51:03.596768",
+      "incident_timestamp": "2026-08-25T14:00:42.735475",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6451,7 +6764,8 @@
       "cashout_location_text": "Navrangpura, Ahmedabad",
       "cashout_lat": 23.03293,
       "cashout_lng": 72.5627,
-      "incident_timestamp": "2026-08-26T07:36:46.906873",
+      "cashout_timestamp": "2026-08-26T10:18:09.729135",
+      "incident_timestamp": "2026-08-26T13:27:28.346859",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6471,7 +6785,8 @@
       "cashout_location_text": "Electronic City, Bengaluru",
       "cashout_lat": 12.84228,
       "cashout_lng": 77.65953,
-      "incident_timestamp": "2026-08-25T11:47:30.063374",
+      "cashout_timestamp": "2026-08-25T13:22:14.784329",
+      "incident_timestamp": "2026-08-25T17:38:11.503360",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6491,7 +6806,8 @@
       "cashout_location_text": "Dharampeth, Nagpur",
       "cashout_lat": 21.1499,
       "cashout_lng": 79.06899,
-      "incident_timestamp": "2026-08-24T21:53:22.828111",
+      "cashout_timestamp": "2026-08-25T06:32:53.100758",
+      "incident_timestamp": "2026-08-25T03:44:04.268097",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6511,7 +6827,8 @@
       "cashout_location_text": "Satellite, Ahmedabad",
       "cashout_lat": 23.03399,
       "cashout_lng": 72.50401,
-      "incident_timestamp": "2026-08-25T12:54:31.694282",
+      "cashout_timestamp": "2026-08-25T13:04:20.488064",
+      "incident_timestamp": "2026-08-25T18:45:13.134268",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6531,7 +6848,8 @@
       "cashout_location_text": "Guindy, Chennai",
       "cashout_lat": 13.01387,
       "cashout_lng": 80.2134,
-      "incident_timestamp": "2026-08-26T07:13:07.297972",
+      "cashout_timestamp": "2026-08-26T18:19:53.403428",
+      "incident_timestamp": "2026-08-26T13:03:48.737958",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6549,7 +6867,8 @@
       "cashout_location_text": "Nehru Place, New Delhi",
       "cashout_lat": 28.54075,
       "cashout_lng": 77.24159,
-      "incident_timestamp": "2026-08-27T04:00:26.964768",
+      "cashout_timestamp": "2026-08-27T05:18:45.311347",
+      "incident_timestamp": "2026-08-27T09:51:08.404754",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6569,7 +6888,8 @@
       "cashout_location_text": "Vastrapur, Ahmedabad",
       "cashout_lat": 23.03285,
       "cashout_lng": 72.53064,
-      "incident_timestamp": "2026-08-25T11:08:23.854288",
+      "cashout_timestamp": "2026-08-25T19:21:37.549357",
+      "incident_timestamp": "2026-08-25T16:59:05.294274",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6589,7 +6909,8 @@
       "cashout_location_text": "Panvel, Navi Mumbai",
       "cashout_lat": 18.98348,
       "cashout_lng": 73.12384,
-      "incident_timestamp": "2026-08-25T17:42:22.924227",
+      "cashout_timestamp": "2026-08-26T01:04:58.027592",
+      "incident_timestamp": "2026-08-25T23:33:04.364213",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6609,7 +6930,8 @@
       "cashout_location_text": "Madhapur, Hyderabad",
       "cashout_lat": 17.44106,
       "cashout_lng": 78.39026,
-      "incident_timestamp": "2026-08-27T07:00:45.978600",
+      "cashout_timestamp": "2026-08-27T08:13:47.806805",
+      "incident_timestamp": "2026-08-27T12:51:27.418586",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6629,7 +6951,8 @@
       "cashout_location_text": "Rohini, New Delhi",
       "cashout_lat": 28.75785,
       "cashout_lng": 77.06368,
-      "incident_timestamp": "2026-08-26T15:22:05.635686",
+      "cashout_timestamp": "2026-08-27T01:23:19.818340",
+      "incident_timestamp": "2026-08-26T21:12:47.075672",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6647,7 +6970,8 @@
       "cashout_location_text": "New Town, Kolkata",
       "cashout_lat": 22.57972,
       "cashout_lng": 88.46157,
-      "incident_timestamp": "2026-08-25T00:53:09.645206",
+      "cashout_timestamp": "2026-08-25T06:18:05.870267",
+      "incident_timestamp": "2026-08-25T06:43:51.085192",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6667,7 +6991,8 @@
       "cashout_location_text": "Maninagar, Ahmedabad",
       "cashout_lat": 22.98655,
       "cashout_lng": 72.60652,
-      "incident_timestamp": "2026-08-26T19:39:47.275399",
+      "cashout_timestamp": "2026-08-26T20:04:00.971220",
+      "incident_timestamp": "2026-08-27T01:30:28.715385",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6685,7 +7010,8 @@
       "cashout_location_text": "Electronic City, Bengaluru",
       "cashout_lat": 12.85011,
       "cashout_lng": 77.66869,
-      "incident_timestamp": "2026-08-25T00:42:48.188493",
+      "cashout_timestamp": "2026-08-25T10:32:53.975660",
+      "incident_timestamp": "2026-08-25T06:33:29.628479",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6705,7 +7031,8 @@
       "cashout_location_text": "Secunderabad, Hyderabad",
       "cashout_lat": 17.44427,
       "cashout_lng": 78.50031,
-      "incident_timestamp": "2026-08-24T19:06:57.708510",
+      "cashout_timestamp": "2026-08-25T01:22:12.604013",
+      "incident_timestamp": "2026-08-25T00:57:39.148496",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6725,7 +7052,8 @@
       "cashout_location_text": "T Nagar, Chennai",
       "cashout_lat": 13.03337,
       "cashout_lng": 80.22565,
-      "incident_timestamp": "2026-08-25T13:10:33.733898",
+      "cashout_timestamp": "2026-08-25T18:05:24.785510",
+      "incident_timestamp": "2026-08-25T19:01:15.173884",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6743,7 +7071,8 @@
       "cashout_location_text": "Cidco, Aurangabad",
       "cashout_lat": 19.88022,
       "cashout_lng": 75.33657,
-      "incident_timestamp": "2026-08-25T11:38:51.669344",
+      "cashout_timestamp": "2026-08-25T18:22:43.468189",
+      "incident_timestamp": "2026-08-25T17:29:33.109330",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6763,7 +7092,8 @@
       "cashout_location_text": "Maninagar, Ahmedabad",
       "cashout_lat": 22.99709,
       "cashout_lng": 72.6106,
-      "incident_timestamp": "2026-08-27T00:26:06.573329",
+      "cashout_timestamp": "2026-08-27T05:38:51.014198",
+      "incident_timestamp": "2026-08-27T06:16:48.013315",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6783,7 +7113,8 @@
       "cashout_location_text": "Park Street, Kolkata",
       "cashout_lat": 22.5509,
       "cashout_lng": 88.35499,
-      "incident_timestamp": "2026-08-24T15:31:06.840215",
+      "cashout_timestamp": "2026-08-24T22:01:33.055910",
+      "incident_timestamp": "2026-08-24T21:21:48.280201",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6803,7 +7134,8 @@
       "cashout_location_text": "Indiranagar, Bengaluru",
       "cashout_lat": 12.98618,
       "cashout_lng": 77.64067,
-      "incident_timestamp": "2026-08-27T07:03:14.995948",
+      "cashout_timestamp": "2026-08-27T08:25:05.993070",
+      "incident_timestamp": "2026-08-27T12:53:56.435934",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6821,7 +7153,8 @@
       "cashout_location_text": "Velachery, Chennai",
       "cashout_lat": 12.98054,
       "cashout_lng": 80.22514,
-      "incident_timestamp": "2026-08-25T04:22:25.224053",
+      "cashout_timestamp": "2026-08-25T13:37:08.109817",
+      "incident_timestamp": "2026-08-25T10:13:06.664039",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6841,7 +7174,8 @@
       "cashout_location_text": "Garkheda, Aurangabad",
       "cashout_lat": 19.86851,
       "cashout_lng": 75.3425,
-      "incident_timestamp": "2026-08-26T17:55:52.692637",
+      "cashout_timestamp": "2026-08-27T01:38:42.100194",
+      "incident_timestamp": "2026-08-26T23:46:34.132623",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6861,7 +7195,8 @@
       "cashout_location_text": "College Road, Nashik",
       "cashout_lat": 20.01415,
       "cashout_lng": 73.75927,
-      "incident_timestamp": "2026-08-27T06:49:31.674640",
+      "cashout_timestamp": "2026-08-27T09:50:25.041192",
+      "incident_timestamp": "2026-08-27T12:40:13.114626",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6881,7 +7216,8 @@
       "cashout_location_text": "Borivali, Mumbai",
       "cashout_lat": 19.23761,
       "cashout_lng": 72.8618,
-      "incident_timestamp": "2026-08-24T10:09:58.946991",
+      "cashout_timestamp": "2026-08-24T13:32:22.788025",
+      "incident_timestamp": "2026-08-24T16:00:40.386977",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6901,7 +7237,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57943,
       "cashout_lng": 88.41582,
-      "incident_timestamp": "2026-08-26T18:57:19.364806",
+      "cashout_timestamp": "2026-08-27T02:49:07.063596",
+      "incident_timestamp": "2026-08-27T00:48:00.804792",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6919,7 +7256,8 @@
       "cashout_location_text": "Dadar, Mumbai",
       "cashout_lat": 19.01595,
       "cashout_lng": 72.83864,
-      "incident_timestamp": "2026-08-25T16:37:31.600871",
+      "cashout_timestamp": "2026-08-25T19:15:00.760735",
+      "incident_timestamp": "2026-08-25T22:28:13.040857",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6939,7 +7277,8 @@
       "cashout_location_text": "Satellite, Ahmedabad",
       "cashout_lat": 23.03986,
       "cashout_lng": 72.50163,
-      "incident_timestamp": "2026-08-25T13:54:58.160114",
+      "cashout_timestamp": "2026-08-26T00:33:42.374755",
+      "incident_timestamp": "2026-08-25T19:45:39.600100",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6959,7 +7298,8 @@
       "cashout_location_text": "Satellite, Ahmedabad",
       "cashout_lat": 23.0344,
       "cashout_lng": 72.51705,
-      "incident_timestamp": "2026-08-25T16:25:24.206018",
+      "cashout_timestamp": "2026-08-26T01:19:55.144558",
+      "incident_timestamp": "2026-08-25T22:16:05.646004",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6979,7 +7319,8 @@
       "cashout_location_text": "Hinjewadi, Pune",
       "cashout_lat": 18.58336,
       "cashout_lng": 73.73323,
-      "incident_timestamp": "2026-08-24T21:58:29.308654",
+      "cashout_timestamp": "2026-08-25T04:58:48.412638",
+      "incident_timestamp": "2026-08-25T03:49:10.748640",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -6999,7 +7340,8 @@
       "cashout_location_text": "Rohini, New Delhi",
       "cashout_lat": 28.74614,
       "cashout_lng": 77.05694,
-      "incident_timestamp": "2026-08-24T22:56:43.969403",
+      "cashout_timestamp": "2026-08-25T07:07:08.333177",
+      "incident_timestamp": "2026-08-25T04:47:25.409389",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7017,7 +7359,8 @@
       "cashout_location_text": "Hadapsar, Pune",
       "cashout_lat": 18.49941,
       "cashout_lng": 73.92331,
-      "incident_timestamp": "2026-08-24T20:26:08.327073",
+      "cashout_timestamp": "2026-08-24T20:28:34.901527",
+      "incident_timestamp": "2026-08-25T02:16:49.767059",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7037,7 +7380,8 @@
       "cashout_location_text": "Maninagar, Ahmedabad",
       "cashout_lat": 22.99691,
       "cashout_lng": 72.59408,
-      "incident_timestamp": "2026-08-25T06:20:19.629456",
+      "cashout_timestamp": "2026-08-25T06:33:22.109123",
+      "incident_timestamp": "2026-08-25T12:11:01.069442",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7057,7 +7401,8 @@
       "cashout_location_text": "Hadapsar, Pune",
       "cashout_lat": 18.51161,
       "cashout_lng": 73.93284,
-      "incident_timestamp": "2026-08-25T08:49:29.062986",
+      "cashout_timestamp": "2026-08-25T13:11:08.024940",
+      "incident_timestamp": "2026-08-25T14:40:10.502972",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7077,7 +7422,8 @@
       "cashout_location_text": "Thane, Thane",
       "cashout_lat": 19.2181,
       "cashout_lng": 72.97967,
-      "incident_timestamp": "2026-08-26T20:07:27.430647",
+      "cashout_timestamp": "2026-08-27T01:33:19.795112",
+      "incident_timestamp": "2026-08-27T01:58:08.870633",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7097,7 +7443,8 @@
       "cashout_location_text": "T Nagar, Chennai",
       "cashout_lat": 13.04986,
       "cashout_lng": 80.22784,
-      "incident_timestamp": "2026-08-25T14:46:16.483480",
+      "cashout_timestamp": "2026-08-25T17:58:56.136383",
+      "incident_timestamp": "2026-08-25T20:36:57.923466",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7117,7 +7464,8 @@
       "cashout_location_text": "Rohini, New Delhi",
       "cashout_lat": 28.74907,
       "cashout_lng": 77.04981,
-      "incident_timestamp": "2026-08-25T20:07:43.333396",
+      "cashout_timestamp": "2026-08-26T00:03:52.779462",
+      "incident_timestamp": "2026-08-26T01:58:24.773382",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7137,7 +7485,8 @@
       "cashout_location_text": "Dadar, Mumbai",
       "cashout_lat": 19.01243,
       "cashout_lng": 72.84617,
-      "incident_timestamp": "2026-08-24T13:45:11.289241",
+      "cashout_timestamp": "2026-08-24T23:31:47.270351",
+      "incident_timestamp": "2026-08-24T19:35:52.729227",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7157,7 +7506,8 @@
       "cashout_location_text": "Connaught Place, New Delhi",
       "cashout_lat": 28.62745,
       "cashout_lng": 77.20741,
-      "incident_timestamp": "2026-08-24T17:03:46.303000",
+      "cashout_timestamp": "2026-08-25T00:24:25.087686",
+      "incident_timestamp": "2026-08-24T22:54:27.742986",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7177,7 +7527,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57522,
       "cashout_lng": 88.41606,
-      "incident_timestamp": "2026-08-25T04:49:16.762224",
+      "cashout_timestamp": "2026-08-25T05:09:58.305990",
+      "incident_timestamp": "2026-08-25T10:39:58.202210",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7195,7 +7546,8 @@
       "cashout_location_text": "Hadapsar, Pune",
       "cashout_lat": 18.51246,
       "cashout_lng": 73.92145,
-      "incident_timestamp": "2026-08-26T15:24:12.792789",
+      "cashout_timestamp": "2026-08-26T16:26:55.979953",
+      "incident_timestamp": "2026-08-26T21:14:54.232775",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7215,7 +7567,8 @@
       "cashout_location_text": "Thane, Thane",
       "cashout_lat": 19.22093,
       "cashout_lng": 72.97933,
-      "incident_timestamp": "2026-08-26T08:02:09.148818",
+      "cashout_timestamp": "2026-08-26T08:36:40.351380",
+      "incident_timestamp": "2026-08-26T13:52:50.588804",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7235,7 +7588,8 @@
       "cashout_location_text": "Connaught Place, New Delhi",
       "cashout_lat": 28.63691,
       "cashout_lng": 77.21931,
-      "incident_timestamp": "2026-08-26T17:43:59.753207",
+      "cashout_timestamp": "2026-08-26T21:32:22.677344",
+      "incident_timestamp": "2026-08-26T23:34:41.193193",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7255,7 +7609,8 @@
       "cashout_location_text": "Saket, New Delhi",
       "cashout_lat": 28.51495,
       "cashout_lng": 77.20863,
-      "incident_timestamp": "2026-08-25T12:23:40.916068",
+      "cashout_timestamp": "2026-08-25T20:55:52.067363",
+      "incident_timestamp": "2026-08-25T18:14:22.356054",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7275,7 +7630,8 @@
       "cashout_location_text": "Electronic City, Bengaluru",
       "cashout_lat": 12.85318,
       "cashout_lng": 77.66003,
-      "incident_timestamp": "2026-08-27T00:52:44.054452",
+      "cashout_timestamp": "2026-08-27T07:33:46.866312",
+      "incident_timestamp": "2026-08-27T06:43:25.494438",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7295,7 +7651,8 @@
       "cashout_location_text": "Banjara Hills, Hyderabad",
       "cashout_lat": 17.41372,
       "cashout_lng": 78.43707,
-      "incident_timestamp": "2026-08-26T11:54:55.711254",
+      "cashout_timestamp": "2026-08-26T16:03:00.218170",
+      "incident_timestamp": "2026-08-26T17:45:37.151240",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7315,7 +7672,8 @@
       "cashout_location_text": "Park Street, Kolkata",
       "cashout_lat": 22.55305,
       "cashout_lng": 88.34397,
-      "incident_timestamp": "2026-08-25T13:10:07.998980",
+      "cashout_timestamp": "2026-08-25T14:38:32.713560",
+      "incident_timestamp": "2026-08-25T19:00:49.438966",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7335,7 +7693,8 @@
       "cashout_location_text": "Garkheda, Aurangabad",
       "cashout_lat": 19.86422,
       "cashout_lng": 75.32723,
-      "incident_timestamp": "2026-08-25T21:32:09.337387",
+      "cashout_timestamp": "2026-08-26T01:16:49.302211",
+      "incident_timestamp": "2026-08-26T03:22:50.777373",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7355,7 +7714,8 @@
       "cashout_location_text": "Vastrapur, Ahmedabad",
       "cashout_lat": 23.03734,
       "cashout_lng": 72.53353,
-      "incident_timestamp": "2026-08-25T08:39:48.501353",
+      "cashout_timestamp": "2026-08-25T14:51:41.648984",
+      "incident_timestamp": "2026-08-25T14:30:29.941339",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7375,7 +7735,8 @@
       "cashout_location_text": "Navrangpura, Ahmedabad",
       "cashout_lat": 23.04086,
       "cashout_lng": 72.57004,
-      "incident_timestamp": "2026-08-26T02:12:38.141254",
+      "cashout_timestamp": "2026-08-26T05:54:33.055338",
+      "incident_timestamp": "2026-08-26T08:03:19.581240",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7395,7 +7756,8 @@
       "cashout_location_text": "Saket, New Delhi",
       "cashout_lat": 28.5326,
       "cashout_lng": 77.20552,
-      "incident_timestamp": "2026-08-26T01:26:16.159438",
+      "cashout_timestamp": "2026-08-26T05:35:44.439611",
+      "incident_timestamp": "2026-08-26T07:16:57.599424",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7415,7 +7777,8 @@
       "cashout_location_text": "T Nagar, Chennai",
       "cashout_lat": 13.05166,
       "cashout_lng": 80.23914,
-      "incident_timestamp": "2026-08-25T15:37:59.611304",
+      "cashout_timestamp": "2026-08-26T03:07:36.457514",
+      "incident_timestamp": "2026-08-25T21:28:41.051290",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7435,7 +7798,8 @@
       "cashout_location_text": "Howrah, Kolkata",
       "cashout_lat": 22.60469,
       "cashout_lng": 88.25439,
-      "incident_timestamp": "2026-08-26T09:27:13.362652",
+      "cashout_timestamp": "2026-08-26T09:33:16.690772",
+      "incident_timestamp": "2026-08-26T15:17:54.802638",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7455,7 +7819,8 @@
       "cashout_location_text": "Connaught Place, New Delhi",
       "cashout_lat": 28.6298,
       "cashout_lng": 77.21091,
-      "incident_timestamp": "2026-08-25T14:31:38.573534",
+      "cashout_timestamp": "2026-08-25T23:51:05.963740",
+      "incident_timestamp": "2026-08-25T20:22:20.013520",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7475,7 +7840,8 @@
       "cashout_location_text": "Banjara Hills, Hyderabad",
       "cashout_lat": 17.42491,
       "cashout_lng": 78.43954,
-      "incident_timestamp": "2026-08-26T21:43:17.504627",
+      "cashout_timestamp": "2026-08-27T07:31:09.348140",
+      "incident_timestamp": "2026-08-27T03:33:58.944613",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7495,7 +7861,8 @@
       "cashout_location_text": "Jayanagar, Bengaluru",
       "cashout_lat": 12.92929,
       "cashout_lng": 77.60136,
-      "incident_timestamp": "2026-08-26T16:54:54.500539",
+      "cashout_timestamp": "2026-08-26T19:43:30.054504",
+      "incident_timestamp": "2026-08-26T22:45:35.940525",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7515,7 +7882,8 @@
       "cashout_location_text": "Dwarka, New Delhi",
       "cashout_lat": 28.59824,
       "cashout_lng": 77.04575,
-      "incident_timestamp": "2026-08-24T09:37:45.132481",
+      "cashout_timestamp": "2026-08-24T19:27:18.939811",
+      "incident_timestamp": "2026-08-24T15:28:26.572467",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7535,7 +7903,8 @@
       "cashout_location_text": "Dharampeth, Nagpur",
       "cashout_lat": 21.14587,
       "cashout_lng": 79.07614,
-      "incident_timestamp": "2026-08-26T16:58:32.292819",
+      "cashout_timestamp": "2026-08-26T18:52:44.294599",
+      "incident_timestamp": "2026-08-26T22:49:13.732805",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7555,7 +7924,8 @@
       "cashout_location_text": "Hinjewadi, Pune",
       "cashout_lat": 18.58271,
       "cashout_lng": 73.74848,
-      "incident_timestamp": "2026-08-27T08:07:54.333254",
+      "cashout_timestamp": "2026-08-27T18:07:51.072367",
+      "incident_timestamp": "2026-08-27T13:58:35.773240",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7573,7 +7943,8 @@
       "cashout_location_text": "Navrangpura, Ahmedabad",
       "cashout_lat": 23.04107,
       "cashout_lng": 72.56298,
-      "incident_timestamp": "2026-08-24T12:43:54.278987",
+      "cashout_timestamp": "2026-08-24T18:12:32.464625",
+      "incident_timestamp": "2026-08-24T18:34:35.718973",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7591,7 +7962,8 @@
       "cashout_location_text": "Rohini, New Delhi",
       "cashout_lat": 28.74156,
       "cashout_lng": 77.04852,
-      "incident_timestamp": "2026-08-25T09:09:51.819197",
+      "cashout_timestamp": "2026-08-25T16:26:29.031965",
+      "incident_timestamp": "2026-08-25T15:00:33.259183",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7611,7 +7983,8 @@
       "cashout_location_text": "Dwarka, New Delhi",
       "cashout_lat": 28.58408,
       "cashout_lng": 77.05441,
-      "incident_timestamp": "2026-08-27T06:02:33.628646",
+      "cashout_timestamp": "2026-08-27T14:09:11.694773",
+      "incident_timestamp": "2026-08-27T11:53:15.068632",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7631,7 +8004,8 @@
       "cashout_location_text": "Connaught Place, New Delhi",
       "cashout_lat": 28.62182,
       "cashout_lng": 77.2105,
-      "incident_timestamp": "2026-08-26T10:26:13.229161",
+      "cashout_timestamp": "2026-08-26T18:39:14.959280",
+      "incident_timestamp": "2026-08-26T16:16:54.669147",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7651,7 +8025,8 @@
       "cashout_location_text": "Andheri, Mumbai",
       "cashout_lat": 19.11564,
       "cashout_lng": 72.85609,
-      "incident_timestamp": "2026-08-27T05:58:38.949602",
+      "cashout_timestamp": "2026-08-27T14:49:13.260560",
+      "incident_timestamp": "2026-08-27T11:49:20.389588",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7671,7 +8046,8 @@
       "cashout_location_text": "Electronic City, Bengaluru",
       "cashout_lat": 12.84758,
       "cashout_lng": 77.66014,
-      "incident_timestamp": "2026-08-27T01:58:03.212080",
+      "cashout_timestamp": "2026-08-27T12:31:01.648899",
+      "incident_timestamp": "2026-08-27T07:48:44.652066",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7689,7 +8065,8 @@
       "cashout_location_text": "Navrangpura, Ahmedabad",
       "cashout_lat": 23.02955,
       "cashout_lng": 72.56295,
-      "incident_timestamp": "2026-08-26T20:36:09.645401",
+      "cashout_timestamp": "2026-08-27T00:20:56.631486",
+      "incident_timestamp": "2026-08-27T02:26:51.085387",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7707,7 +8084,8 @@
       "cashout_location_text": "Kurla, Mumbai",
       "cashout_lat": 19.07684,
       "cashout_lng": 72.88167,
-      "incident_timestamp": "2026-08-26T17:27:11.947875",
+      "cashout_timestamp": "2026-08-27T02:43:05.209836",
+      "incident_timestamp": "2026-08-26T23:17:53.387861",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7727,7 +8105,8 @@
       "cashout_location_text": "College Road, Nashik",
       "cashout_lat": 19.99631,
       "cashout_lng": 73.76602,
-      "incident_timestamp": "2026-08-24T17:47:17.313623",
+      "cashout_timestamp": "2026-08-24T23:57:53.846565",
+      "incident_timestamp": "2026-08-24T23:37:58.753609",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7747,7 +8126,8 @@
       "cashout_location_text": "Park Street, Kolkata",
       "cashout_lat": 22.55387,
       "cashout_lng": 88.36,
-      "incident_timestamp": "2026-08-26T01:15:46.401869",
+      "cashout_timestamp": "2026-08-26T06:27:56.937035",
+      "incident_timestamp": "2026-08-26T07:06:27.841855",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7767,7 +8147,8 @@
       "cashout_location_text": "Secunderabad, Hyderabad",
       "cashout_lat": 17.43046,
       "cashout_lng": 78.50764,
-      "incident_timestamp": "2026-08-25T01:33:56.839125",
+      "cashout_timestamp": "2026-08-25T02:38:11.455771",
+      "incident_timestamp": "2026-08-25T07:24:38.279111",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7787,7 +8168,8 @@
       "cashout_location_text": "Whitefield, Bengaluru",
       "cashout_lat": 12.97341,
       "cashout_lng": 77.7542,
-      "incident_timestamp": "2026-08-25T09:32:46.007183",
+      "cashout_timestamp": "2026-08-25T16:05:07.660535",
+      "incident_timestamp": "2026-08-25T15:23:27.447169",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7807,7 +8189,8 @@
       "cashout_location_text": "Wakad, Pune",
       "cashout_lat": 18.6073,
       "cashout_lng": 73.76399,
-      "incident_timestamp": "2026-08-24T13:09:41.226219",
+      "cashout_timestamp": "2026-08-24T19:56:46.644802",
+      "incident_timestamp": "2026-08-24T19:00:22.666205",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7827,7 +8210,8 @@
       "cashout_location_text": "Wakad, Pune",
       "cashout_lat": 18.59502,
       "cashout_lng": 73.76732,
-      "incident_timestamp": "2026-08-24T12:39:54.800083",
+      "cashout_timestamp": "2026-08-24T23:46:58.700774",
+      "incident_timestamp": "2026-08-24T18:30:36.240069",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7847,7 +8231,8 @@
       "cashout_location_text": "Karol Bagh, New Delhi",
       "cashout_lat": 28.65019,
       "cashout_lng": 77.19556,
-      "incident_timestamp": "2026-08-25T01:42:45.518286",
+      "cashout_timestamp": "2026-08-25T06:28:20.541149",
+      "incident_timestamp": "2026-08-25T07:33:26.958272",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7867,7 +8252,8 @@
       "cashout_location_text": "Dadar, Mumbai",
       "cashout_lat": 19.02188,
       "cashout_lng": 72.84172,
-      "incident_timestamp": "2026-08-25T10:04:27.580098",
+      "cashout_timestamp": "2026-08-25T14:02:49.815996",
+      "incident_timestamp": "2026-08-25T15:55:09.020084",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7887,7 +8273,8 @@
       "cashout_location_text": "Dwarka, New Delhi",
       "cashout_lat": 28.59617,
       "cashout_lng": 77.04179,
-      "incident_timestamp": "2026-08-26T10:24:37.711443",
+      "cashout_timestamp": "2026-08-26T21:03:53.147351",
+      "incident_timestamp": "2026-08-26T16:15:19.151429",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7907,7 +8294,8 @@
       "cashout_location_text": "Malad, Mumbai",
       "cashout_lat": 19.17954,
       "cashout_lng": 72.85088,
-      "incident_timestamp": "2026-08-24T22:10:33.757334",
+      "cashout_timestamp": "2026-08-25T02:28:34.923047",
+      "incident_timestamp": "2026-08-25T04:01:15.197320",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7925,7 +8313,8 @@
       "cashout_location_text": "Kothrud, Pune",
       "cashout_lat": 18.5047,
       "cashout_lng": 73.80275,
-      "incident_timestamp": "2026-08-27T00:56:13.918901",
+      "cashout_timestamp": "2026-08-27T06:38:31.139057",
+      "incident_timestamp": "2026-08-27T06:46:55.358887",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7943,7 +8332,8 @@
       "cashout_location_text": "Maninagar, Ahmedabad",
       "cashout_lat": 22.99913,
       "cashout_lng": 72.60519,
-      "incident_timestamp": "2026-08-24T15:58:39.652504",
+      "cashout_timestamp": "2026-08-25T01:43:38.111418",
+      "incident_timestamp": "2026-08-24T21:49:21.092490",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7963,7 +8353,8 @@
       "cashout_location_text": "Bopal, Ahmedabad",
       "cashout_lat": 23.02175,
       "cashout_lng": 72.46151,
-      "incident_timestamp": "2026-08-24T15:19:37.352287",
+      "cashout_timestamp": "2026-08-24T22:28:40.669205",
+      "incident_timestamp": "2026-08-24T21:10:18.792273",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -7983,7 +8374,8 @@
       "cashout_location_text": "Wakad, Pune",
       "cashout_lat": 18.6023,
       "cashout_lng": 73.76696,
-      "incident_timestamp": "2026-08-26T19:32:43.863646",
+      "cashout_timestamp": "2026-08-27T05:00:29.906745",
+      "incident_timestamp": "2026-08-27T01:23:25.303632",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8003,7 +8395,8 @@
       "cashout_location_text": "Rohini, New Delhi",
       "cashout_lat": 28.75474,
       "cashout_lng": 77.05611,
-      "incident_timestamp": "2026-08-25T02:01:07.063199",
+      "cashout_timestamp": "2026-08-25T03:55:49.580587",
+      "incident_timestamp": "2026-08-25T07:51:48.503185",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8023,7 +8416,8 @@
       "cashout_location_text": "Hitech City, Hyderabad",
       "cashout_lat": 17.44134,
       "cashout_lng": 78.37327,
-      "incident_timestamp": "2026-08-25T00:05:03.276276",
+      "cashout_timestamp": "2026-08-25T05:17:46.519416",
+      "incident_timestamp": "2026-08-25T05:55:44.716262",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8043,7 +8437,8 @@
       "cashout_location_text": "Connaught Place, New Delhi",
       "cashout_lat": 28.63527,
       "cashout_lng": 77.2249,
-      "incident_timestamp": "2026-08-26T12:39:53.145577",
+      "cashout_timestamp": "2026-08-26T13:46:31.266803",
+      "incident_timestamp": "2026-08-26T18:30:34.585563",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8063,7 +8458,8 @@
       "cashout_location_text": "Connaught Place, New Delhi",
       "cashout_lat": 28.62862,
       "cashout_lng": 77.21911,
-      "incident_timestamp": "2026-08-24T16:56:15.348971",
+      "cashout_timestamp": "2026-08-24T22:26:08.263051",
+      "incident_timestamp": "2026-08-24T22:46:56.788957",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8083,7 +8479,8 @@
       "cashout_location_text": "Electronic City, Bengaluru",
       "cashout_lat": 12.8409,
       "cashout_lng": 77.66193,
-      "incident_timestamp": "2026-08-24T15:34:51.097685",
+      "cashout_timestamp": "2026-08-24T19:29:36.939381",
+      "incident_timestamp": "2026-08-24T21:25:32.537671",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8103,7 +8500,8 @@
       "cashout_location_text": "Secunderabad, Hyderabad",
       "cashout_lat": 17.43114,
       "cashout_lng": 78.49663,
-      "incident_timestamp": "2026-08-27T01:33:47.502218",
+      "cashout_timestamp": "2026-08-27T13:18:54.958495",
+      "incident_timestamp": "2026-08-27T07:24:28.942204",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8123,7 +8521,8 @@
       "cashout_location_text": "Park Street, Kolkata",
       "cashout_lat": 22.56113,
       "cashout_lng": 88.35218,
-      "incident_timestamp": "2026-08-25T21:33:47.010678",
+      "cashout_timestamp": "2026-08-26T05:59:50.581994",
+      "incident_timestamp": "2026-08-26T03:24:28.450664",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8143,7 +8542,8 @@
       "cashout_location_text": "Andheri, Mumbai",
       "cashout_lat": 19.11577,
       "cashout_lng": 72.84443,
-      "incident_timestamp": "2026-08-26T21:02:22.209689",
+      "cashout_timestamp": "2026-08-27T06:59:20.905518",
+      "incident_timestamp": "2026-08-27T02:53:03.649675",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8163,7 +8563,8 @@
       "cashout_location_text": "Koramangala, Bengaluru",
       "cashout_lat": 12.9287,
       "cashout_lng": 77.61477,
-      "incident_timestamp": "2026-08-27T07:17:06.877062",
+      "cashout_timestamp": "2026-08-27T18:58:27.857044",
+      "incident_timestamp": "2026-08-27T13:07:48.317048",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8181,7 +8582,8 @@
       "cashout_location_text": "T Nagar, Chennai",
       "cashout_lat": 13.03268,
       "cashout_lng": 80.23536,
-      "incident_timestamp": "2026-08-24T17:58:52.290274",
+      "cashout_timestamp": "2026-08-25T03:29:37.163266",
+      "incident_timestamp": "2026-08-24T23:49:33.730260",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8199,7 +8601,8 @@
       "cashout_location_text": "Saket, New Delhi",
       "cashout_lat": 28.52902,
       "cashout_lng": 77.20742,
-      "incident_timestamp": "2026-08-25T21:49:43.293541",
+      "cashout_timestamp": "2026-08-26T07:19:48.018807",
+      "incident_timestamp": "2026-08-26T03:40:24.733527",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8219,7 +8622,8 @@
       "cashout_location_text": "College Road, Nashik",
       "cashout_lat": 20.01459,
       "cashout_lng": 73.76719,
-      "incident_timestamp": "2026-08-25T03:25:43.588370",
+      "cashout_timestamp": "2026-08-25T04:36:04.192914",
+      "incident_timestamp": "2026-08-25T09:16:25.028356",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8239,7 +8643,8 @@
       "cashout_location_text": "Whitefield, Bengaluru",
       "cashout_lat": 12.9787,
       "cashout_lng": 77.75323,
-      "incident_timestamp": "2026-08-27T01:58:12.047827",
+      "cashout_timestamp": "2026-08-27T12:54:37.022906",
+      "incident_timestamp": "2026-08-27T07:48:53.487813",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8259,7 +8664,8 @@
       "cashout_location_text": "Jayanagar, Bengaluru",
       "cashout_lat": 12.92059,
       "cashout_lng": 77.5895,
-      "incident_timestamp": "2026-08-25T02:24:18.805690",
+      "cashout_timestamp": "2026-08-25T07:56:24.975036",
+      "incident_timestamp": "2026-08-25T08:15:00.245676",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8279,7 +8685,8 @@
       "cashout_location_text": "Bopal, Ahmedabad",
       "cashout_lat": 23.02753,
       "cashout_lng": 72.46605,
-      "incident_timestamp": "2026-08-26T09:06:33.608469",
+      "cashout_timestamp": "2026-08-26T16:05:46.999637",
+      "incident_timestamp": "2026-08-26T14:57:15.048455",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8297,7 +8704,8 @@
       "cashout_location_text": "Vastrapur, Ahmedabad",
       "cashout_lat": 23.04298,
       "cashout_lng": 72.51941,
-      "incident_timestamp": "2026-08-25T15:00:16.787793",
+      "cashout_timestamp": "2026-08-26T02:31:30.158678",
+      "incident_timestamp": "2026-08-25T20:50:58.227779",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8317,7 +8725,8 @@
       "cashout_location_text": "Andheri, Mumbai",
       "cashout_lat": 19.11714,
       "cashout_lng": 72.847,
-      "incident_timestamp": "2026-08-25T22:35:35.558456",
+      "cashout_timestamp": "2026-08-26T04:11:28.822938",
+      "incident_timestamp": "2026-08-26T04:26:16.998442",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8337,7 +8746,8 @@
       "cashout_location_text": "Dadar, Mumbai",
       "cashout_lat": 19.01185,
       "cashout_lng": 72.84853,
-      "incident_timestamp": "2026-08-27T03:41:34.826217",
+      "cashout_timestamp": "2026-08-27T05:42:22.598962",
+      "incident_timestamp": "2026-08-27T09:32:16.266203",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8357,7 +8767,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.57275,
       "cashout_lng": 88.41674,
-      "incident_timestamp": "2026-08-24T10:03:41.150449",
+      "cashout_timestamp": "2026-08-24T19:27:45.515499",
+      "incident_timestamp": "2026-08-24T15:54:22.590435",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8375,7 +8786,8 @@
       "cashout_location_text": "Sitabuldi, Nagpur",
       "cashout_lat": 21.14792,
       "cashout_lng": 79.07827,
-      "incident_timestamp": "2026-08-25T18:39:15.507633",
+      "cashout_timestamp": "2026-08-26T03:13:26.266646",
+      "incident_timestamp": "2026-08-26T00:29:56.947619",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8395,7 +8807,8 @@
       "cashout_location_text": "Madhapur, Hyderabad",
       "cashout_lat": 17.45798,
       "cashout_lng": 78.38157,
-      "incident_timestamp": "2026-08-25T22:07:44.853014",
+      "cashout_timestamp": "2026-08-26T01:50:35.265297",
+      "incident_timestamp": "2026-08-26T03:58:26.293000",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8413,7 +8826,8 @@
       "cashout_location_text": "Vashi, Navi Mumbai",
       "cashout_lat": 19.07653,
       "cashout_lng": 72.99634,
-      "incident_timestamp": "2026-08-26T00:15:11.402792",
+      "cashout_timestamp": "2026-08-26T01:39:39.514458",
+      "incident_timestamp": "2026-08-26T06:05:52.842778",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8433,7 +8847,8 @@
       "cashout_location_text": "Kothrud, Pune",
       "cashout_lat": 18.49922,
       "cashout_lng": 73.81251,
-      "incident_timestamp": "2026-08-26T13:45:12.050290",
+      "cashout_timestamp": "2026-08-26T21:58:56.561786",
+      "incident_timestamp": "2026-08-26T19:35:53.490276",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8453,7 +8868,8 @@
       "cashout_location_text": "Guindy, Chennai",
       "cashout_lat": 12.99825,
       "cashout_lng": 80.22734,
-      "incident_timestamp": "2026-08-26T13:23:42.874821",
+      "cashout_timestamp": "2026-08-27T01:05:19.373399",
+      "incident_timestamp": "2026-08-26T19:14:24.314807",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8473,7 +8889,8 @@
       "cashout_location_text": "Wakad, Pune",
       "cashout_lat": 18.60522,
       "cashout_lng": 73.77248,
-      "incident_timestamp": "2026-08-26T14:36:04.711053",
+      "cashout_timestamp": "2026-08-26T15:47:53.079860",
+      "incident_timestamp": "2026-08-26T20:26:46.151039",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8493,7 +8910,8 @@
       "cashout_location_text": "Panchavati, Nashik",
       "cashout_lat": 20.02395,
       "cashout_lng": 73.78337,
-      "incident_timestamp": "2026-08-25T00:40:42.033299",
+      "cashout_timestamp": "2026-08-25T03:10:35.285376",
+      "incident_timestamp": "2026-08-25T06:31:23.473285",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8513,7 +8931,8 @@
       "cashout_location_text": "Nehru Place, New Delhi",
       "cashout_lat": 28.55041,
       "cashout_lng": 77.25552,
-      "incident_timestamp": "2026-08-25T05:54:43.043921",
+      "cashout_timestamp": "2026-08-25T16:51:16.426567",
+      "incident_timestamp": "2026-08-25T11:45:24.483907",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8531,7 +8950,8 @@
       "cashout_location_text": "Saket, New Delhi",
       "cashout_lat": 28.53134,
       "cashout_lng": 77.19891,
-      "incident_timestamp": "2026-08-24T13:10:37.518540",
+      "cashout_timestamp": "2026-08-24T13:12:26.363363",
+      "incident_timestamp": "2026-08-24T19:01:18.958526",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8551,7 +8971,8 @@
       "cashout_location_text": "Cidco, Aurangabad",
       "cashout_lat": 19.8691,
       "cashout_lng": 75.34025,
-      "incident_timestamp": "2026-08-27T05:13:05.934716",
+      "cashout_timestamp": "2026-08-27T14:50:12.169895",
+      "incident_timestamp": "2026-08-27T11:03:47.374702",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8569,7 +8990,8 @@
       "cashout_location_text": "Panchavati, Nashik",
       "cashout_lat": 20.0088,
       "cashout_lng": 73.78999,
-      "incident_timestamp": "2026-08-24T18:32:14.680323",
+      "cashout_timestamp": "2026-08-25T04:22:44.528491",
+      "incident_timestamp": "2026-08-25T00:22:56.120309",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8589,7 +9011,8 @@
       "cashout_location_text": "Madhapur, Hyderabad",
       "cashout_lat": 17.44926,
       "cashout_lng": 78.39953,
-      "incident_timestamp": "2026-08-26T17:10:26.380090",
+      "cashout_timestamp": "2026-08-26T21:54:57.581517",
+      "incident_timestamp": "2026-08-26T23:01:07.820076",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8609,7 +9032,8 @@
       "cashout_location_text": "Adyar, Chennai",
       "cashout_lat": 12.99253,
       "cashout_lng": 80.25278,
-      "incident_timestamp": "2026-08-24T14:24:52.087939",
+      "cashout_timestamp": "2026-08-24T19:05:37.102487",
+      "incident_timestamp": "2026-08-24T20:15:33.527925",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8629,7 +9053,8 @@
       "cashout_location_text": "Panvel, Navi Mumbai",
       "cashout_lat": 18.9807,
       "cashout_lng": 73.11962,
-      "incident_timestamp": "2026-08-24T21:55:34.744054",
+      "cashout_timestamp": "2026-08-25T09:25:15.790101",
+      "incident_timestamp": "2026-08-25T03:46:16.184040",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8649,7 +9074,8 @@
       "cashout_location_text": "Jayanagar, Bengaluru",
       "cashout_lat": 12.92861,
       "cashout_lng": 77.58575,
-      "incident_timestamp": "2026-08-25T14:42:33.587307",
+      "cashout_timestamp": "2026-08-25T20:40:18.077283",
+      "incident_timestamp": "2026-08-25T20:33:15.027293",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8669,7 +9095,8 @@
       "cashout_location_text": "Koramangala, Bengaluru",
       "cashout_lat": 12.92597,
       "cashout_lng": 77.61468,
-      "incident_timestamp": "2026-08-26T03:03:01.662570",
+      "cashout_timestamp": "2026-08-26T06:26:05.535570",
+      "incident_timestamp": "2026-08-26T08:53:43.102556",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8689,7 +9116,8 @@
       "cashout_location_text": "Cidco, Aurangabad",
       "cashout_lat": 19.87759,
       "cashout_lng": 75.3471,
-      "incident_timestamp": "2026-08-27T05:28:31.937922",
+      "cashout_timestamp": "2026-08-27T07:30:28.565785",
+      "incident_timestamp": "2026-08-27T11:19:13.377908",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8709,7 +9137,8 @@
       "cashout_location_text": "Electronic City, Bengaluru",
       "cashout_lat": 12.84542,
       "cashout_lng": 77.65982,
-      "incident_timestamp": "2026-08-24T18:12:27.708450",
+      "cashout_timestamp": "2026-08-24T23:30:50.774416",
+      "incident_timestamp": "2026-08-25T00:03:09.148436",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8729,7 +9158,8 @@
       "cashout_location_text": "Wakad, Pune",
       "cashout_lat": 18.58837,
       "cashout_lng": 73.76001,
-      "incident_timestamp": "2026-08-25T22:11:42.703981",
+      "cashout_timestamp": "2026-08-26T03:18:54.872903",
+      "incident_timestamp": "2026-08-26T04:02:24.143967",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8749,7 +9179,8 @@
       "cashout_location_text": "Satellite, Ahmedabad",
       "cashout_lat": 23.026,
       "cashout_lng": 72.50045,
-      "incident_timestamp": "2026-08-25T09:10:14.292683",
+      "cashout_timestamp": "2026-08-25T13:21:27.318321",
+      "incident_timestamp": "2026-08-25T15:00:55.732669",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8769,7 +9200,8 @@
       "cashout_location_text": "Vashi, Navi Mumbai",
       "cashout_lat": 19.08483,
       "cashout_lng": 72.98945,
-      "incident_timestamp": "2026-08-26T03:55:22.518004",
+      "cashout_timestamp": "2026-08-26T06:00:40.034126",
+      "incident_timestamp": "2026-08-26T09:46:03.957990",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8789,7 +9221,8 @@
       "cashout_location_text": "Panchavati, Nashik",
       "cashout_lat": 20.01258,
       "cashout_lng": 73.79692,
-      "incident_timestamp": "2026-08-26T02:03:03.083002",
+      "cashout_timestamp": "2026-08-26T03:40:53.529484",
+      "incident_timestamp": "2026-08-26T07:53:44.522988",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8809,7 +9242,8 @@
       "cashout_location_text": "Adyar, Chennai",
       "cashout_lat": 13.00158,
       "cashout_lng": 80.252,
-      "incident_timestamp": "2026-08-25T05:24:26.622100",
+      "cashout_timestamp": "2026-08-25T16:40:04.031966",
+      "incident_timestamp": "2026-08-25T11:15:08.062086",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8827,7 +9261,8 @@
       "cashout_location_text": "Kurla, Mumbai",
       "cashout_lat": 19.07823,
       "cashout_lng": 72.89117,
-      "incident_timestamp": "2026-08-26T22:25:41.680584",
+      "cashout_timestamp": "2026-08-27T08:44:01.390075",
+      "incident_timestamp": "2026-08-27T04:16:23.120570",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8847,7 +9282,8 @@
       "cashout_location_text": "Salt Lake, Kolkata",
       "cashout_lat": 22.58914,
       "cashout_lng": 88.41214,
-      "incident_timestamp": "2026-08-26T05:17:31.249109",
+      "cashout_timestamp": "2026-08-26T14:12:19.668656",
+      "incident_timestamp": "2026-08-26T11:08:12.689095",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8867,7 +9303,8 @@
       "cashout_location_text": "Jayanagar, Bengaluru",
       "cashout_lat": 12.93508,
       "cashout_lng": 77.59395,
-      "incident_timestamp": "2026-08-24T11:55:48.071158",
+      "cashout_timestamp": "2026-08-24T17:32:52.324775",
+      "incident_timestamp": "2026-08-24T17:46:29.511144",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8887,7 +9324,8 @@
       "cashout_location_text": "Sitabuldi, Nagpur",
       "cashout_lat": 21.13748,
       "cashout_lng": 79.08508,
-      "incident_timestamp": "2026-08-24T17:01:02.005288",
+      "cashout_timestamp": "2026-08-25T01:49:34.702722",
+      "incident_timestamp": "2026-08-24T22:51:43.445274",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8907,7 +9345,8 @@
       "cashout_location_text": "Navrangpura, Ahmedabad",
       "cashout_lat": 23.03308,
       "cashout_lng": 72.56354,
-      "incident_timestamp": "2026-08-25T04:18:56.763952",
+      "cashout_timestamp": "2026-08-25T14:55:10.441641",
+      "incident_timestamp": "2026-08-25T10:09:38.203938",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8927,7 +9366,8 @@
       "cashout_location_text": "Connaught Place, New Delhi",
       "cashout_lat": 28.6267,
       "cashout_lng": 77.21098,
-      "incident_timestamp": "2026-08-25T18:47:19.721101",
+      "cashout_timestamp": "2026-08-26T00:56:00.910393",
+      "incident_timestamp": "2026-08-26T00:38:01.161087",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8947,7 +9387,8 @@
       "cashout_location_text": "Viman Nagar, Pune",
       "cashout_lat": 18.56069,
       "cashout_lng": 73.9201,
-      "incident_timestamp": "2026-08-25T17:15:05.276098",
+      "cashout_timestamp": "2026-08-25T21:58:52.792725",
+      "incident_timestamp": "2026-08-25T23:05:46.716084",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8967,7 +9408,8 @@
       "cashout_location_text": "Sitabuldi, Nagpur",
       "cashout_lat": 21.14416,
       "cashout_lng": 79.08403,
-      "incident_timestamp": "2026-08-25T00:18:15.581873",
+      "cashout_timestamp": "2026-08-25T00:33:57.237226",
+      "incident_timestamp": "2026-08-25T06:08:57.021859",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -8987,7 +9429,8 @@
       "cashout_location_text": "Kurla, Mumbai",
       "cashout_lat": 19.08116,
       "cashout_lng": 72.89181,
-      "incident_timestamp": "2026-08-26T03:27:13.692081",
+      "cashout_timestamp": "2026-08-26T07:07:18.303760",
+      "incident_timestamp": "2026-08-26T09:17:55.132067",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -9007,7 +9450,8 @@
       "cashout_location_text": "Viman Nagar, Pune",
       "cashout_lat": 18.55998,
       "cashout_lng": 73.92352,
-      "incident_timestamp": "2026-08-25T08:50:06.800308",
+      "cashout_timestamp": "2026-08-25T19:11:20.179719",
+      "incident_timestamp": "2026-08-25T14:40:48.240294",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -9027,7 +9471,8 @@
       "cashout_location_text": "Velachery, Chennai",
       "cashout_lat": 12.97877,
       "cashout_lng": 80.21175,
-      "incident_timestamp": "2026-08-24T14:59:19.978496",
+      "cashout_timestamp": "2026-08-24T21:26:15.457583",
+      "incident_timestamp": "2026-08-24T20:50:01.418482",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -9045,7 +9490,8 @@
       "cashout_location_text": "Vashi, Navi Mumbai",
       "cashout_lat": 19.0688,
       "cashout_lng": 73.00283,
-      "incident_timestamp": "2026-08-26T11:59:02.980814",
+      "cashout_timestamp": "2026-08-26T20:18:56.625038",
+      "incident_timestamp": "2026-08-26T17:49:44.420800",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -9065,7 +9511,8 @@
       "cashout_location_text": "Madhapur, Hyderabad",
       "cashout_lat": 17.44086,
       "cashout_lng": 78.39344,
-      "incident_timestamp": "2026-08-24T19:16:24.250013",
+      "cashout_timestamp": "2026-08-25T00:35:59.368638",
+      "incident_timestamp": "2026-08-25T01:07:05.689999",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -9085,7 +9532,8 @@
       "cashout_location_text": "Nerul, Navi Mumbai",
       "cashout_lat": 19.03793,
       "cashout_lng": 73.01823,
-      "incident_timestamp": "2026-08-25T03:15:35.792108",
+      "cashout_timestamp": "2026-08-25T08:33:43.882921",
+      "incident_timestamp": "2026-08-25T09:06:17.232094",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -9103,7 +9551,8 @@
       "cashout_location_text": "Connaught Place, New Delhi",
       "cashout_lat": 28.64031,
       "cashout_lng": 77.21096,
-      "incident_timestamp": "2026-08-24T18:05:32.090400",
+      "cashout_timestamp": "2026-08-24T19:15:09.794009",
+      "incident_timestamp": "2026-08-24T23:56:13.530386",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"
@@ -9123,7 +9572,8 @@
       "cashout_location_text": "Kurla, Mumbai",
       "cashout_lat": 19.06465,
       "cashout_lng": 72.88191,
-      "incident_timestamp": "2026-08-26T08:18:20.266883",
+      "cashout_timestamp": "2026-08-26T09:00:15.253668",
+      "incident_timestamp": "2026-08-26T14:09:01.706869",
       "narrative_summary": "",
       "is_synthetic": true,
       "_gen_tag": "singleton"

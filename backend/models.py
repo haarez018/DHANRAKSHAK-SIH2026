@@ -38,6 +38,9 @@ class ExtractedComplaint(SQLModel, table=True):
     cashout_location_text: Optional[str] = None
     cashout_lat: Optional[float] = None
     cashout_lng: Optional[float] = None
+    # Modeled mule cash-out time (characteristic hour-of-day band); separate from
+    # incident_timestamp so activity recency is unaffected. Feeds the forecast.
+    cashout_timestamp: Optional[datetime] = None
     incident_timestamp: Optional[datetime] = None
     narrative_summary: str = ""
     # §2 constraint: all demo records must be flagged synthetic.

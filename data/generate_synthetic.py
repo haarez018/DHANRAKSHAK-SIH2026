@@ -26,6 +26,7 @@ import sys
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
 from pathlib import Path
+from typing import Optional
 
 DATA_DIR = Path(__file__).parent
 GEO_PATH = DATA_DIR / "india_geo.json"
@@ -153,6 +154,11 @@ class ClusterSpec:
     # view tells a genuinely different story from the victim-activity view.
     cashout_area: str = ""
     cashout_city: str = ""
+    # Characteristic hour-of-day band this ring tends to cash out in. A MODELLING
+    # ASSUMPTION (rings operate on daily rhythms: post-banking-hours, pre-dawn
+    # before monitoring, etc.), not observed withdrawal times — it feeds the
+    # forecast's temporal component. Different rings -> different windows.
+    cashout_hour: Optional[int] = None
 
 
 @dataclass
@@ -202,7 +208,8 @@ def _make_complaint(
     cid: int, patterns: dict, geo: dict, rng: random.Random,
     fraud_type: str, area: str, city: str, mules: list[str],
     amount_value: int, ts: datetime, jitter: float, tag: str,
-    cashout_area: str = "", cashout_city: str = "",
+    cashout_area: str = "", cashout_city: str = "", cashout_hour: Optional[int] = None,
+    ts_rng: Optional[random.Random] = None,
 ) -> dict:
     template = rng.choice(patterns["patterns"][fraud_type])
     text = _fill_template(template, patterns, rng, amount_value, mules, area, city)
@@ -222,6 +229,20 @@ def _make_complaint(
     co_lat += rng.uniform(-0.01, 0.01)
     co_lng += rng.uniform(-0.01, 0.01)
 
+    # Cash-out TIMESTAMP (separate from incident_timestamp so activity recency is
+    # untouched). Rings cash out in a characteristic hour-of-day band (a daily-
+    # rhythm modelling assumption); others scatter. Kept on the incident date so
+    # the cash-out age stays plausible relative to the report.
+    # IMPORTANT: these draws use a SEPARATE rng so the main stream — and thus every
+    # activity-relevant field (singleton placement etc.) — is byte-identical to
+    # before this feature, keeping the verified activity rankings unchanged.
+    trng = ts_rng or rng
+    if cashout_hour is not None:
+        h = int(round(trng.gauss(cashout_hour, 0.8))) % 24
+        co_ts = ts.replace(hour=h, minute=trng.randint(0, 59), second=0, microsecond=0)
+    else:
+        co_ts = ts + timedelta(hours=trng.uniform(-6, 6))
+
     return {
         "id": cid,
         "raw_text": text,
@@ -236,6 +257,7 @@ def _make_complaint(
         "cashout_location_text": f"{co_area}, {co_city}",
         "cashout_lat": round(co_lat, 5),
         "cashout_lng": round(co_lng, 5),
+        "cashout_timestamp": co_ts.isoformat(),
         "incident_timestamp": ts.isoformat(),
         "narrative_summary": "",
         "is_synthetic": True,
@@ -245,6 +267,9 @@ def _make_complaint(
 
 def generate(n_total: int = 450, seed: int = 42) -> GenResult:
     rng = random.Random(seed)
+    # Dedicated RNG for cash-out timestamp draws so the MAIN stream (and every
+    # activity-relevant field) stays identical to before this feature.
+    ts_rng = random.Random(seed + 4242)
     geo = json.loads(GEO_PATH.read_text(encoding="utf-8"))
     patterns = json.loads(PATTERNS_PATH.read_text(encoding="utf-8"))
     now = datetime.now()
@@ -280,28 +305,28 @@ def generate(n_total: int = 450, seed: int = 42) -> GenResult:
             fraud_type="digital_arrest", area="Andheri", city="Mumbai",
             mules=chain_mules["A_large_stale"], n=26,
             recency_hours=(46.0, 71.0), jitter=0.012,
-            cashout_area="Karol Bagh", cashout_city="New Delhi",
+            cashout_area="Karol Bagh", cashout_city="New Delhi", cashout_hour=15,
         ),
         ClusterSpec(
             name="B_small_hot", character="small but red-hot / recent",
             fraud_type="fake_trading_app", area="Hinjewadi", city="Pune",
             mules=chain_mules["B_small_hot"], n=9,
             recency_hours=(0.5, 6.0), jitter=0.006,
-            cashout_area="Salt Lake", cashout_city="Kolkata",
+            cashout_area="Salt Lake", cashout_city="Kolkata", cashout_hour=7,
         ),
         ClusterSpec(
             name="C_medium_diffuse", character="medium, diffuse, spread in time",
             fraud_type="otp_scam", area="Thane", city="Thane",
             mules=chain_mules["C_medium_diffuse"], n=18,
             recency_hours=(2.0, 70.0), jitter=0.03,
-            cashout_area="Gachibowli", cashout_city="Hyderabad",
+            cashout_area="Gachibowli", cashout_city="Hyderabad", cashout_hour=22,
         ),
         ClusterSpec(
             name="G_mumbai_medium", character="medium (2nd Mumbai chain for metro depth)",
             fraud_type="upi_fraud", area="Borivali", city="Mumbai",
             mules=chain_mules["G_mumbai_medium"], n=12,
             recency_hours=(5.0, 60.0), jitter=0.012,
-            cashout_area="Gachibowli", cashout_city="Hyderabad",
+            cashout_area="Gachibowli", cashout_city="Hyderabad", cashout_hour=11,
         ),
         # --- Delhi ---
         ClusterSpec(
@@ -309,7 +334,7 @@ def generate(n_total: int = 450, seed: int = 42) -> GenResult:
             fraud_type="digital_arrest", area="Connaught Place", city="New Delhi",
             mules=chain_mules["D_delhi_hot"], n=11,
             recency_hours=(0.5, 8.0), jitter=0.01,
-            cashout_area="Salt Lake", cashout_city="Kolkata",
+            cashout_area="Salt Lake", cashout_city="Kolkata", cashout_hour=20,
         ),
         # --- Karnataka ---
         ClusterSpec(
@@ -317,7 +342,7 @@ def generate(n_total: int = 450, seed: int = 42) -> GenResult:
             fraud_type="investment_scam", area="Koramangala", city="Bengaluru",
             mules=chain_mules["E_blr_medium"], n=15,
             recency_hours=(3.0, 55.0), jitter=0.02,
-            cashout_area="Karol Bagh", cashout_city="New Delhi",
+            cashout_area="Karol Bagh", cashout_city="New Delhi", cashout_hour=2,
         ),
         # --- Telangana ---
         ClusterSpec(
@@ -325,7 +350,7 @@ def generate(n_total: int = 450, seed: int = 42) -> GenResult:
             fraud_type="kyc_fraud", area="Hitech City", city="Hyderabad",
             mules=chain_mules["F_hyd_hot"], n=8,
             recency_hours=(0.5, 5.0), jitter=0.008,
-            cashout_area="Salt Lake", cashout_city="Kolkata",
+            cashout_area="Salt Lake", cashout_city="Kolkata", cashout_hour=16,
         ),
     ]
 
@@ -350,6 +375,7 @@ def generate(n_total: int = 450, seed: int = 42) -> GenResult:
                     cid, patterns, geo, rng, spec.fraud_type, spec.area,
                     spec.city, mules, amt, ts, spec.jitter, tag=f"chain:{spec.name}",
                     cashout_area=spec.cashout_area, cashout_city=spec.cashout_city,
+                    cashout_hour=spec.cashout_hour, ts_rng=ts_rng,
                 )
             )
             cid += 1
@@ -378,7 +404,7 @@ def generate(n_total: int = 450, seed: int = 42) -> GenResult:
                 amt = _amt(rng, 20000, 300000)
                 rec = _make_complaint(
                     cid, patterns, geo, rng, ftype, area, city, [mid],
-                    amt, ts, 0.01, tag="decoy",
+                    amt, ts, 0.01, tag="decoy", ts_rng=ts_rng,
                 )
                 result.complaints.append(rec)
                 decoy_records.append(rec["id"])
@@ -402,7 +428,7 @@ def generate(n_total: int = 450, seed: int = 42) -> GenResult:
             rec = _make_complaint(
                 cid, patterns, geo, rng, ftype, area, city,
                 [_unique_mule(rng, used_mules)],
-                amt, ts, 0.012, tag="same_area_noise",
+                amt, ts, 0.012, tag="same_area_noise", ts_rng=ts_rng,
             )
             result.complaints.append(rec)
             same_area_noise.append(rec["id"])
@@ -421,7 +447,7 @@ def generate(n_total: int = 450, seed: int = 42) -> GenResult:
         amt = _amt(rng, 10000, 800000)
         rec = _make_complaint(
             cid, patterns, geo, rng, ftype, area, city, mules, amt, ts,
-            0.02, tag="singleton",
+            0.02, tag="singleton", ts_rng=ts_rng,
         )
         result.complaints.append(rec)
         singleton_ids.append(rec["id"])
