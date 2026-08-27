@@ -9,6 +9,7 @@ from __future__ import annotations
 import hashlib
 import json
 import logging
+import time
 from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Optional
@@ -34,6 +35,60 @@ SYNTHETIC_PATH = Path("data/synthetic_complaints.json")
 
 # In-process cache of the most recent /analyze result.
 _analysis: dict = {"clusters": [], "chains": [], "params": {}, "unlocated_ids": []}
+
+# Live-feed streaming state: a server-side queue of synthetic complaints played
+# one at a time to demonstrate real-time ingestion.
+_stream: dict = {"queue": [], "index": 0}
+
+
+def _row_from_dict(r: dict) -> ExtractedComplaint:
+    """Build an ExtractedComplaint row from a synthetic-complaint dict."""
+    amount = r.get("amount")
+    narrative = r.get("narrative_summary") or ""
+    return ExtractedComplaint(
+        raw_text=r.get("raw_text", ""),
+        amount=amount,
+        currency=r.get("currency", "INR"),
+        fraud_type=r.get("fraud_type", "other"),
+        mule_identifiers=list(r.get("mule_identifiers", []) or []),
+        victim_location_text=r.get("victim_location_text"),
+        victim_lat=r.get("victim_lat"),
+        victim_lng=r.get("victim_lng"),
+        cashout_location_text=r.get("cashout_location_text"),
+        cashout_lat=r.get("cashout_lat"),
+        cashout_lng=r.get("cashout_lng"),
+        incident_timestamp=_parse_ts(r.get("incident_timestamp")),
+        narrative_summary=narrative,
+        is_synthetic=bool(r.get("is_synthetic", True)),
+        flags=compute_flags(amount, narrative),
+    )
+
+
+def _recompute(session: Session):
+    """Full pipeline recompute over ALL stored complaints; refresh the cache.
+    Returns (complaints, chains, scored, cashout). Full recompute is honest and
+    fast enough at this scale (measured sub-second) — we report the real time."""
+    complaints = _all_complaints(session)
+    chains = find_chains(complaints, min_size=2)
+    scored = score_clusters(complaints)
+    cashout = predict_cashout(complaints, chains=chains)
+    _analysis.update(
+        {
+            "clusters": scored["clusters"],
+            "chains": [c.to_dict() for c in chains],
+            "unlocated_ids": scored["unlocated_ids"],
+            "params": scored["params"],
+            "filters": {},
+        }
+    )
+    return complaints, chains, scored, cashout
+
+
+def _chain_containing(chains, complaint_id):
+    for ch in chains:
+        if complaint_id in ch.complaint_ids:
+            return ch
+    return None
 
 
 def _warm_sklearn() -> None:
@@ -253,6 +308,112 @@ def analyze(
         "count": len(complaints),
         "total_before_filter": len(all_complaints),
         "filters": active,
+    }
+
+
+class OneComplaintIn(BaseModel):
+    text: Optional[str] = None          # raw complaint -> LLM extraction
+    complaint: Optional[dict] = None    # pre-extracted synthetic complaint dict
+
+
+def _ingest_one_and_measure(row: ExtractedComplaint, extract_ms: float = 0.0) -> dict:
+    """Insert ONE complaint, recompute the whole pipeline, measure the real
+    actionable lag (receipt -> updated prediction). Returns the update + lag."""
+    t0 = time.perf_counter()
+    with Session(engine) as session:
+        session.add(row)
+        session.commit()
+        session.refresh(row)
+        new_id = row.id
+        complaints, chains, scored, cashout = _recompute(session)
+    lag_ms = (time.perf_counter() - t0) * 1000.0
+
+    joined = _chain_containing(chains, new_id)
+    joined_ring = None
+    if joined is not None and joined.member_count > 1:
+        joined_ring = {
+            "chain_id": joined.chain_id,
+            "member_count": joined.member_count,
+            "shared_identifiers": joined.shared_identifiers,
+            "total_amount": joined.total_amount,
+        }
+    return {
+        "complaint_id": new_id,
+        "victim_location_text": row.victim_location_text,
+        "fraud_type": getattr(row.fraud_type, "value", row.fraud_type),
+        "mule_identifiers": row.mule_identifiers,
+        "joined_ring": joined_ring,
+        # honest, measured processing time — NOT fabricated
+        "lag_ms": round(lag_ms, 1),
+        "extract_ms": round(extract_ms, 1),
+        "full_recompute": True,
+        "total_complaints": len(complaints),
+        "clusters": scored["clusters"],
+        "cashout": cashout,
+    }
+
+
+@app.post("/ingest/one")
+def ingest_one(body: OneComplaintIn) -> dict:
+    """Real-time path: one complaint in -> extraction (if raw) -> re-link,
+    re-cluster, re-score, re-predict -> updated map + measured actionable lag."""
+    if body.complaint:
+        row = _row_from_dict(body.complaint)
+        return _ingest_one_and_measure(row)
+    if body.text:
+        from backend.llm import get_extractor
+
+        te = time.perf_counter()
+        extracted = get_extractor().extract(body.text)
+        extract_ms = (time.perf_counter() - te) * 1000.0
+        extracted.flags = compute_flags(extracted.amount, extracted.narrative_summary or "")
+        return _ingest_one_and_measure(extracted, extract_ms=extract_ms)
+    raise HTTPException(status_code=400, detail="provide 'text' or 'complaint'")
+
+
+@app.post("/stream/init")
+def stream_init(shuffle: bool = True) -> dict:
+    """Prepare the live feed: clear the DB and queue the synthetic complaints to
+    be played one at a time. Shuffled by default so rings assemble progressively
+    rather than in perfect blocks."""
+    if not SYNTHETIC_PATH.exists():
+        raise HTTPException(status_code=404, detail=f"{SYNTHETIC_PATH} not found")
+    rows = json.loads(SYNTHETIC_PATH.read_text(encoding="utf-8")).get("complaints", [])
+    rows = list(rows)
+    if shuffle:
+        import random
+
+        random.Random(7).shuffle(rows)
+    with Session(engine) as session:
+        session.exec(delete(ExtractedComplaint))
+        session.commit()
+    _stream["queue"] = rows
+    _stream["index"] = 0
+    _analysis.update({"clusters": [], "chains": [], "unlocated_ids": [], "params": {}, "filters": {}})
+    return {"queued": len(rows), "index": 0}
+
+
+@app.post("/stream/next")
+def stream_next() -> dict:
+    """Play the next queued complaint through the real-time path."""
+    q, i = _stream["queue"], _stream["index"]
+    if i >= len(q):
+        return {"done": True, "index": i, "total": len(q)}
+    row = _row_from_dict(q[i])
+    result = _ingest_one_and_measure(row)
+    _stream["index"] += 1
+    result["done"] = False
+    result["index"] = _stream["index"]
+    result["total"] = len(q)
+    return result
+
+
+@app.get("/stream/status")
+def stream_status() -> dict:
+    return {
+        "index": _stream["index"],
+        "total": len(_stream["queue"]),
+        "done": _stream["index"] >= len(_stream["queue"]),
     }
 
 

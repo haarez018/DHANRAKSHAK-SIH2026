@@ -33,6 +33,11 @@ export const api = {
   ingestSynthetic: () => req("/ingest/synthetic", { method: "POST" }),
   analyze: (filters) => req(`/analyze${qs(filters)}`, { method: "POST" }),
   predictCashout: (filters) => req(`/predict-cashout${qs(filters)}`, { method: "POST" }),
+  ingestOne: (complaint) =>
+    req("/ingest/one", { method: "POST", body: JSON.stringify({ complaint }) }),
+  streamInit: () => req("/stream/init", { method: "POST" }),
+  streamNext: () => req("/stream/next", { method: "POST" }),
+  streamStatus: () => req("/stream/status"),
   filterOptions: () => req("/filter-options"),
   clusters: () => req("/clusters"),
   brief: (id) => req(`/clusters/${id}/brief`),

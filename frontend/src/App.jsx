@@ -7,6 +7,7 @@ import BriefModal from "./components/BriefModal.jsx";
 import LedgerModal from "./components/LedgerModal.jsx";
 import FilterBar from "./components/FilterBar.jsx";
 import CashoutPanel from "./components/CashoutPanel.jsx";
+import LiveFeed from "./components/LiveFeed.jsx";
 import { riskColor } from "./risk.js";
 
 const NO_FILTERS = { fraud_type: "all", time_window: "all", state: "all", city: "all" };
@@ -79,6 +80,24 @@ export default function App() {
     setFilters(NO_FILTERS);
     if (loaded) refresh(NO_FILTERS, view, "Recomputing…");
   }, [loaded, view, refresh]);
+
+  const onStreamStart = useCallback(() => {
+    setFilters(NO_FILTERS);
+    setLoaded(true);
+    setSelectedId(null);
+    setClusters([]);
+    setCashout(null);
+  }, []);
+
+  const onStreamUpdate = useCallback(
+    (r) => {
+      setClusters(r.clusters || []);
+      setCashout(r.cashout || null);
+      setCount(r.total_complaints || 0);
+      setTotalBefore(r.total_complaints || 0);
+    },
+    []
+  );
 
   const switchView = useCallback(
     (v) => {
@@ -175,6 +194,11 @@ export default function App() {
           onReset={reset}
           onSubmit={submitComplaint}
           hasData={loaded}
+        />
+        <LiveFeed
+          onUpdate={onStreamUpdate}
+          onStart={onStreamStart}
+          disabled={status?.kind === "busy"}
         />
         {view === "cashout" ? (
           <CashoutPanel cashout={cashout} />
