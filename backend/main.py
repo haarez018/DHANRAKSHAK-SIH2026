@@ -21,6 +21,7 @@ from sqlmodel import Session, delete, select
 from backend.db import engine, init_db
 from backend.engine.brief import generate_brief
 from backend.engine.flags import compute_flags
+from backend.engine.filters import apply_filters, filter_summary
 from backend.engine.ledger import append_brief_block, load_chain, verify_chain
 from backend.engine.linking import _parse_ts, find_chains
 from backend.engine.scoring import score_clusters
@@ -190,14 +191,44 @@ def ingest_synthetic() -> dict:
 
 
 @app.post("/analyze")
-def analyze() -> dict:
+def analyze(
+    fraud_type: Optional[str] = None,
+    time_window: Optional[str] = None,
+    state: Optional[str] = None,
+    city: Optional[str] = None,
+) -> dict:
+    """Run linking + scoring, optionally on a FILTERED subset (PS deliverable b).
+
+    HONEST RECOMPUTE: filters select a subset of complaints FIRST, then linking
+    and scoring run on exactly that subset. Clusters, activity scores, durations
+    and chains all reflect only the complaints that pass the filter — this is not
+    a display-only mask over full-dataset results. Change a filter and a
+    cluster's score changes with it. Filters are composable.
+    """
     with Session(engine) as session:
-        complaints = _all_complaints(session)
+        all_complaints = _all_complaints(session)
+
+    active = filter_summary(fraud_type, time_window, state, city)
+    complaints = apply_filters(
+        all_complaints,
+        fraud_type=fraud_type,
+        time_window=time_window,
+        state=state,
+        city=city,
+    )
 
     if not complaints:
-        _analysis.update({"clusters": [], "chains": [], "unlocated_ids": [], "params": {}})
-        return {"clusters": [], "chains": [], "count": 0}
+        # Honest empty result when a filter combo matches too little to cluster.
+        _analysis.update(
+            {"clusters": [], "chains": [], "unlocated_ids": [], "params": {},
+             "filters": active}
+        )
+        return {
+            "clusters": [], "chains": [], "count": 0,
+            "total_before_filter": len(all_complaints), "filters": active,
+        }
 
+    # Recompute the whole pipeline on the filtered subset.
     chains = find_chains(complaints, min_size=2)
     scored = score_clusters(complaints)
 
@@ -207,6 +238,7 @@ def analyze() -> dict:
             "chains": [c.to_dict() for c in chains],
             "unlocated_ids": scored["unlocated_ids"],
             "params": scored["params"],
+            "filters": active,
         }
     )
     return {
@@ -215,12 +247,39 @@ def analyze() -> dict:
         "params": scored["params"],
         "unlocated_ids": scored["unlocated_ids"],
         "count": len(complaints),
+        "total_before_filter": len(all_complaints),
+        "filters": active,
+    }
+
+
+@app.get("/filter-options")
+def filter_options() -> dict:
+    """Options to populate the drill-down filter controls (fraud types, time
+    windows, and states/cities present in the geo reference)."""
+    import json as _json
+    from pathlib import Path as _Path
+
+    from backend.models import FraudType
+
+    geo = _json.loads(_Path("data/india_geo.json").read_text(encoding="utf-8"))
+    states: dict[str, set] = {}
+    for row in geo.get("areas", []):
+        states.setdefault(row.get("state", "Unknown"), set()).add(row["city"])
+    return {
+        "fraud_types": [t.value for t in FraudType],
+        "time_windows": ["6h", "24h", "48h", "72h", "all"],
+        "states": sorted(states.keys()),
+        "cities_by_state": {s: sorted(c) for s, c in sorted(states.items())},
     }
 
 
 @app.get("/clusters")
 def get_clusters() -> dict:
-    return {"clusters": _analysis["clusters"], "params": _analysis.get("params", {})}
+    return {
+        "clusters": _analysis["clusters"],
+        "params": _analysis.get("params", {}),
+        "filters": _analysis.get("filters", {}),
+    }
 
 
 @app.get("/clusters/{cluster_id}/brief")

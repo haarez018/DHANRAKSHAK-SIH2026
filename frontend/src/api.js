@@ -19,10 +19,20 @@ async function req(path, options = {}) {
   return res.json();
 }
 
+function qs(filters) {
+  const p = new URLSearchParams();
+  for (const [k, v] of Object.entries(filters || {})) {
+    if (v && v !== "all") p.set(k, v);
+  }
+  const s = p.toString();
+  return s ? `?${s}` : "";
+}
+
 export const api = {
   health: () => req("/health"),
   ingestSynthetic: () => req("/ingest/synthetic", { method: "POST" }),
-  analyze: () => req("/analyze", { method: "POST" }),
+  analyze: (filters) => req(`/analyze${qs(filters)}`, { method: "POST" }),
+  filterOptions: () => req("/filter-options"),
   clusters: () => req("/clusters"),
   brief: (id) => req(`/clusters/${id}/brief`),
   reset: () => req("/reset", { method: "POST" }),

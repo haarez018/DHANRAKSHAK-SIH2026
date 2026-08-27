@@ -5,7 +5,10 @@ import ComplaintInput from "./components/ComplaintInput.jsx";
 import ChainPanel from "./components/ChainPanel.jsx";
 import BriefModal from "./components/BriefModal.jsx";
 import LedgerModal from "./components/LedgerModal.jsx";
+import FilterBar from "./components/FilterBar.jsx";
 import { riskColor } from "./risk.js";
+
+const NO_FILTERS = { fraud_type: "all", time_window: "all", state: "all", city: "all" };
 
 export default function App() {
   const [clusters, setClusters] = useState([]);
@@ -15,18 +18,27 @@ export default function App() {
   const [ledgerOpen, setLedgerOpen] = useState(false);
   const [status, setStatus] = useState(null); // {kind, msg}
   const [count, setCount] = useState(0);
+  const [totalBefore, setTotalBefore] = useState(0);
+  const [loaded, setLoaded] = useState(false);
+  const [filters, setFilters] = useState(NO_FILTERS);
+  const [options, setOptions] = useState(null);
 
   const selected = clusters.find((c) => c.cluster_id === selectedId) || null;
+  const filtersActive =
+    filters.fraud_type !== "all" || filters.time_window !== "all" || filters.state !== "all";
 
-  const loadDemo = useCallback(async () => {
-    setStatus({ kind: "busy", msg: "Ingesting synthetic complaints…" });
+  useEffect(() => {
+    api.filterOptions().then(setOptions).catch(() => {});
+  }, []);
+
+  const runAnalyze = useCallback(async (f, busyMsg) => {
+    setStatus({ kind: "busy", msg: busyMsg || "Analyzing…" });
     try {
-      const ing = await api.ingestSynthetic();
-      setStatus({ kind: "busy", msg: `Analyzing ${ing.ingested} complaints…` });
-      const res = await api.analyze();
+      const res = await api.analyze(f);
       setClusters(res.clusters);
       setChains(res.chains);
       setCount(res.count);
+      setTotalBefore(res.total_before_filter ?? res.count);
       setSelectedId(null);
       setStatus(null);
     } catch (e) {
@@ -34,18 +46,30 @@ export default function App() {
     }
   }, []);
 
-  const reanalyze = useCallback(async () => {
-    setStatus({ kind: "busy", msg: "Analyzing…" });
+  const loadDemo = useCallback(async () => {
+    setStatus({ kind: "busy", msg: "Ingesting synthetic complaints…" });
     try {
-      const res = await api.analyze();
-      setClusters(res.clusters);
-      setChains(res.chains);
-      setCount(res.count);
-      setStatus(null);
+      const ing = await api.ingestSynthetic();
+      setFilters(NO_FILTERS);
+      setLoaded(true);
+      await runAnalyze(NO_FILTERS, `Analyzing ${ing.ingested} complaints…`);
     } catch (e) {
       setStatus({ kind: "error", msg: e.message });
     }
-  }, []);
+  }, [runAnalyze]);
+
+  const onFilterChange = useCallback(
+    (next) => {
+      setFilters(next);
+      if (loaded) runAnalyze(next, "Recomputing on filtered subset…");
+    },
+    [loaded, runAnalyze]
+  );
+
+  const clearFilters = useCallback(() => {
+    setFilters(NO_FILTERS);
+    if (loaded) runAnalyze(NO_FILTERS, "Recomputing…");
+  }, [loaded, runAnalyze]);
 
   const reset = useCallback(async () => {
     setStatus({ kind: "busy", msg: "Resetting…" });
@@ -54,6 +78,9 @@ export default function App() {
       setClusters([]);
       setChains([]);
       setCount(0);
+      setTotalBefore(0);
+      setLoaded(false);
+      setFilters(NO_FILTERS);
       setSelectedId(null);
       setStatus(null);
     } catch (e) {
@@ -64,12 +91,11 @@ export default function App() {
   const submitComplaint = useCallback(
     async (text) => {
       await api.submitComplaint(text);
-      await reanalyze();
+      await runAnalyze(filters);
     },
-    [reanalyze]
+    [runAnalyze, filters]
   );
 
-  // Esc closes the detail panel / modal.
   useEffect(() => {
     const onKey = (e) => {
       if (e.key === "Escape") {
@@ -88,7 +114,7 @@ export default function App() {
         <span className="brand">
           <span className="glyph">◆</span> DHANRAKSHAK
         </span>
-        <span className="brand-sub">Cyber-cell complaint intelligence · Maharashtra</span>
+        <span className="brand-sub">Cyber-cell complaint intelligence · National</span>
         <button
           className="btn btn-ghost topbar-btn"
           onClick={() => setLedgerOpen(true)}
@@ -106,13 +132,26 @@ export default function App() {
           onLoadDemo={loadDemo}
           onReset={reset}
           onSubmit={submitComplaint}
-          hasData={count > 0}
+          hasData={loaded}
         />
         <div className="section" style={{ flex: 1 }}>
-          <h2>Ranked clusters {count > 0 ? `· ${clusters.length}` : ""}</h2>
+          <h2>
+            Ranked clusters {clusters.length > 0 ? `· ${clusters.length}` : ""}
+          </h2>
+          {loaded && (
+            <div className="subtle-count">
+              {filtersActive
+                ? `${count} of ${totalBefore} complaints match`
+                : `${count} complaints`}
+            </div>
+          )}
           {clusters.length === 0 ? (
             <div className="empty">
-              No analysis yet. Load the synthetic demo data to light up the map.
+              {!loaded
+                ? "No analysis yet. Load the synthetic demo data to light up the map."
+                : count > 0
+                ? `${count} complaint${count === 1 ? "" : "s"} match, but too few to form a geographic cluster.`
+                : "No complaints match these filters."}
             </div>
           ) : (
             <div className="cluster-list">
@@ -144,22 +183,23 @@ export default function App() {
       </aside>
 
       <main className="stage">
-        <MapView
-          clusters={clusters}
-          selectedId={selectedId}
-          onSelect={setSelectedId}
-        />
+        {loaded && (
+          <FilterBar
+            options={options}
+            filters={filters}
+            onChange={onFilterChange}
+            onClear={clearFilters}
+            disabled={status?.kind === "busy"}
+          />
+        )}
+        <MapView clusters={clusters} selectedId={selectedId} onSelect={setSelectedId} />
         {status && (
           <div className="overlay-status" role="status" aria-live="polite">
             <div className="status-card">
               {status.kind === "busy" && <div className="spinner" />}
               <div className={status.kind === "error" ? "error" : ""}>{status.msg}</div>
               {status.kind === "error" && (
-                <button
-                  className="btn"
-                  style={{ marginTop: 12 }}
-                  onClick={() => setStatus(null)}
-                >
+                <button className="btn" style={{ marginTop: 12 }} onClick={() => setStatus(null)}>
                   Dismiss
                 </button>
               )}

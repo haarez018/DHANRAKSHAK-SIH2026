@@ -122,6 +122,58 @@ button {
   overflow: hidden;
 }
 
+/* --- Filter bar ----------------------------------------------------------- */
+
+.filterbar {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  z-index: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  background: rgba(18, 24, 33, 0.94);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  backdrop-filter: blur(6px);
+}
+.filterbar-label {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  font-weight: 600;
+}
+.filterbar select {
+  background: var(--panel-2);
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  padding: 6px 8px;
+  font-size: 13px;
+  font-family: var(--sans);
+}
+.filterbar select:disabled { opacity: 0.5; }
+.filter-clear {
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  color: var(--ink-dim);
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+  font-size: 12px;
+}
+.filter-clear:hover { background: var(--panel-2); color: var(--ink); }
+
+.subtle-count {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--ink-faint);
+  margin: -4px 0 10px;
+}
+
 /* --- Map ------------------------------------------------------------------ */
 
 .map {
@@ -159,7 +211,7 @@ button {
 
 .map-hint {
   position: absolute;
-  left: 14px; top: 14px; z-index: 500;
+  left: 14px; top: 60px; z-index: 400;
   background: rgba(18, 24, 33, 0.9);
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
