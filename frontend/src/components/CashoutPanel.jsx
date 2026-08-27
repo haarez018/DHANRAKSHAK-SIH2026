@@ -45,7 +45,7 @@ function ForecastBlock({ f }) {
   );
 }
 
-export default function CashoutPanel({ cashout }) {
+export default function CashoutPanel({ cashout, onDispatch }) {
   const zones = cashout?.cashout_zones || [];
   const atms = cashout?.candidate_atms || [];
 
@@ -77,6 +77,12 @@ export default function CashoutPanel({ cashout }) {
                   {inr(z.total_amount)}
                 </div>
                 {z.forecast && <ForecastBlock f={z.forecast} />}
+                <button
+                  className="btn dispatch-btn"
+                  onClick={() => onDispatch && onDispatch(z.zone_id, z.area_name)}
+                >
+                  🔔 Dispatch alert
+                </button>
               </div>
             ))}
           </div>

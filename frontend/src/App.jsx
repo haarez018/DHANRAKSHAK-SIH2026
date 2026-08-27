@@ -8,6 +8,8 @@ import LedgerModal from "./components/LedgerModal.jsx";
 import FilterBar from "./components/FilterBar.jsx";
 import CashoutPanel from "./components/CashoutPanel.jsx";
 import LiveFeed from "./components/LiveFeed.jsx";
+import DispatchModal from "./components/DispatchModal.jsx";
+import AlertsModal from "./components/AlertsModal.jsx";
 import { riskColor } from "./risk.js";
 
 const NO_FILTERS = { fraud_type: "all", time_window: "all", state: "all", city: "all" };
@@ -26,6 +28,8 @@ export default function App() {
   const [options, setOptions] = useState(null);
   const [view, setView] = useState("activity"); // "activity" | "cashout"
   const [cashout, setCashout] = useState(null);
+  const [dispatchZone, setDispatchZone] = useState(null); // {id, name}
+  const [alertsOpen, setAlertsOpen] = useState(false);
 
   const selected = clusters.find((c) => c.cluster_id === selectedId) || null;
   const filtersActive =
@@ -139,14 +143,16 @@ export default function App() {
   useEffect(() => {
     const onKey = (e) => {
       if (e.key === "Escape") {
-        if (ledgerOpen) setLedgerOpen(false);
+        if (alertsOpen) setAlertsOpen(false);
+        else if (dispatchZone) setDispatchZone(null);
+        else if (ledgerOpen) setLedgerOpen(false);
         else if (briefId != null) setBriefId(null);
         else if (selectedId != null) setSelectedId(null);
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [briefId, selectedId, ledgerOpen]);
+  }, [briefId, selectedId, ledgerOpen, dispatchZone, alertsOpen]);
 
   return (
     <div className="app">
@@ -176,8 +182,18 @@ export default function App() {
             </button>
           </div>
         )}
+        {loaded && (
+          <button
+            className="btn btn-ghost topbar-btn"
+            onClick={() => setAlertsOpen(true)}
+            title="Simulated dispatch log (alerts routed to LEA/Bank/I4C)"
+          >
+            🔔 Alerts
+          </button>
+        )}
         <button
           className="btn btn-ghost topbar-btn"
+          style={{ marginLeft: loaded ? 0 : "auto" }}
           onClick={() => setLedgerOpen(true)}
           title="Tamper-evident audit ledger of issued briefs"
         >
@@ -201,7 +217,10 @@ export default function App() {
           disabled={status?.kind === "busy"}
         />
         {view === "cashout" ? (
-          <CashoutPanel cashout={cashout} />
+          <CashoutPanel
+            cashout={cashout}
+            onDispatch={(id, name) => setDispatchZone({ id, name })}
+          />
         ) : (
         <div className="section" style={{ flex: 1 }}>
           <h2>
@@ -296,6 +315,16 @@ export default function App() {
       )}
 
       {ledgerOpen && <LedgerModal onClose={() => setLedgerOpen(false)} />}
+
+      {dispatchZone && (
+        <DispatchModal
+          zoneId={dispatchZone.id}
+          zoneName={dispatchZone.name}
+          onClose={() => setDispatchZone(null)}
+        />
+      )}
+
+      {alertsOpen && <AlertsModal onClose={() => setAlertsOpen(false)} />}
     </div>
   );
 }

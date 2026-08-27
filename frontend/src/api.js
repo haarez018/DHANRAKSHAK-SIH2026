@@ -45,6 +45,14 @@ export const api = {
   submitComplaint: (text) =>
     req("/complaints", { method: "POST", body: JSON.stringify({ text }) }),
 
+  // Alerts & dispatch
+  dispatchAlert: (zone_id, recipients, channels) =>
+    req("/alerts/dispatch", {
+      method: "POST",
+      body: JSON.stringify({ zone_id, recipients, channels }),
+    }),
+  alerts: () => req("/alerts"),
+
   // Audit ledger
   issueBrief: (id) => req(`/clusters/${id}/issue-brief`, { method: "POST" }),
   ledger: () => req("/ledger"),

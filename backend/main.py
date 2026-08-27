@@ -25,6 +25,14 @@ from backend.engine.flags import compute_flags
 from backend.engine.filters import apply_filters, filter_summary
 from backend.engine.ledger import append_brief_block, load_chain, verify_chain
 from backend.engine.linking import _parse_ts, find_chains
+from backend.engine.dispatch import (
+    CHANNELS,
+    RECIPIENTS,
+    SIM_NOTE,
+    build_alert,
+    format_channel,
+    scope_alert,
+)
 from backend.engine.scoring import score_clusters
 from backend.engine.withdrawal import predict_cashout
 from backend.models import AuditBlock, ExtractedComplaint
@@ -39,6 +47,9 @@ _analysis: dict = {"clusters": [], "chains": [], "params": {}, "unlocated_ids": 
 # Live-feed streaming state: a server-side queue of synthetic complaints played
 # one at a time to demonstrate real-time ingestion.
 _stream: dict = {"queue": [], "index": 0}
+
+# Simulated dispatch log (who / what channel / when / what content).
+_dispatch_log: list = []
 
 
 def _row_from_dict(r: dict) -> ExtractedComplaint:
@@ -450,6 +461,111 @@ def predict_cashout_route(
     return result
 
 
+def _zone_and_mules(zone_id: int):
+    """Recompute (unfiltered) and return (zone, mule_identifiers, candidate_atms)
+    for the given cash-out zone, or (None, [], []) if not found."""
+    with Session(engine) as session:
+        complaints = _all_complaints(session)
+    if not complaints:
+        return None, [], []
+    chains = find_chains(complaints, min_size=2)
+    pred = predict_cashout(complaints, chains=chains)
+    zone = next((z for z in pred["cashout_zones"] if z["zone_id"] == zone_id), None)
+    if zone is None:
+        return None, [], pred["candidate_atms"]
+    # Mule identifiers = union of the rings feeding this zone.
+    ring_ids = set(zone.get("ring_ids", []))
+    mules: list[str] = []
+    for ch in chains:
+        if ch.chain_id in ring_ids:
+            for m in ch.shared_identifiers:
+                if m not in mules:
+                    mules.append(m)
+    return zone, mules, pred["candidate_atms"]
+
+
+class DispatchIn(BaseModel):
+    zone_id: int
+    recipients: list[str] = list(RECIPIENTS)
+    channels: list[str] = list(CHANNELS)
+
+
+@app.post("/alerts/dispatch")
+def dispatch_alert(body: DispatchIn) -> dict:
+    """Generate a structured micro-intelligence alert for a cash-out zone and
+    ROUTE it to the selected recipients + channels. Simulated dispatch — formats
+    and logs the alert, does NOT send real SMS/email (§2). Ties into the ledger."""
+    zone, mules, atms = _zone_and_mules(body.zone_id)
+    if zone is None:
+        raise HTTPException(status_code=404, detail=f"cash-out zone {body.zone_id} not found")
+
+    alert = build_alert(zone, mules, atms)
+    recipients = [r for r in body.recipients if r in RECIPIENTS] or list(RECIPIENTS)
+    channels = [c for c in body.channels if c in CHANNELS] or list(CHANNELS)
+
+    dispatches = []
+    for recipient in recipients:
+        scoped = scope_alert(alert, recipient)
+        for channel in channels:
+            payload = format_channel(scoped, channel)
+            record = {
+                "dispatch_id": f"{alert['alert_id']}-{recipient}-{channel}",
+                "timestamp": alert["generated_at"],
+                "recipient_type": recipient,
+                "recipient": scoped["recipient"],
+                "channel": channel,
+                "alert_id": alert["alert_id"],
+                "severity": alert["severity"],
+                "is_simulated": True,
+                # PRODUCTION INTEGRATION POINT — live SMS/email/API gateway send.
+                "delivery": "simulated (not sent)",
+                "payload": payload,
+            }
+            _dispatch_log.append(record)
+            dispatches.append(record)
+
+    # Tamper-evident evidence trail: record the dispatch in the audit ledger.
+    ledger_block = None
+    try:
+        with Session(engine) as session:
+            summary = (
+                f"DISPATCH {alert['alert_id']} -> {','.join(recipients)} "
+                f"via {','.join(channels)} (simulated)"
+            )
+            ledger_block = append_brief_block(
+                session,
+                cluster_id=zone["zone_id"],
+                chain_ids=alert["ring_ids"],
+                brief_content=json.dumps(alert, sort_keys=True),
+                payload_summary=summary,
+            )
+    except Exception as e:  # ledger must never break a dispatch
+        logger.warning("ledger append for dispatch failed: %s", e)
+
+    return {
+        "alert": alert,
+        "dispatches": dispatches,
+        "ledger_block_index": ledger_block["index"] if ledger_block else None,
+        "note": SIM_NOTE,
+    }
+
+
+@app.get("/alerts")
+def get_alerts() -> dict:
+    """The simulated dispatch log (who / channel / when / content)."""
+    return {"dispatches": _dispatch_log, "count": len(_dispatch_log), "note": SIM_NOTE}
+
+
+@app.get("/alerts/api/{zone_id}")
+def alert_api_payload(zone_id: int) -> dict:
+    """The genuinely-functional API channel: returns the structured JSON alert
+    for a zone over HTTP. This IS a real API response (no SMS/email claim)."""
+    zone, mules, atms = _zone_and_mules(zone_id)
+    if zone is None:
+        raise HTTPException(status_code=404, detail=f"cash-out zone {zone_id} not found")
+    return build_alert(zone, mules, atms)
+
+
 @app.get("/filter-options")
 def filter_options() -> dict:
     """Options to populate the drill-down filter controls (fraud types, time
@@ -590,4 +706,5 @@ def reset() -> dict:
         session.exec(delete(ExtractedComplaint))
         session.commit()
     _analysis.update({"clusters": [], "chains": [], "unlocated_ids": [], "params": {}})
+    _dispatch_log.clear()
     return {"status": "reset", "note": "audit ledger preserved; use /ledger/reset to clear it"}
