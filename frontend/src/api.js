@@ -32,6 +32,7 @@ export const api = {
   health: () => req("/health"),
   ingestSynthetic: () => req("/ingest/synthetic", { method: "POST" }),
   analyze: (filters) => req(`/analyze${qs(filters)}`, { method: "POST" }),
+  predictCashout: (filters) => req(`/predict-cashout${qs(filters)}`, { method: "POST" }),
   filterOptions: () => req("/filter-options"),
   clusters: () => req("/clusters"),
   brief: (id) => req(`/clusters/${id}/brief`),

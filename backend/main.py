@@ -25,6 +25,7 @@ from backend.engine.filters import apply_filters, filter_summary
 from backend.engine.ledger import append_brief_block, load_chain, verify_chain
 from backend.engine.linking import _parse_ts, find_chains
 from backend.engine.scoring import score_clusters
+from backend.engine.withdrawal import predict_cashout
 from backend.models import AuditBlock, ExtractedComplaint
 
 logger = logging.getLogger(__name__)
@@ -174,6 +175,9 @@ def ingest_synthetic() -> dict:
                 victim_location_text=r.get("victim_location_text"),
                 victim_lat=r.get("victim_lat"),
                 victim_lng=r.get("victim_lng"),
+                cashout_location_text=r.get("cashout_location_text"),
+                cashout_lat=r.get("cashout_lat"),
+                cashout_lng=r.get("cashout_lng"),
                 incident_timestamp=_parse_ts(r.get("incident_timestamp")),
                 narrative_summary=narrative,
                 is_synthetic=True,
@@ -250,6 +254,37 @@ def analyze(
         "total_before_filter": len(all_complaints),
         "filters": active,
     }
+
+
+@app.post("/predict-cashout")
+def predict_cashout_route(
+    fraud_type: Optional[str] = None,
+    time_window: Optional[str] = None,
+    state: Optional[str] = None,
+    city: Optional[str] = None,
+) -> dict:
+    """Predicted cash-out view (distinct from /analyze's fraud-activity view).
+
+    Infers CANDIDATE mule cash-out zones (clustering ring cash-out locations)
+    and CANDIDATE ATMs to monitor nearby. Honest framing per SPEC §2: not
+    confirmed withdrawals, no transaction data. Respects the same filters so the
+    two views stay in sync when the officer drills down.
+    """
+    with Session(engine) as session:
+        all_complaints = _all_complaints(session)
+
+    complaints = apply_filters(
+        all_complaints, fraud_type=fraud_type, time_window=time_window,
+        state=state, city=city,
+    )
+    if not complaints:
+        return {"cashout_zones": [], "candidate_atms": [], "params": {},
+                "filters": filter_summary(fraud_type, time_window, state, city)}
+
+    chains = find_chains(complaints, min_size=2)
+    result = predict_cashout(complaints, chains=chains)
+    result["filters"] = filter_summary(fraud_type, time_window, state, city)
+    return result
 
 
 @app.get("/filter-options")

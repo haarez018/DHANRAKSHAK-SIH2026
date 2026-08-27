@@ -6,6 +6,7 @@ import ChainPanel from "./components/ChainPanel.jsx";
 import BriefModal from "./components/BriefModal.jsx";
 import LedgerModal from "./components/LedgerModal.jsx";
 import FilterBar from "./components/FilterBar.jsx";
+import CashoutPanel from "./components/CashoutPanel.jsx";
 import { riskColor } from "./risk.js";
 
 const NO_FILTERS = { fraud_type: "all", time_window: "all", state: "all", city: "all" };
@@ -22,6 +23,8 @@ export default function App() {
   const [loaded, setLoaded] = useState(false);
   const [filters, setFilters] = useState(NO_FILTERS);
   const [options, setOptions] = useState(null);
+  const [view, setView] = useState("activity"); // "activity" | "cashout"
+  const [cashout, setCashout] = useState(null);
 
   const selected = clusters.find((c) => c.cluster_id === selectedId) || null;
   const filtersActive =
@@ -31,15 +34,20 @@ export default function App() {
     api.filterOptions().then(setOptions).catch(() => {});
   }, []);
 
-  const runAnalyze = useCallback(async (f, busyMsg) => {
+  const refresh = useCallback(async (f, v, busyMsg) => {
     setStatus({ kind: "busy", msg: busyMsg || "Analyzing…" });
     try {
-      const res = await api.analyze(f);
-      setClusters(res.clusters);
-      setChains(res.chains);
-      setCount(res.count);
-      setTotalBefore(res.total_before_filter ?? res.count);
-      setSelectedId(null);
+      if (v === "cashout") {
+        const res = await api.predictCashout(f);
+        setCashout(res);
+      } else {
+        const res = await api.analyze(f);
+        setClusters(res.clusters);
+        setChains(res.chains);
+        setCount(res.count);
+        setTotalBefore(res.total_before_filter ?? res.count);
+        setSelectedId(null);
+      }
       setStatus(null);
     } catch (e) {
       setStatus({ kind: "error", msg: e.message });
@@ -51,25 +59,36 @@ export default function App() {
     try {
       const ing = await api.ingestSynthetic();
       setFilters(NO_FILTERS);
+      setView("activity");
       setLoaded(true);
-      await runAnalyze(NO_FILTERS, `Analyzing ${ing.ingested} complaints…`);
+      await refresh(NO_FILTERS, "activity", `Analyzing ${ing.ingested} complaints…`);
     } catch (e) {
       setStatus({ kind: "error", msg: e.message });
     }
-  }, [runAnalyze]);
+  }, [refresh]);
 
   const onFilterChange = useCallback(
     (next) => {
       setFilters(next);
-      if (loaded) runAnalyze(next, "Recomputing on filtered subset…");
+      if (loaded) refresh(next, view, "Recomputing on filtered subset…");
     },
-    [loaded, runAnalyze]
+    [loaded, view, refresh]
   );
 
   const clearFilters = useCallback(() => {
     setFilters(NO_FILTERS);
-    if (loaded) runAnalyze(NO_FILTERS, "Recomputing…");
-  }, [loaded, runAnalyze]);
+    if (loaded) refresh(NO_FILTERS, view, "Recomputing…");
+  }, [loaded, view, refresh]);
+
+  const switchView = useCallback(
+    (v) => {
+      if (v === view) return;
+      setView(v);
+      setSelectedId(null);
+      if (loaded) refresh(filters, v, v === "cashout" ? "Inferring cash-out zones…" : "Analyzing…");
+    },
+    [view, loaded, filters, refresh]
+  );
 
   const reset = useCallback(async () => {
     setStatus({ kind: "busy", msg: "Resetting…" });
@@ -81,6 +100,8 @@ export default function App() {
       setTotalBefore(0);
       setLoaded(false);
       setFilters(NO_FILTERS);
+      setView("activity");
+      setCashout(null);
       setSelectedId(null);
       setStatus(null);
     } catch (e) {
@@ -91,9 +112,9 @@ export default function App() {
   const submitComplaint = useCallback(
     async (text) => {
       await api.submitComplaint(text);
-      await runAnalyze(filters);
+      await refresh(filters, view);
     },
-    [runAnalyze, filters]
+    [refresh, filters, view]
   );
 
   useEffect(() => {
@@ -115,6 +136,27 @@ export default function App() {
           <span className="glyph">◆</span> DHANRAKSHAK
         </span>
         <span className="brand-sub">Cyber-cell complaint intelligence · National</span>
+        {loaded && (
+          <div className="view-toggle" role="tablist" aria-label="Map view">
+            <button
+              role="tab"
+              aria-selected={view === "activity"}
+              className={`view-tab ${view === "activity" ? "active" : ""}`}
+              onClick={() => switchView("activity")}
+            >
+              Fraud Activity
+            </button>
+            <button
+              role="tab"
+              aria-selected={view === "cashout"}
+              className={`view-tab ${view === "cashout" ? "active" : ""}`}
+              onClick={() => switchView("cashout")}
+              title="Inferred mule cash-out zones + candidate ATMs"
+            >
+              Predicted Cash-Out
+            </button>
+          </div>
+        )}
         <button
           className="btn btn-ghost topbar-btn"
           onClick={() => setLedgerOpen(true)}
@@ -134,6 +176,9 @@ export default function App() {
           onSubmit={submitComplaint}
           hasData={loaded}
         />
+        {view === "cashout" ? (
+          <CashoutPanel cashout={cashout} />
+        ) : (
         <div className="section" style={{ flex: 1 }}>
           <h2>
             Ranked clusters {clusters.length > 0 ? `· ${clusters.length}` : ""}
@@ -180,6 +225,7 @@ export default function App() {
             </div>
           )}
         </div>
+        )}
       </aside>
 
       <main className="stage">
@@ -192,7 +238,13 @@ export default function App() {
             disabled={status?.kind === "busy"}
           />
         )}
-        <MapView clusters={clusters} selectedId={selectedId} onSelect={setSelectedId} />
+        <MapView
+          mode={view}
+          clusters={clusters}
+          cashout={cashout}
+          selectedId={selectedId}
+          onSelect={setSelectedId}
+        />
         {status && (
           <div className="overlay-status" role="status" aria-live="polite">
             <div className="status-card">

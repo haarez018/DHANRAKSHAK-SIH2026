@@ -32,6 +32,12 @@ class ExtractedComplaint(SQLModel, table=True):
     victim_location_text: Optional[str] = None
     victim_lat: Optional[float] = None
     victim_lng: Optional[float] = None
+    # Inferred mule cash-out location (distinct from victim). Populated for
+    # synthetic ring data; a PRODUCTION INTEGRATION POINT would derive it from
+    # mule-account/withdrawal signals. NOT a confirmed withdrawal.
+    cashout_location_text: Optional[str] = None
+    cashout_lat: Optional[float] = None
+    cashout_lng: Optional[float] = None
     incident_timestamp: Optional[datetime] = None
     narrative_summary: str = ""
     # §2 constraint: all demo records must be flagged synthetic.

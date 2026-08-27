@@ -2,11 +2,11 @@ import React, { useEffect, useRef } from "react";
 import L from "leaflet";
 import { riskColor, riskRadiusMeters } from "../risk.js";
 
-// Maharashtra-ish center + zoom to hold Mumbai/Pune/Nagpur/Nashik/Aurangabad.
-const CENTER = [19.6, 75.3];
-const ZOOM = 7;
+// India-wide default view (national dataset spans Mumbai→Delhi→Kolkata→Chennai).
+const CENTER = [22.9, 79.0];
+const ZOOM = 5;
 
-export default function MapView({ clusters, selectedId, onSelect }) {
+export default function MapView({ mode = "activity", clusters = [], cashout = null, selectedId, onSelect }) {
   const mapRef = useRef(null);
   const layerRef = useRef(null);
   const markersRef = useRef({});
@@ -47,7 +47,7 @@ export default function MapView({ clusters, selectedId, onSelect }) {
     };
   }, []);
 
-  // redraw clusters whenever they change
+  // redraw whenever data or mode changes
   useEffect(() => {
     const map = mapRef.current;
     const layer = layerRef.current;
@@ -55,58 +55,115 @@ export default function MapView({ clusters, selectedId, onSelect }) {
     layer.clearLayers();
     markersRef.current = {};
 
-    clusters.forEach((c) => {
-      const color = riskColor(c.activity_score);
-      const circle = L.circle([c.centroid_lat, c.centroid_lng], {
-        radius: riskRadiusMeters(c.activity_score),
-        color,
-        weight: c.cluster_id === selectedId ? 3 : 1.5,
-        fillColor: color,
-        fillOpacity: 0.42,
+    const pts = [];
+
+    if (mode === "cashout") {
+      const zones = cashout?.cashout_zones || [];
+      const atms = cashout?.candidate_atms || [];
+      // Cash-out zones: amber circles (distinct from red activity hotspots).
+      zones.forEach((z) => {
+        const circle = L.circle([z.centroid_lat, z.centroid_lng], {
+          radius: 1500 + z.watch_score * 3500,
+          color: "#f0a726",
+          weight: 1.5,
+          fillColor: "#f0a726",
+          fillOpacity: 0.28,
+          dashArray: "4 4",
+        });
+        circle.bindTooltip(
+          `Cash-out zone #${z.zone_id} · ${z.area_name} · watch ${z.watch_score.toFixed(2)}`,
+          { direction: "top" }
+        );
+        circle.addTo(layer);
+        pts.push([z.centroid_lat, z.centroid_lng]);
       });
-      circle.on("click", () => onSelect(c.cluster_id));
-      circle.bindTooltip(
-        `#${c.cluster_id} ${c.area_name} · ${c.activity_score.toFixed(2)}`,
-        { direction: "top", offset: [0, -4] }
-      );
-      circle.addTo(layer);
-      markersRef.current[c.cluster_id] = circle;
-    });
-
-    if (clusters.length > 0) {
-      const bounds = L.latLngBounds(
-        clusters.map((c) => [c.centroid_lat, c.centroid_lng])
-      );
-      map.fitBounds(bounds.pad(0.25), { animate: false });
+      // Candidate ATMs: distinct square markers.
+      atms.forEach((a) => {
+        const icon = L.divIcon({
+          className: "atm-marker",
+          html: `<div class="atm-dot" title="${a.bank}">▣</div>`,
+          iconSize: [16, 16],
+          iconAnchor: [8, 8],
+        });
+        const m = L.marker([a.lat, a.lng], { icon });
+        m.bindTooltip(
+          `${a.bank} · ${a.name}<br/>candidate — monitor · ${a.distance_km}km from zone #${a.nearest_zone_id}`,
+          { direction: "top" }
+        );
+        m.addTo(layer);
+        pts.push([a.lat, a.lng]);
+      });
+    } else {
+      clusters.forEach((c) => {
+        const color = riskColor(c.activity_score);
+        const circle = L.circle([c.centroid_lat, c.centroid_lng], {
+          radius: riskRadiusMeters(c.activity_score),
+          color,
+          weight: c.cluster_id === selectedId ? 3 : 1.5,
+          fillColor: color,
+          fillOpacity: 0.42,
+        });
+        circle.on("click", () => onSelect(c.cluster_id));
+        circle.bindTooltip(
+          `#${c.cluster_id} ${c.area_name} · ${c.activity_score.toFixed(2)}`,
+          { direction: "top", offset: [0, -4] }
+        );
+        circle.addTo(layer);
+        markersRef.current[c.cluster_id] = circle;
+        pts.push([c.centroid_lat, c.centroid_lng]);
+      });
     }
-  }, [clusters, selectedId, onSelect]);
 
-  // emphasize the selected cluster
+    if (pts.length > 0) {
+      map.fitBounds(L.latLngBounds(pts).pad(0.25), { animate: false });
+    }
+  }, [mode, clusters, cashout, selectedId, onSelect]);
+
+  // emphasize the selected cluster (activity mode only)
   useEffect(() => {
+    if (mode === "cashout") return;
     Object.entries(markersRef.current).forEach(([id, circle]) => {
-      circle.setStyle({ weight: Number(id) === selectedId ? 3 : 1.5 });
+      circle.setStyle && circle.setStyle({ weight: Number(id) === selectedId ? 3 : 1.5 });
     });
     if (selectedId != null && markersRef.current[selectedId]) {
       const c = markersRef.current[selectedId];
       mapRef.current?.panTo(c.getLatLng(), { animate: true });
     }
-  }, [selectedId]);
+  }, [selectedId, mode]);
 
+  const cashoutMode = mode === "cashout";
   return (
     <div className="map-wrap" style={{ position: "absolute", inset: 0 }}>
       <div id="map" className="map" />
-      {clusters.length > 0 && (
-        <div className="map-hint">
-          {clusters.length} geographic clusters · deeper red = higher recent activity
-        </div>
-      )}
+      <div className="map-hint">
+        {cashoutMode ? (
+          <>
+            <strong>Predicted cash-out</strong> — inferred mule withdrawal hubs +
+            candidate ATMs. Not confirmed withdrawals.
+          </>
+        ) : (
+          <>Fraud activity — where complaints cluster · deeper red = higher recent activity</>
+        )}
+      </div>
       <div className="map-legend" aria-hidden="true">
-        <div>Activity score</div>
-        <div className="ramp" />
-        <div className="ramp-labels">
-          <span>low</span>
-          <span>high</span>
-        </div>
+        {cashoutMode ? (
+          <>
+            <div>Cash-out watch</div>
+            <div style={{ display: "flex", gap: 8, marginTop: 4, alignItems: "center" }}>
+              <span style={{ color: "#f0a726" }}>◯ zone</span>
+              <span style={{ color: "#f0a726" }}>▣ candidate ATM</span>
+            </div>
+          </>
+        ) : (
+          <>
+            <div>Activity score</div>
+            <div className="ramp" />
+            <div className="ramp-labels">
+              <span>low</span>
+              <span>high</span>
+            </div>
+          </>
+        )}
       </div>
     </div>
   );

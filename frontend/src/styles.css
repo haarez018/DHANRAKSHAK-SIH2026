@@ -122,6 +122,70 @@ button {
   overflow: hidden;
 }
 
+/* --- View toggle ---------------------------------------------------------- */
+
+.view-toggle {
+  display: inline-flex;
+  margin-left: 18px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--panel-2);
+}
+.view-tab {
+  border: none;
+  background: transparent;
+  color: var(--ink-dim);
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.view-tab.active {
+  background: var(--accent);
+  color: #06222f;
+  font-weight: 600;
+}
+.view-tab:not(.active):hover { color: var(--ink); }
+
+/* --- Cash-out view -------------------------------------------------------- */
+
+.cashout-explainer {
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--ink-dim);
+  background: #2a2113;
+  border: 1px solid #4a3a1e;
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+}
+.cashout-explainer strong { color: #ffd7a1; }
+.cashout-explainer em { color: var(--ink-faint); font-style: italic; }
+
+.atm-list { display: flex; flex-direction: column; }
+.atm-row {
+  display: grid;
+  grid-template-columns: 20px 1fr auto;
+  gap: 10px;
+  align-items: center;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+.atm-glyph { color: #f0a726; font-size: 14px; }
+.atm-name { font-size: 13px; font-weight: 600; }
+.atm-meta { font-family: var(--mono); font-size: 11px; color: var(--ink-faint); }
+.atm-status { font-size: 10px; color: #ffd7a1; text-transform: uppercase; letter-spacing: 0.06em; }
+.atm-score { font-family: var(--mono); font-size: 12px; font-weight: 700; color: #f0a726; }
+
+/* ATM map marker */
+.atm-marker { background: none; border: none; }
+.atm-dot {
+  color: #f0a726;
+  font-size: 15px;
+  line-height: 1;
+  text-shadow: 0 0 3px #000, 0 0 6px #000;
+  cursor: pointer;
+}
+
 /* --- Filter bar ----------------------------------------------------------- */
 
 .filterbar {

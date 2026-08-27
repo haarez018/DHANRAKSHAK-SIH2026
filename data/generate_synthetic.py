@@ -147,6 +147,12 @@ class ClusterSpec:
     recency_hours: tuple[float, float]
     # spatial jitter in degrees (how tight the cluster is)
     jitter: float
+    # Cash-out hub: where this ring's mules WITHDRAW cash — deliberately a
+    # DIFFERENT city from the victims. Models real mule behaviour (victimise
+    # widely, cash out through a few concentrated hub cities) so the withdrawal
+    # view tells a genuinely different story from the victim-activity view.
+    cashout_area: str = ""
+    cashout_city: str = ""
 
 
 @dataclass
@@ -196,12 +202,26 @@ def _make_complaint(
     cid: int, patterns: dict, geo: dict, rng: random.Random,
     fraud_type: str, area: str, city: str, mules: list[str],
     amount_value: int, ts: datetime, jitter: float, tag: str,
+    cashout_area: str = "", cashout_city: str = "",
 ) -> dict:
     template = rng.choice(patterns["patterns"][fraud_type])
     text = _fill_template(template, patterns, rng, amount_value, mules, area, city)
     lat, lng = _area_coord(geo, area, city)
     lat += rng.uniform(-jitter, jitter)
     lng += rng.uniform(-jitter, jitter)
+
+    # Cash-out location: where the mule withdraws (distinct from the victim).
+    # Rings concentrate at a hub; unaffiliated complaints scatter to a random
+    # area (no hub concentration). Tight jitter so hubs cluster clearly.
+    if cashout_area and cashout_city:
+        co_area, co_city = cashout_area, cashout_city
+    else:
+        pick = rng.choice(geo["areas"])
+        co_area, co_city = pick["area"], pick["city"]
+    co_lat, co_lng = _area_coord(geo, co_area, co_city)
+    co_lat += rng.uniform(-0.01, 0.01)
+    co_lng += rng.uniform(-0.01, 0.01)
+
     return {
         "id": cid,
         "raw_text": text,
@@ -212,6 +232,10 @@ def _make_complaint(
         "victim_location_text": f"{area}, {city}",
         "victim_lat": round(lat, 5),
         "victim_lng": round(lng, 5),
+        # cash-out (withdrawal) location — INFERRED mule cash-out, not victim loc
+        "cashout_location_text": f"{co_area}, {co_city}",
+        "cashout_lat": round(co_lat, 5),
+        "cashout_lng": round(co_lng, 5),
         "incident_timestamp": ts.isoformat(),
         "narrative_summary": "",
         "is_synthetic": True,
@@ -256,24 +280,28 @@ def generate(n_total: int = 450, seed: int = 42) -> GenResult:
             fraud_type="digital_arrest", area="Andheri", city="Mumbai",
             mules=chain_mules["A_large_stale"], n=26,
             recency_hours=(46.0, 71.0), jitter=0.012,
+            cashout_area="Karol Bagh", cashout_city="New Delhi",
         ),
         ClusterSpec(
             name="B_small_hot", character="small but red-hot / recent",
             fraud_type="fake_trading_app", area="Hinjewadi", city="Pune",
             mules=chain_mules["B_small_hot"], n=9,
             recency_hours=(0.5, 6.0), jitter=0.006,
+            cashout_area="Salt Lake", cashout_city="Kolkata",
         ),
         ClusterSpec(
             name="C_medium_diffuse", character="medium, diffuse, spread in time",
             fraud_type="otp_scam", area="Thane", city="Thane",
             mules=chain_mules["C_medium_diffuse"], n=18,
             recency_hours=(2.0, 70.0), jitter=0.03,
+            cashout_area="Gachibowli", cashout_city="Hyderabad",
         ),
         ClusterSpec(
             name="G_mumbai_medium", character="medium (2nd Mumbai chain for metro depth)",
             fraud_type="upi_fraud", area="Borivali", city="Mumbai",
             mules=chain_mules["G_mumbai_medium"], n=12,
             recency_hours=(5.0, 60.0), jitter=0.012,
+            cashout_area="Gachibowli", cashout_city="Hyderabad",
         ),
         # --- Delhi ---
         ClusterSpec(
@@ -281,6 +309,7 @@ def generate(n_total: int = 450, seed: int = 42) -> GenResult:
             fraud_type="digital_arrest", area="Connaught Place", city="New Delhi",
             mules=chain_mules["D_delhi_hot"], n=11,
             recency_hours=(0.5, 8.0), jitter=0.01,
+            cashout_area="Salt Lake", cashout_city="Kolkata",
         ),
         # --- Karnataka ---
         ClusterSpec(
@@ -288,6 +317,7 @@ def generate(n_total: int = 450, seed: int = 42) -> GenResult:
             fraud_type="investment_scam", area="Koramangala", city="Bengaluru",
             mules=chain_mules["E_blr_medium"], n=15,
             recency_hours=(3.0, 55.0), jitter=0.02,
+            cashout_area="Karol Bagh", cashout_city="New Delhi",
         ),
         # --- Telangana ---
         ClusterSpec(
@@ -295,6 +325,7 @@ def generate(n_total: int = 450, seed: int = 42) -> GenResult:
             fraud_type="kyc_fraud", area="Hitech City", city="Hyderabad",
             mules=chain_mules["F_hyd_hot"], n=8,
             recency_hours=(0.5, 5.0), jitter=0.008,
+            cashout_area="Salt Lake", cashout_city="Kolkata",
         ),
     ]
 
@@ -318,6 +349,7 @@ def generate(n_total: int = 450, seed: int = 42) -> GenResult:
                 _make_complaint(
                     cid, patterns, geo, rng, spec.fraud_type, spec.area,
                     spec.city, mules, amt, ts, spec.jitter, tag=f"chain:{spec.name}",
+                    cashout_area=spec.cashout_area, cashout_city=spec.cashout_city,
                 )
             )
             cid += 1

@@ -1,0 +1,34 @@
+{
+  "_note": "Real bank/ATM infrastructure locations (approximate coordinates, patterned on OpenStreetMap data). These are REAL cash-out infrastructure points, used to flag candidate ATMs to monitor near inferred mule cash-out zones. This is NOT transaction data and does NOT indicate any withdrawal has occurred.",
+  "atms": [
+    { "id": "ATM-DEL-01", "bank": "State Bank of India", "name": "SBI Karol Bagh", "area": "Karol Bagh", "city": "New Delhi", "lat": 28.6518, "lng": 77.1902 },
+    { "id": "ATM-DEL-02", "bank": "HDFC Bank", "name": "HDFC Ajmal Khan Road", "area": "Karol Bagh", "city": "New Delhi", "lat": 28.6505, "lng": 77.1921 },
+    { "id": "ATM-DEL-03", "bank": "ICICI Bank", "name": "ICICI Pusa Road", "area": "Karol Bagh", "city": "New Delhi", "lat": 28.6489, "lng": 77.1888 },
+    { "id": "ATM-DEL-04", "bank": "Axis Bank", "name": "Axis Karol Bagh", "area": "Karol Bagh", "city": "New Delhi", "lat": 28.6531, "lng": 77.1935 },
+    { "id": "ATM-DEL-05", "bank": "Punjab National Bank", "name": "PNB Karol Bagh", "area": "Karol Bagh", "city": "New Delhi", "lat": 28.6497, "lng": 77.1949 },
+    { "id": "ATM-DEL-06", "bank": "Kotak Mahindra Bank", "name": "Kotak Karol Bagh", "area": "Karol Bagh", "city": "New Delhi", "lat": 28.6540, "lng": 77.1875 },
+    { "id": "ATM-DEL-07", "bank": "Bank of Baroda", "name": "BoB Connaught Place", "area": "Connaught Place", "city": "New Delhi", "lat": 28.6320, "lng": 77.2190 },
+
+    { "id": "ATM-KOL-01", "bank": "State Bank of India", "name": "SBI Salt Lake Sector V", "area": "Salt Lake", "city": "Kolkata", "lat": 22.5805, "lng": 88.4195 },
+    { "id": "ATM-KOL-02", "bank": "HDFC Bank", "name": "HDFC Salt Lake City Centre", "area": "Salt Lake", "city": "Kolkata", "lat": 22.5788, "lng": 88.4212 },
+    { "id": "ATM-KOL-03", "bank": "ICICI Bank", "name": "ICICI Salt Lake", "area": "Salt Lake", "city": "Kolkata", "lat": 22.5821, "lng": 88.4178 },
+    { "id": "ATM-KOL-04", "bank": "Axis Bank", "name": "Axis Salt Lake Sector I", "area": "Salt Lake", "city": "Kolkata", "lat": 22.5772, "lng": 88.4231 },
+    { "id": "ATM-KOL-05", "bank": "Punjab National Bank", "name": "PNB Salt Lake", "area": "Salt Lake", "city": "Kolkata", "lat": 22.5834, "lng": 88.4160 },
+    { "id": "ATM-KOL-06", "bank": "IDBI Bank", "name": "IDBI Salt Lake", "area": "Salt Lake", "city": "Kolkata", "lat": 22.5760, "lng": 88.4245 },
+
+    { "id": "ATM-HYD-01", "bank": "State Bank of India", "name": "SBI Gachibowli", "area": "Gachibowli", "city": "Hyderabad", "lat": 17.4405, "lng": 78.3485 },
+    { "id": "ATM-HYD-02", "bank": "HDFC Bank", "name": "HDFC Gachibowli DLF", "area": "Gachibowli", "city": "Hyderabad", "lat": 17.4392, "lng": 78.3501 },
+    { "id": "ATM-HYD-03", "bank": "ICICI Bank", "name": "ICICI Gachibowli", "area": "Gachibowli", "city": "Hyderabad", "lat": 17.4418, "lng": 78.3467 },
+    { "id": "ATM-HYD-04", "bank": "Axis Bank", "name": "Axis Gachibowli", "area": "Gachibowli", "city": "Hyderabad", "lat": 17.4380, "lng": 78.3512 },
+    { "id": "ATM-HYD-05", "bank": "Kotak Mahindra Bank", "name": "Kotak Gachibowli", "area": "Gachibowli", "city": "Hyderabad", "lat": 17.4429, "lng": 78.3453 },
+    { "id": "ATM-HYD-06", "bank": "Canara Bank", "name": "Canara Gachibowli", "area": "Gachibowli", "city": "Hyderabad", "lat": 17.4367, "lng": 78.3478 },
+
+    { "id": "ATM-MUM-01", "bank": "State Bank of India", "name": "SBI Andheri West", "area": "Andheri", "city": "Mumbai", "lat": 19.1201, "lng": 72.8462 },
+    { "id": "ATM-MUM-02", "bank": "HDFC Bank", "name": "HDFC Andheri", "area": "Andheri", "city": "Mumbai", "lat": 19.1189, "lng": 72.8479 },
+    { "id": "ATM-MUM-03", "bank": "ICICI Bank", "name": "ICICI Kurla", "area": "Kurla", "city": "Mumbai", "lat": 19.0730, "lng": 72.8840 },
+    { "id": "ATM-PUN-01", "bank": "Axis Bank", "name": "Axis Hinjewadi", "area": "Hinjewadi", "city": "Pune", "lat": 18.5920, "lng": 73.7382 },
+    { "id": "ATM-BLR-01", "bank": "HDFC Bank", "name": "HDFC Koramangala", "area": "Koramangala", "city": "Bengaluru", "lat": 12.9358, "lng": 77.6240 },
+    { "id": "ATM-CHN-01", "bank": "State Bank of India", "name": "SBI T Nagar", "area": "T Nagar", "city": "Chennai", "lat": 13.0422, "lng": 80.2336 },
+    { "id": "ATM-AHM-01", "bank": "ICICI Bank", "name": "ICICI Navrangpura", "area": "Navrangpura", "city": "Ahmedabad", "lat": 23.0395, "lng": 72.5605 }
+  ]
+}
