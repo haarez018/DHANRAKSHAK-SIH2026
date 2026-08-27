@@ -1,5 +1,6 @@
 import React, { useEffect, useState, useCallback } from "react";
-import { api } from "./api.js";
+import { api, setToken } from "./api.js";
+import Login from "./components/Login.jsx";
 import MapView from "./components/MapView.jsx";
 import ComplaintInput from "./components/ComplaintInput.jsx";
 import ChainPanel from "./components/ChainPanel.jsx";
@@ -15,6 +16,7 @@ import { riskColor } from "./risk.js";
 const NO_FILTERS = { fraud_type: "all", time_window: "all", state: "all", city: "all" };
 
 export default function App() {
+  const [auth, setAuth] = useState(null); // {username, role}
   const [clusters, setClusters] = useState([]);
   const [chains, setChains] = useState([]);
   const [selectedId, setSelectedId] = useState(null);
@@ -35,8 +37,33 @@ export default function App() {
   const filtersActive =
     filters.fraud_type !== "all" || filters.time_window !== "all" || filters.state !== "all";
 
+  // Restore a session from a stored token, if valid.
   useEffect(() => {
-    api.filterOptions().then(setOptions).catch(() => {});
+    api.me()
+      .then((u) => setAuth({ username: u.username, role: u.role }))
+      .catch(() => setToken(null));
+  }, []);
+
+  useEffect(() => {
+    if (auth) api.filterOptions().then(setOptions).catch(() => {});
+  }, [auth]);
+
+  const onLogin = useCallback((u) => {
+    setAuth(u);
+    // Bank role opens on the fund-freeze (cash-out) view by default.
+    if (u.role === "Bank") setView("cashout");
+  }, []);
+
+  const logout = useCallback(() => {
+    setToken(null);
+    setAuth(null);
+    setClusters([]);
+    setChains([]);
+    setCashout(null);
+    setLoaded(false);
+    setSelectedId(null);
+    setView("activity");
+    setFilters(NO_FILTERS);
   }, []);
 
   const refresh = useCallback(async (f, v, busyMsg) => {
@@ -154,6 +181,17 @@ export default function App() {
     return () => window.removeEventListener("keydown", onKey);
   }, [briefId, selectedId, ledgerOpen, dispatchZone, alertsOpen]);
 
+  if (!auth) return <Login onLogin={onLogin} />;
+
+  const roleScope =
+    auth.role === "Bank"
+      ? "Fund-freeze view · Bank-routed alerts"
+      : auth.role === "LEA"
+      ? "Patrol view · LEA-routed alerts"
+      : auth.role === "I4C"
+      ? "National coordination · all alerts"
+      : "Full access · all views";
+
   return (
     <div className="app">
       <header className="topbar">
@@ -161,6 +199,9 @@ export default function App() {
           <span className="glyph">◆</span> DHANRAKSHAK
         </span>
         <span className="brand-sub">Cyber-cell complaint intelligence · National</span>
+        <span className="role-badge" title={roleScope}>
+          {auth.role}
+        </span>
         {loaded && (
           <div className="view-toggle" role="tablist" aria-label="Map view">
             <button
@@ -202,6 +243,12 @@ export default function App() {
         <span className="synthetic-badge" title="All data shown is synthetic (SPEC §2)">
           SYNTHETIC DEMO DATA
         </span>
+        <span className="logged-in" title={roleScope}>
+          {auth.username} · {auth.role}
+        </span>
+        <button className="btn btn-ghost logout-btn" onClick={logout} title="Sign out">
+          Logout
+        </button>
       </header>
 
       <aside className="sidebar">

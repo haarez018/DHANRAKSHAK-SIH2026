@@ -147,6 +147,54 @@ button {
   margin-top: 6px; font-family: var(--mono); font-size: 12px; color: #7ee29a; font-weight: 600;
 }
 
+/* --- Login + roles -------------------------------------------------------- */
+
+.login-screen {
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(1200px 600px at 50% -10%, #12202c, var(--bg));
+  padding: 24px;
+}
+.login-card {
+  width: min(420px, 94vw);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 26px 26px 20px;
+}
+.login-brand { font-weight: 700; letter-spacing: 0.14em; font-size: 20px; }
+.login-brand .glyph { color: var(--accent); }
+.login-sub { color: var(--ink-faint); font-size: 13px; margin: 4px 0 20px; }
+.login-form { display: flex; flex-direction: column; gap: 12px; }
+.login-form label { display: flex; flex-direction: column; gap: 5px; font-size: 12px; color: var(--ink-dim); }
+.login-form input {
+  background: var(--panel-2); color: var(--ink);
+  border: 1px solid var(--line-strong); border-radius: var(--radius-sm);
+  padding: 9px 10px; font-size: 14px;
+}
+.login-form .btn-primary { margin-top: 6px; }
+.login-demo { margin-top: 20px; border-top: 1px solid var(--line); padding-top: 14px; }
+.login-demo-title { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-faint); margin-bottom: 8px; }
+.demo-cred {
+  display: flex; justify-content: space-between; align-items: center; width: 100%;
+  background: var(--panel-2); border: 1px solid var(--line);
+  border-radius: var(--radius-sm); padding: 8px 10px; margin-bottom: 6px;
+  color: var(--ink-dim); font-size: 12px;
+}
+.demo-cred:hover { background: #202b38; color: var(--ink); }
+.demo-role { font-weight: 700; color: var(--accent); font-family: var(--mono); }
+.demo-up { font-family: var(--mono); }
+.login-note { margin-top: 16px; font-size: 11px; color: #ffd7a1; background: #2a2113; border: 1px solid #4a3a1e; border-radius: var(--radius-sm); padding: 8px 10px; line-height: 1.5; }
+
+.role-badge {
+  margin-left: 12px;
+  font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: 0.06em;
+  color: #06222f; background: var(--accent); padding: 3px 10px; border-radius: 999px;
+}
+.logged-in { font-size: 12px; color: var(--ink-dim); margin-left: 12px; font-family: var(--mono); }
+.logout-btn { margin-left: 10px; padding: 6px 12px; font-size: 12px; border: 1px solid var(--line-strong); }
+
 /* --- Dispatch / alerts ---------------------------------------------------- */
 
 .dispatch-btn {

@@ -14,9 +14,11 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Optional
 
-from fastapi import FastAPI, HTTPException
+from fastapi import Depends, FastAPI, Header, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
+
+from backend import auth
 from sqlmodel import Session, delete, select
 
 from backend.db import engine, init_db
@@ -185,6 +187,67 @@ def _all_complaints(session: Session) -> list[ExtractedComplaint]:
 @app.get("/health")
 def health() -> dict:
     return {"status": "ok"}
+
+
+# --- auth + RBAC -------------------------------------------------------------
+
+
+class LoginIn(BaseModel):
+    username: str
+    password: str
+
+
+def current_user(authorization: Optional[str] = Header(default=None)) -> Optional[dict]:
+    """Resolve the caller from a 'Bearer <token>' header, or None if absent/invalid."""
+    if not authorization or not authorization.lower().startswith("bearer "):
+        return None
+    return auth.verify_token(authorization.split(" ", 1)[1].strip())
+
+
+def require_user(user: Optional[dict] = Depends(current_user)) -> dict:
+    # PRODUCTION INTEGRATION POINT — SSO / secrets vault / rate-limiting.
+    if user is None:
+        raise HTTPException(status_code=401, detail="authentication required")
+    return user
+
+
+@app.post("/auth/login")
+def login(body: LoginIn) -> dict:
+    u = auth.authenticate(body.username, body.password)
+    if u is None:
+        raise HTTPException(status_code=401, detail="invalid username or password")
+    return {"token": auth.make_token(u["u"], u["role"]), "username": u["u"], "role": u["role"]}
+
+
+@app.get("/auth/me")
+def me(user: dict = Depends(require_user)) -> dict:
+    return {"username": user["u"], "role": user["role"], "scope": _role_scope(user["role"])}
+
+
+@app.get("/auth/demo-credentials")
+def demo_credentials() -> dict:
+    """Demo accounts, shown on the login screen (it's a demo, SPEC §2)."""
+    return {
+        "note": "DEMO accounts — passwords are PBKDF2-hashed server-side, shown here only because this is a demo.",
+        "accounts": [
+            {"username": u, "password": pw, "role": role}
+            for u, (pw, role) in auth.DEMO_CREDENTIALS.items()
+        ],
+    }
+
+
+def _role_scope(role: str) -> dict:
+    """What a role sees / can't see (also drives the frontend adaptation)."""
+    return {
+        auth.ADMIN: {"sees": "everything (national)", "alerts": "all",
+                     "cashout_detail": "full (patrol + freeze accounts)"},
+        auth.I4C: {"sees": "full national coordination view", "alerts": "all",
+                   "cashout_detail": "full (patrol + freeze accounts)"},
+        auth.LEA: {"sees": "activity + cash-out zones (patrol focus)", "alerts": "LEA-routed only",
+                   "cashout_detail": "location/patrol; NOT the bank freeze account list"},
+        auth.BANK: {"sees": "fund-freeze view (mule accounts)", "alerts": "Bank-routed only",
+                    "cashout_detail": "freeze accounts; NOT full national patrol detail"},
+    }.get(role, {})
 
 
 @app.post("/complaints")
@@ -491,7 +554,7 @@ class DispatchIn(BaseModel):
 
 
 @app.post("/alerts/dispatch")
-def dispatch_alert(body: DispatchIn) -> dict:
+def dispatch_alert(body: DispatchIn, user: dict = Depends(require_user)) -> dict:
     """Generate a structured micro-intelligence alert for a cash-out zone and
     ROUTE it to the selected recipients + channels. Simulated dispatch — formats
     and logs the alert, does NOT send real SMS/email (§2). Ties into the ledger."""
@@ -551,19 +614,34 @@ def dispatch_alert(body: DispatchIn) -> dict:
 
 
 @app.get("/alerts")
-def get_alerts() -> dict:
-    """The simulated dispatch log (who / channel / when / content)."""
-    return {"dispatches": _dispatch_log, "count": len(_dispatch_log), "note": SIM_NOTE}
+def get_alerts(user: dict = Depends(require_user)) -> dict:
+    """The simulated dispatch log, ROLE-SCOPED: LEA sees LEA-routed dispatches,
+    Bank sees Bank-routed, I4C/Admin see all (coordination)."""
+    role = user["role"]
+    if role in (auth.I4C, auth.ADMIN):
+        visible = list(_dispatch_log)
+    else:
+        # LEA -> recipient_type "LEA"; Bank -> "Bank"
+        want = auth.LEA if role == auth.LEA else auth.BANK
+        visible = [d for d in _dispatch_log if d["recipient_type"] == want]
+    return {"dispatches": visible, "count": len(visible), "role": role, "note": SIM_NOTE}
 
 
 @app.get("/alerts/api/{zone_id}")
-def alert_api_payload(zone_id: int) -> dict:
-    """The genuinely-functional API channel: returns the structured JSON alert
-    for a zone over HTTP. This IS a real API response (no SMS/email claim)."""
+def alert_api_payload(zone_id: int, user: dict = Depends(require_user)) -> dict:
+    """The genuinely-functional API channel, ROLE-SCOPED. I4C/Admin get the full
+    alert; LEA gets the location/patrol scope (NO freeze account list); Bank gets
+    the fund-freeze scope (NO full national patrol detail). This IS a real API
+    response — no SMS/email delivery claim."""
     zone, mules, atms = _zone_and_mules(zone_id)
     if zone is None:
         raise HTTPException(status_code=404, detail=f"cash-out zone {zone_id} not found")
-    return build_alert(zone, mules, atms)
+    alert = build_alert(zone, mules, atms)
+    role = user["role"]
+    if role in (auth.I4C, auth.ADMIN):
+        return {"role": role, "scope": "full", "alert": alert}
+    scoped = scope_alert(alert, auth.LEA if role == auth.LEA else auth.BANK)
+    return {"role": role, "scope": scoped["focus"], "alert": scoped}
 
 
 @app.get("/filter-options")

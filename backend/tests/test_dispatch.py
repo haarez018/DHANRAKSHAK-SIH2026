@@ -96,7 +96,13 @@ def client(tmp_path_factory):
         yield c
 
 
+def _auth(client):
+    tok = client.post("/auth/login", json={"username": "admin", "password": "admin123"}).json()["token"]
+    return {"Authorization": f"Bearer {tok}"}
+
+
 def test_dispatch_route_logs_and_ties_into_ledger(client):
+    hdr = _auth(client)
     assert client.post("/reset").status_code == 200
     client.post("/ingest/synthetic")
     client.post("/analyze")
@@ -105,7 +111,7 @@ def test_dispatch_route_logs_and_ties_into_ledger(client):
     zid = pred["cashout_zones"][0]["zone_id"]
 
     r = client.post("/alerts/dispatch", json={
-        "zone_id": zid, "recipients": ["LEA", "Bank"], "channels": ["SMS", "Email"]})
+        "zone_id": zid, "recipients": ["LEA", "Bank"], "channels": ["SMS", "Email"]}, headers=hdr)
     assert r.status_code == 200
     body = r.json()
     # 2 recipients x 2 channels = 4 dispatches
@@ -116,8 +122,8 @@ def test_dispatch_route_logs_and_ties_into_ledger(client):
     ver = client.get("/ledger/verify").json()
     assert ver["valid"] is True
 
-    # dispatch log records them
-    log = client.get("/alerts").json()
+    # dispatch log records them (admin sees all)
+    log = client.get("/alerts", headers=hdr).json()
     assert log["count"] == 4
 
     # bank dispatch carries accounts to freeze; LEA carries location
@@ -126,10 +132,13 @@ def test_dispatch_route_logs_and_ties_into_ledger(client):
 
 
 def test_real_api_channel_endpoint(client):
+    hdr = _auth(client)
     pred = client.post("/predict-cashout").json()
     zid = pred["cashout_zones"][0]["zone_id"]
-    r = client.get(f"/alerts/api/{zid}")
+    r = client.get(f"/alerts/api/{zid}", headers=hdr)
     assert r.status_code == 200
-    alert = r.json()
+    body = r.json()
+    # admin gets the full alert wrapped with role/scope
+    alert = body["alert"]
     assert alert["zone"]["zone_id"] == zid
     assert "mule_identifiers" in alert and "predicted_window" in alert
